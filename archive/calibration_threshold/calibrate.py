@@ -6,7 +6,7 @@ sys.path.append(
     f"{os.path.dirname(os.path.abspath(__file__))}/.."
 )
 
-from CalibrationRunner import CalibrationRunner
+from archive.calibration_threshold.CalibrationRunner import CalibrationRunner
 
 from services.CrossEncoderRouter import (
     CrossEncoderRouter

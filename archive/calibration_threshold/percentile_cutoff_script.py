@@ -4,7 +4,7 @@ import traceback
 
 sys.path.append(f"{os.path.dirname(os.path.abspath(__file__))}/..")
 
-from calibration_threshold.PercentileGateSweepRunner import PercentileGateSweepRunner
+from archive.calibration_threshold.PercentileGateSweepRunner import PercentileGateSweepRunner
 from services.SemanticRouter import SemanticRouter
 from services.CrossEncoderRouter import CrossEncoderRouter
 from services.ColBERTRouter import ColBERTRouter    
