@@ -29,11 +29,9 @@ class SemanticRouter(RouterBase):
                  margin_c1=None,
                  max_c0=None,                # max threshold    T(k) = max_c0 + max_c1 * ln(k)
                  max_c1=None,
-                 zscore_c0=None,             # z-score threshold T(k) = zscore_c0 + zscore_c1 * ln(k)
-                 zscore_c1=None,
+
 
                  fixed_threshold=None,       # ablation
-                 form="log",                 # shape of T(k): "log", "linear" or "sqrt"
                  
 
 
@@ -48,21 +46,19 @@ class SemanticRouter(RouterBase):
         self.gap_c0, self.gap_c1 = gap_c0, gap_c1
         self.fixed_threshold = fixed_threshold
 
-        if gate not in ("gap", "margin", "max", "zscore"):
-            raise ValueError("gate must be 'gap', 'margin', 'max' or 'zscore'.")
+
+        if gate not in ("gap", "margin", "max"):
+            raise ValueError("gate must be 'gap', 'margin' or 'max'.")
 
         self.gate = gate
 
-        if form not in ("log", "linear", "sqrt"):
-            raise ValueError("form must be 'log', 'linear' or 'sqrt'.")
-        self.form = form
         self.margin_c0, self.margin_c1 = margin_c0, margin_c1
 
         self.max_c0, self.max_c1 = max_c0, max_c1
-        self.zscore_c0, self.zscore_c1 = zscore_c0, zscore_c1
+        
         # constants of the active gate
         self.c0, self.c1 = {"gap": (gap_c0, gap_c1), "margin": (margin_c0, margin_c1),
-                            "max": (max_c0, max_c1), "zscore": (zscore_c0, zscore_c1)}[gate]
+                            "max": (max_c0, max_c1)}[gate]
 
 
         if apply_threshold and fixed_threshold is None and None in (self.c0, self.c1):
@@ -76,7 +72,7 @@ class SemanticRouter(RouterBase):
         elif fixed_threshold is not None:
             gate_mode = f"ABLATION, {gate} gate, fixed threshold = {fixed_threshold}"
         else:
-            gate_mode = f"{gate} gate, form={form}, T(k) = {self.c0} + {self.c1} * f(k)"
+            gate_mode = f"{gate} gate, T(k) = {self.c0} + {self.c1} * ln(k)"
         print(f"[SemanticRouter] Gate: {gate_mode}")
 
         print(f"[SemanticRouter] Loading embedding model '{model_name}'... (this may take a while on first run)")
@@ -146,16 +142,14 @@ class SemanticRouter(RouterBase):
         gap = max(scores) - float(np.median(scores))
         ranked_scores = sorted(scores, reverse=True)
         margin = ranked_scores[0] - ranked_scores[1]
-        zscore = (ranked_scores[0] - float(np.mean(scores))) / (float(np.std(scores)) + 1e-9)   # population std
-        gate_value = {"gap": gap, "margin": margin, "max": ranked_scores[0], "zscore": zscore}[self.gate]
+        gate_value = {"gap": gap, "margin": margin, "max": ranked_scores[0]}[self.gate]
 
         if self.apply_threshold:
             if self.fixed_threshold is not None:
                 gate_cutoff = float(self.fixed_threshold)
             else:
                 k = len(scores)
-                x = {"log": np.log(k), "linear": k, "sqrt": np.sqrt(k)}[self.form]
-                gate_cutoff = float(self.c0 + self.c1 * x)
+                gate_cutoff = float(self.c0 + self.c1 * np.log(k))
             admitted = gate_value > gate_cutoff
         else:
             gate_cutoff = None
@@ -199,7 +193,6 @@ class SemanticRouter(RouterBase):
             "apply_threshold": self.apply_threshold,
             
             "gate": self.gate,
-            "form": self.form,
 
             # Gap gate (filled only when gate="gap")
             "gap": gap,
@@ -211,8 +204,7 @@ class SemanticRouter(RouterBase):
             "margin_cutoff": gate_cutoff if self.gate == "margin" else None,
             "margin_passed": admitted if self.gate == "margin" else None,
 
-            # z-score value, and the active gate whatever it is (max is in "max_score")
-            "zscore": zscore,
+            # the active gate whatever it is (max is in "max_score")
             "gate_value": gate_value,
             "gate_cutoff": gate_cutoff,
             "gate_passed": admitted,
