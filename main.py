@@ -17,14 +17,14 @@ from services.QueryAnalyser import QueryAnalyser
 
 
 DATA_DIR = os.path.join(BASE_DIR, "data")
-RESULTS_DIR = os.path.join(BASE_DIR, "strongest_llm_medmcqa") 
+RESULTS_DIR = os.path.join(BASE_DIR, "multiple_pool_mmlu_main") 
 
 VERBOSE = False
 
-APPLY_GATE = False 
+APPLY_GATE = True 
 GATE = "gap"    # "gap" or "margin" or "max"
 
-CONDITIONS = [3,5,8,10,12,14]
+CONDITIONS = [14]
 # CONDITIONS = [3,5,7,9]
 # CONDITIONS = [9]
 
@@ -41,10 +41,22 @@ MODEL_CONFIGS = [
 
 
     # MMLU 
+    dict(cls=SemanticRouter,     model_name="BAAI/bge-large-en-v1.5",                 gap_c0=0.0414378404724972,    gap_c1=0.0258604648943965),
+    dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-0.6B",              gap_c0=0.0656028415682195,    gap_c1=0.0310740313710783),
+    dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-4B",                gap_c0=0.0422606686361122,    gap_c1=0.0377345378031683),
+    dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-8B",                gap_c0=0.0450064337793612,    gap_c1=0.0320985377434572),
+    dict(cls=SemanticRouter,     model_name="sentence-transformers/all-MiniLM-L6-v2", gap_c0=0.0591920715547621,    gap_c1=0.0373567435186182),
+    dict(cls=ColBERTRouter,      model_name="colbert-ir/colbertv2.0",                 gap_c0=0.0288773592483827,    gap_c1=0.0338278594519532),
+    dict(cls=ColBERTRouter,      model_name="lightonai/Reason-ModernColBERT",         gap_c0=0.009402908231611,     gap_c1=0.0143608883834988),
+    dict(cls=ColBERTRouter,      model_name="LiquidAI/LFM2-ColBERT-350M",             gap_c0=0.0004168144807071,    gap_c1=0.0006800418008519),
+    dict(cls=ColBERTRouter,      model_name="mixedbread-ai/mxbai-colbert-large-v1",   gap_c0=0.0708325129249966,    gap_c1=0.030293833348334),
+    dict(cls=CrossEncoderRouter, model_name="BAAI/bge-reranker-v2-m3",                gap_c0=-2.817241357735089e-05, gap_c1=6.552021866976728e-05),
+    dict(cls=CrossEncoderRouter, model_name="mixedbread-ai/mxbai-rerank-large-v2",    gap_c0=-0.0659658628073286,   gap_c1=0.1814973089698127),
+    dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-0.6B",               gap_c0=0.4932341604194318,    gap_c1=0.6281111330374358),
+    dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-4B",                 gap_c0=0.7619168450102123,    gap_c1=0.5764531084422818),
+    dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-8B",                 gap_c0=0.4553012840843541,    gap_c1=0.8689560175683376),
 
 
-
-    
     # MEDMCQA
     # dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-0.6B", gap_c0=0.057401, gap_c1=0.032875),
     # dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-4B",   gap_c0=0.053238, gap_c1=0.019881),
@@ -75,13 +87,12 @@ MODEL_CONFIGS = [
     # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-4B",         zscore_c0=0.65949, zscore_c1=0.66648),
     # dict(cls=ColBERTRouter,      model_name="lightonai/Reason-ModernColBERT", zscore_c0=0.48782, zscore_c1=0.83210),
 
-
     # dict(cls=QueryAnalyser, model_name="qwen2.5:14b"),
     # dict(cls=QueryAnalyser, model_name="qwen2.5:32b"),
     # dict(cls=QueryAnalyser, model_name="phi4:14b"),
     # dict(cls=QueryAnalyser, model_name="qwen2.5:7b"),
     # dict(cls=QueryAnalyser, model_name="llama3.1:8b"),
-    dict(cls=QueryAnalyser, model_name="qwen3:32b"),
+    # dict(cls=QueryAnalyser, model_name="qwen3:32b"),
 ]
 
 
@@ -100,11 +111,10 @@ def run_all():
     succeeded = 0
 
     for k in CONDITIONS:
-        # service_desc_path = os.path.join(DATA_DIR, "dataset", f"service_descriptions_{k}.json")
-        service_desc_path = os.path.join(DATA_DIR, "dataset", f"medmcqa_service_descriptions_{k}.json")
-        dataset_path = os.path.join(DATA_DIR, "dataset", f"medmcqa_test_eval_service_{k}_mmlu_general.csv")
-        # dataset_path = os.path.join(DATA_DIR, "dataset", f"mmlu_test_eval_service_{k}_300.csv")
-        # dataset_path = os.path.join(DATA_DIR, "dataset", f"mmlu_test_eval_service_{k}_prop.csv")
+        service_desc_path = os.path.join(DATA_DIR, "dataset", f"service_descriptions_{k}.json")
+        # service_desc_path = os.path.join(DATA_DIR, "dataset", f"medmcqa_service_descriptions_{k}.json")
+        # dataset_path = os.path.join(DATA_DIR, "dataset", f"medmcqa_test_eval_service_{k}_mmlu_general.csv")
+        dataset_path = os.path.join(DATA_DIR, "dataset", f"mmlu_test_eval_service_{k}_300.csv")
         # dataset_path = os.path.join(DATA_DIR, "dataset", f"dummy_general.csv")
         
 
@@ -143,15 +153,13 @@ def run_all():
                         verbose=VERBOSE,
                         apply_threshold=APPLY_GATE,
                         gate=GATE,
-                        form=FORM,
                         gap_c0=cfg.get("gap_c0"),
                         gap_c1=cfg.get("gap_c1"),
                         margin_c0=cfg.get("margin_c0"),
                         margin_c1=cfg.get("margin_c1"),
                         max_c0=cfg.get("max_c0"),
                         max_c1=cfg.get("max_c1"),
-                        zscore_c0=cfg.get("zscore_c0"),
-                        zscore_c1=cfg.get("zscore_c1"),
+
                         fixed_threshold=cfg.get("fixed_threshold"),
                 )
 
