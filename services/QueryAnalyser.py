@@ -136,44 +136,37 @@ class QueryAnalyser(RouterBase):
             print(f"  raw model output: {raw_label!r}")
             print(f"  -> {predicted_label} | {latency_ms:.1f}ms")
 
+
         return {
             "routing_method": self.routing_method,
             "query": query,
+
             "raw_response": raw_label,
- 
             "predicted_label": predicted_label,
             "top_candidate": predicted_label,
- 
+
             "model_name": self.model_name,
- 
+
             "latency_ms": latency_ms,
- 
+
             "max_score": None,
             "median_score": None,
             **{f"{name}_score": None for name in self.services},
- 
+
             "apply_threshold": None,
- 
+
+            "gate": None,
+
             "gap": None,
             "gap_cutoff": None,
             "gap_passed": None,
+
+            "margin": None,
+            "margin_cutoff": None,
+            "margin_passed": None,
+
+            "gate_value": None,
+            "gate_cutoff": None,
+            "gate_passed": None,
         }
 
-
-# if __name__ == "__main__":
-#     analyser = QueryAnalyser(
-#         service_desc_path="../data/dataset/service_descriptions_3.json",
-#         model_name="qwen2.5:14b",
-#         verbose=True,
-#     )
-
-#     test_queries = [
-#         "Find the degree for the given field extension Q(sqrt(2), sqrt(3)) over Q.",
-#         "Why is the sky blue?",
-#         "Which of the following statements is true?",
-#     ]
-
-#     for query in test_queries:
-#         print(f"\n--- query: {query[:60]}... ---")
-#         result = analyser.route(query)
-#         print(f"result dict: {result}")
