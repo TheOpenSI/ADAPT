@@ -1,6 +1,10 @@
-import pandas as pd
-from threshold_base import ThresholdBase
+import os
+import sys
 
+sys.path.append(f"{os.path.dirname(os.path.abspath(__file__))}/../..")
+
+import pandas as pd
+from ablation.threshold_base import ThresholdBase
 
 class FixedThreshold(ThresholdBase):
     tag = "fixed"

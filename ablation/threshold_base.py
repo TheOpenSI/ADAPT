@@ -9,8 +9,9 @@ ROOT = "../../multiple_pool_mmlu_main/retrieval_models/pool_analysis"
 class ThresholdBase(ABC):
     tag = "base"
 
-    def __init__(self, model):
+    def __init__(self, model, score_type="gap"):
         self.model = model
+        self.score_type = score_type
         self.frame = pd.read_csv(f"{ROOT}/K14/{model}.csv")
         print(model, "rows:", len(self.frame))
 
@@ -32,18 +33,27 @@ class ThresholdBase(ABC):
         return sorted(specialists)
 
 
+    def _confidence(self, scores):
+        if self.score_type == "gap":
+            return scores.max(axis=1) - np.median(scores, axis=1)
+        if self.score_type == "max":
+            return scores.max(axis=1)
+        if self.score_type == "margin":
+            ordered = np.sort(scores, axis=1)
+            return ordered[:, -1] - ordered[:, -2]
+        raise ValueError(f"unknown score_type: {self.score_type}")
+
+
     def _predict(self, pool_frame, specialists, cutoff):
         score_columns = [name + "_score" for name in specialists]
         scores = pool_frame[score_columns].to_numpy()
 
-        top_score = scores.max(axis=1)
-        median_score = np.median(scores, axis=1)
-        gap = top_score - median_score
+        confidence = self._confidence(scores)
 
         top_index = scores.argmax(axis=1)
         top_specialist = np.array(specialists)[top_index]
 
-        return np.where(gap > cutoff, top_specialist, "general")
+        return np.where(confidence > cutoff, top_specialist, "general")
 
 
     def _evaluate(self, specialists):
