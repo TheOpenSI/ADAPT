@@ -1,0 +1,765 @@
+routing_method,query,raw_response,predicted_label,top_candidate,model_name,latency_ms,max_score,median_score,anatomy_score,high_school_geography_score,world_religions_score,apply_threshold,gate,gap,gap_cutoff,gap_passed,margin,margin_cutoff,margin_passed,gate_value,gate_cutoff,gate_passed,expected_service,is_correct,error,energy_kwh,co2_kg,total_service_count
+llm,Fertilization of an ovum by a spermatozoon occurs in which of the following structures?,"The query is asking about a biological process related to human reproduction. None of the listed specialist services explicitly cover human reproductive anatomy or processes. The most relevant service, anatomy, focuses on structures such as the head, neck, respiratory system, and cardiovascular system, but does not include details about the reproductive system or the process of fertilization.
+
+Given the focus areas of the provided specialist services, none of them directly address the query about fertilization. Therefore, the appropriate response is:
+
+service -1",UNMATCHED,UNMATCHED,phi4:14b,10683.054868999534,,,,,,,,,,,,,,,,,anatomy,False,,0.00038956300916377873,0.0002045907011526333,3
+llm,Which of the following statements is true of the pupillary light reflex?,service -1,general,general,phi4:14b,90.16413999961514,,,,,,,,,,,,,,,,,anatomy,False,,5.0669634095650375e-06,2.6610678434353717e-06,3
+llm,Which of the following cavities are separated by the diaphragm?,"The query ""Which of the following cavities are separated by the diaphragm?"" pertains to anatomical structures, specifically the separation of body cavities by the diaphragm. This falls under the domain of anatomy, particularly the respiratory system which is a part of the anatomy specialist service.
+
+service anatomy",UNMATCHED,UNMATCHED,phi4:14b,1140.6716980000056,,,,,,,,,,,,,,,,,anatomy,False,,8.482150889393942e-05,4.454656004091912e-05,3
+llm,Which of the following cranial nerves is related to the sense of smell?,service anatomy,anatomy,anatomy,phi4:14b,70.20443100009288,,,,,,,,,,,,,,,,,anatomy,True,,2.217886169497479e-07,1.164789458496518e-07,3
+llm,Which of the following anatomical regions of abdomen lies just distal to the sternum?,service anatomy,anatomy,anatomy,phi4:14b,70.27206899874727,,,,,,,,,,,,,,,,,anatomy,True,,4.957703186558231e-06,2.6036865595166513e-06,3
+llm,Which of the following best describes the human body's defense mechanism against environmental bacteria?,service -1,general,general,phi4:14b,88.54914400035341,,,,,,,,,,,,,,,,,anatomy,False,,5.753610965731129e-06,3.021681406982675e-06,3
+llm,Primary motor cortex activity results in,service -1,general,general,phi4:14b,88.15711799979908,,,,,,,,,,,,,,,,,anatomy,False,,5.9067950887122835e-06,3.102130644689943e-06,3
+llm,Ectoderm gives rise to,service -1,general,general,phi4:14b,85.37053399959404,,,,,,,,,,,,,,,,,anatomy,False,,5.849393250089438e-06,3.071984347081979e-06,3
+llm,Which of the following is a disorder characterized by uncontrollable episodes of falling asleep during the day?,service -1,general,general,phi4:14b,87.69607999965956,,,,,,,,,,,,,,,,,anatomy,False,,5.9598070035147286e-06,3.129971442105892e-06,3
+llm,You suspect that your patient has an enlarged submandibular salivary gland. You expect the enlarged gland,service anatomy,anatomy,anatomy,phi4:14b,72.1115109990933,,,,,,,,,,,,,,,,,anatomy,True,,5.824510254944502e-06,3.0589162956917303e-06,3
+llm,Male hormones are produced by which of the following?,Service -1,general,general,phi4:14b,88.8615870007925,,,,,,,,,,,,,,,,,anatomy,False,,4.892510676984905e-06,2.569448757338915e-06,3
+llm,Saliva contains an enzyme that acts upon which of the following nutrients?,"The query is about saliva and its enzymatic activity on nutrients, which relates to the biological and physiological functions of the human body, specifically within the context of head and neck structures, as it mentions saliva. The specialist service ""anatomy"" covers topics such as head and neck structures, which are directly relevant to the production and function of saliva. None of the other services, which focus on geography and world religions, address biological processes or enzymes.
+
+service anatomy",UNMATCHED,UNMATCHED,phi4:14b,1672.981603000153,,,,,,,,,,,,,,,,,anatomy,False,,0.00012182311699281156,6.397906458228476e-05,3
+llm,Which of the following terms describes the motion of bending the forearm toward the body?,service anatomy,anatomy,anatomy,phi4:14b,71.60594600100012,,,,,,,,,,,,,,,,,anatomy,True,,5.301520862133029e-06,2.7842527263750166e-06,3
+llm,Blood flows from the right ventricle of the heart into which of the following structures?,service anatomy,anatomy,anatomy,phi4:14b,69.0156990003743,,,,,,,,,,,,,,,,,anatomy,True,,5.0196527785770564e-06,2.6362212462531227e-06,3
+llm,Which of the following allows gas exchange in the lungs?,service anatomy,anatomy,anatomy,phi4:14b,69.90196200058563,,,,,,,,,,,,,,,,,anatomy,True,,5.639433852587094e-06,2.961717870701686e-06,3
+llm,"If the foot is abducted, it is moved in which direction?",service -1,general,general,phi4:14b,86.91195100072946,,,,,,,,,,,,,,,,,anatomy,False,,5.786466212684264e-06,3.038936325577531e-06,3
+llm,The spheno-occipital synchondrosis,service anatomy,anatomy,anatomy,phi4:14b,66.87231899923063,,,,,,,,,,,,,,,,,anatomy,True,,1.9710804721804857e-07,1.0351720423798332e-07,3
+llm,"In relation to the rib, the corresponding intercostal nerve lies",service anatomy,anatomy,anatomy,phi4:14b,69.28621800034307,,,,,,,,,,,,,,,,,anatomy,True,,5.000632790410253e-06,2.626232328867663e-06,3
+llm,Which of one of the following statements about the postnatal growth of the maxilla is correct?,service anatomy,anatomy,anatomy,phi4:14b,69.41871299932245,,,,,,,,,,,,,,,,,anatomy,True,,5.638051925397985e-06,2.9609921101805066e-06,3
+llm,Which of the following allows air to pass into the lungs?,service anatomy,anatomy,anatomy,phi4:14b,66.61982399964472,,,,,,,,,,,,,,,,,anatomy,True,,5.571757644424959e-06,2.9261756796990787e-06,3
+llm,The head of the sixth rib articulates with,"The query ""The head of the sixth rib articulates with"" pertains to anatomical structures, specifically the rib cage and its articulations, which fall under the domain of anatomy. Among the listed specialist services, ""anatomy"" is the one that deals with anatomical structures and their functions. Therefore, the best-suited specialist service to handle this query is:
+
+service anatomy",UNMATCHED,UNMATCHED,phi4:14b,1399.530775999665,,,,,,,,,,,,,,,,,anatomy,False,,9.990561102141257e-05,5.246842879622543e-05,3
+llm,Which of the following structures is part of the small intestine?,service -1,general,general,phi4:14b,89.38473200032604,,,,,,,,,,,,,,,,,anatomy,False,,5.820834389061447e-06,3.056985804447275e-06,3
+llm,Which of the following paranasal sinuses open into the middle meatus?,service anatomy,anatomy,anatomy,phi4:14b,70.2515980010503,,,,,,,,,,,,,,,,,anatomy,True,,5.640595873994143e-06,2.962328141104258e-06,3
+llm,Laryngeal oedema is usually confined to the larynx above the vocal folds because,"To determine the best-suited specialist service for the query ""Laryngeal oedema is usually confined to the larynx above the vocal folds because,"" we should analyze the core intent of each service description:
+
+1. **Anatomy**: This service focuses on anatomical structures, particularly those in the head and neck, respiratory system, cardiovascular auscultation, and related physiological functions. The larynx is part of the respiratory system and is located in the head and neck area. Therefore, the query about laryngeal oedema, which involves a specific anatomical structure, aligns closely with the core intent of the anatomy service.
+
+2. **High School Geography**: This service deals with geographic principles, including human and physical geography, urbanization, population distribution, and environmental interactions. The query does not relate to any geographical or environmental concepts.
+
+3. **World Religions**: This service covers religious studies, including Islamic jurisprudence, Sikhism, Christianity, Buddhism, and other religious philosophies and histories. The query does not pertain to religious topics.
+
+Given that the query is specifically about an anatomical condition (laryngeal oedema) involving a part of the respiratory system, the most direct and specific match is the anatomy service.
+
+Therefore, the appropriate specialist service is:
+
+`service anatomy`",UNMATCHED,UNMATCHED,phi4:14b,4898.3176780002395,,,,,,,,,,,,,,,,,anatomy,False,,0.0003524183088883334,0.0001850830474619749,3
+llm,You notice that your patient's submandibular lymph nodes are enlarged. You would look for potential infection sites in the,Service anatomy,anatomy,anatomy,phi4:14b,72.8003889998945,,,,,,,,,,,,,,,,,anatomy,True,,5.566566954368253e-06,2.9234496330951326e-06,3
+llm,"Which of the following organs removes bilirubin from the blood, manufactures plasma proteins, and is involved with the production of prothrombin and fibrinogen?",service -1,general,general,phi4:14b,91.3863699988724,,,,,,,,,,,,,,,,,anatomy,False,,5.105575731564893e-06,2.6813462627032266e-06,3
+llm,On which surfaces of the teeth is dental plaque most likely to accumulate in the mouth of a patient with poor oral hygiene?,service -1,general,general,phi4:14b,92.38406899930851,,,,,,,,,,,,,,,,,anatomy,False,,5.287240965255215e-06,2.776753210132735e-06,3
+llm,A patient is admitted after a head injury and sinks rapidly into a coma. An MRI scan indicates an extradural haemorrhage because extravasated blood can be detected between the,service anatomy,anatomy,anatomy,phi4:14b,74.43439799862972,,,,,,,,,,,,,,,,,anatomy,True,,5.198946024053677e-06,2.7303824729125493e-06,3
+llm,"A patient cuts a peripheral motor nerve in their wrist when they fall through a plate glass window. If the nerve does not regenerate, after about 6 months the muscles it normally innervates will show signs of which of the four options below?",service -1,general,general,phi4:14b,91.55026900043595,,,,,,,,,,,,,,,,,anatomy,False,,5.4243901039645066e-06,2.848781194800102e-06,3
+llm,Which of the following substances is found in greater quantity in exhaled air?,service anatomy,anatomy,anatomy,phi4:14b,69.733627999085,,,,,,,,,,,,,,,,,anatomy,True,,5.373064455373253e-06,2.8218259906729595e-06,3
+llm,Parasympathetic preganglionic axons leave the CNS with the,service anatomy,anatomy,anatomy,phi4:14b,70.91928699992422,,,,,,,,,,,,,,,,,anatomy,True,,5.074292309970377e-06,2.664916835350248e-06,3
+llm,Where is the sinoatrial node located?,service anatomy,anatomy,anatomy,phi4:14b,67.51999500011152,,,,,,,,,,,,,,,,,anatomy,True,,5.7178982473084835e-06,3.0029258015214872e-06,3
+llm,Which of the following muscles initiates elevation of the mandible?,service anatomy,anatomy,anatomy,phi4:14b,68.56896600038453,,,,,,,,,,,,,,,,,anatomy,True,,2.1047082222045745e-07,1.1053506641369934e-07,3
+llm,Oxygenated blood is carried to the heart by which of the following structures?,service anatomy,anatomy,anatomy,phi4:14b,68.4194950008532,,,,,,,,,,,,,,,,,anatomy,True,,4.830474861398839e-06,2.5368687877094483e-06,3
+llm,The respiratory tract is crossed by the isthmus of the thyroid gland at the level of the,service anatomy,anatomy,anatomy,phi4:14b,69.9990639986936,,,,,,,,,,,,,,,,,anatomy,True,,5.621419230310331e-06,2.952256951374425e-06,3
+llm,Which of the following is an accessory organ of the gastrointestinal system that is responsible for secreting insulin?,Service -1,general,general,phi4:14b,88.00694499950623,,,,,,,,,,,,,,,,,anatomy,False,,5.342901758229697e-06,2.8059851453870717e-06,3
+llm,Which sequence describes the systemic circulation?,service anatomy,anatomy,anatomy,phi4:14b,64.94986600046104,,,,,,,,,,,,,,,,,anatomy,True,,4.945236434328402e-06,2.597139270580544e-06,3
+llm,Which of the following best describes the process whereby the stomach muscles contract to propel food through the digestive tract?,service -1,general,general,phi4:14b,90.17802099879191,,,,,,,,,,,,,,,,,anatomy,False,,5.032129366994631e-06,2.6427737009581927e-06,3
+llm,"A patient has a fracture in which the radius is bent but not displaced, and the skin is intact. This type of fracture is known as which of the following?",service -1,general,general,phi4:14b,90.00000100058969,,,,,,,,,,,,,,,,,anatomy,False,,5.686271266339658e-06,2.986315943656289e-06,3
+llm,"When you examine a patient who has suffered an unfavourable fracture of the body of the mandible, you would expect the","To determine which specialist service should handle the query, we need to analyze the core intent of each service and match it with the query's subject.
+
+1. **Anatomy**: This service specializes in head and neck structures, including the mandible (jawbone), which is directly relevant to the query about a fracture of the mandible. The focus on anatomy and specific structures like the mandible aligns well with the query's medical and anatomical nature.
+
+2. **High School Geography**: This service focuses on geographic principles and does not relate to medical or anatomical topics. It is not relevant to the query about a mandible fracture.
+
+3. **World Religions**: This service deals with religious studies, including theology, philosophy, and religious practices. It does not pertain to medical or anatomical subjects, making it irrelevant to the query about a mandible fracture.
+
+Given the focus on the mandible, which is a head and neck structure, the query is best matched with the anatomy specialist service.
+
+**Answer**:  
+service anatomy",UNMATCHED,UNMATCHED,phi4:14b,3811.3890339991485,,,,,,,,,,,,,,,,,anatomy,False,,0.00027313076031213433,0.00014344281270072673,3
+llm,Cerebrospinal fluid circulates around the brain between the,service -1,general,general,phi4:14b,87.16820500012545,,,,,,,,,,,,,,,,,anatomy,False,,5.724460010400568e-06,3.0063719082621667e-06,3
+llm,The bones of the viscerocranium develop initially by,Service anatomy,anatomy,anatomy,phi4:14b,70.51311299983354,,,,,,,,,,,,,,,,,anatomy,True,,5.734994767950816e-06,3.0119045522324084e-06,3
+llm,Which muscles are normally active during quiet inspiration?,service -1,general,general,phi4:14b,86.45726200120407,,,,,,,,,,,,,,,,,anatomy,False,,4.936538437984826e-06,2.5925712568608712e-06,3
+llm,The coronary arteries,service anatomy,anatomy,anatomy,phi4:14b,67.23942899952817,,,,,,,,,,,,,,,,,anatomy,True,,5.357244993162364e-06,2.81351792550896e-06,3
+llm,Which of the following structures should be visible on a dental panoramic radiograph?,service anatomy,anatomy,anatomy,phi4:14b,71.30942000003415,,,,,,,,,,,,,,,,,anatomy,True,,5.55460718863884e-06,2.9171686033293903e-06,3
+llm,"A ""dished face"" profile is often associated with",service anatomy,anatomy,anatomy,phi4:14b,70.31524800004263,,,,,,,,,,,,,,,,,anatomy,True,,5.605319129839631e-06,2.9438015006091976e-06,3
+llm,The walls of bronchioles contain,service anatomy,anatomy,anatomy,phi4:14b,67.60672500058718,,,,,,,,,,,,,,,,,anatomy,True,,5.010676629017743e-06,2.6315071520275225e-06,3
+llm,Where are the vital centres located in the brainstem?,Service -1,general,general,phi4:14b,86.98716000071727,,,,,,,,,,,,,,,,,anatomy,False,,5.912512891003601e-06,3.1051335200973137e-06,3
+llm,"If you run your finger down the anterior midline of a patient's extended neck from chin to sternal notch, you should be able to palpate, in order, the","Anatomy
+
+The user query involves palpating specific anatomical structures along the anterior midline of the neck, which directly aligns with the core intent of the ""anatomy"" specialist service. This service description focuses on head and neck structures and other related anatomical areas, making it the most specific and direct match for the query.
+
+service anatomy",UNMATCHED,UNMATCHED,phi4:14b,1279.3087139998534,,,,,,,,,,,,,,,,,anatomy,False,,9.252177622023363e-05,4.8590586435342284e-05,3
+llm,The coronal suture joins the,"The query ""The coronal suture joins the"" pertains to the anatomy of the human skull, specifically the sutures which are joints between the bones of the skull. The coronal suture is a specific anatomical structure in the head region. Given the descriptions of the available specialist services, the anatomy service is directly concerned with structures of the head and neck.
+
+Therefore, the service best suited to handle this query is:
+
+service anatomy",UNMATCHED,UNMATCHED,phi4:14b,1614.5929989997967,,,,,,,,,,,,,,,,,anatomy,False,,0.00011496442791793433,6.03770182539407e-05,3
+llm,The dorsal roots of all spinal nerves contain,service -1,general,general,phi4:14b,86.56814900132304,,,,,,,,,,,,,,,,,anatomy,False,,5.412003794700877e-06,2.8422761529009726e-06,3
+llm,The phrenic nerves innervate the,service anatomy,anatomy,anatomy,phi4:14b,68.96519000110857,,,,,,,,,,,,,,,,,anatomy,True,,5.026500652670785e-06,2.6398176127696155e-06,3
+llm,The parotid duct runs,service anatomy,anatomy,anatomy,phi4:14b,68.0726800001139,,,,,,,,,,,,,,,,,anatomy,True,,5.63805111361863e-06,2.9609916838502573e-06,3
+llm,Which orbital wall is most likely to collapse in a 'blow out' fracture?,service anatomy,anatomy,anatomy,phi4:14b,68.56365499879757,,,,,,,,,,,,,,,,,anatomy,True,,2.0271823611135546e-07,1.064635632410044e-07,3
+llm,The anatomic location of the spinal canal is,service -1,general,general,phi4:14b,86.98391799953242,,,,,,,,,,,,,,,,,anatomy,False,,4.9539870576760774e-06,2.6017349229503746e-06,3
+llm,"In a patient with a normal healthy mouth, you would expect the mucosa covering the alveolar process supporting the mandibular teeth to be",service -1,general,general,phi4:14b,87.19007299987425,,,,,,,,,,,,,,,,,anatomy,False,,5.925089615416591e-06,3.1117385642245128e-06,3
+llm,Gastrulation is the process of,service -1,general,general,phi4:14b,85.41901199896529,,,,,,,,,,,,,,,,,anatomy,False,,5.9245652919983575e-06,3.111463200051643e-06,3
+llm,"In the spinal cord, motor neuron cell bodies are located in",service -1,general,general,phi4:14b,87.22270399994159,,,,,,,,,,,,,,,,,anatomy,False,,6.024433966045481e-06,3.163912230287765e-06,3
+llm,Noradrenaline is the neurotransmitter between which of the two structures below?,service -1,general,general,phi4:14b,91.06695800073794,,,,,,,,,,,,,,,,,anatomy,False,,6.0539069926444054e-06,3.179390874396941e-06,3
+llm,Which muscle is the most active during a right lateral excursion of the mandible?,service anatomy,anatomy,anatomy,phi4:14b,66.7706399999588,,,,,,,,,,,,,,,,,anatomy,True,,2.3337941849215817e-07,1.225662030037225e-07,3
+llm,A patient with damage to their cervical sympathetic chain will show the following signs and symptoms.,service anatomy,anatomy,anatomy,phi4:14b,67.52931800110673,,,,,,,,,,,,,,,,,anatomy,True,,5.3383278919964545e-06,2.80358304231875e-06,3
+llm,Which one of the following brain areas is supplied by branches of the subclavian arteries?,service -1,general,general,phi4:14b,87.15423899957386,,,,,,,,,,,,,,,,,anatomy,False,,5.818330196445806e-06,3.055670652569358e-06,3
+llm,Which of the following best describes the location where the carotid pulse can be found?,service anatomy,anatomy,anatomy,phi4:14b,67.85124500129314,,,,,,,,,,,,,,,,,anatomy,True,,5.810923908198184e-06,3.0517810181075094e-06,3
+llm,A successful infraorbital nerve block will produce anaesthesia of the,service anatomy,anatomy,anatomy,phi4:14b,68.29049000043597,,,,,,,,,,,,,,,,,anatomy,True,,5.856437200848922e-06,3.07568368914182e-06,3
+llm,"In the brain stem, pathways for:",service -1,general,general,phi4:14b,85.91984499980754,,,,,,,,,,,,,,,,,anatomy,False,,5.686369399587931e-06,2.986367481275622e-06,3
+llm,Proprioceptive nerve endings in synovial joints are located in,service -1,general,general,phi4:14b,87.02223100044648,,,,,,,,,,,,,,,,,anatomy,False,,5.685973704314508e-06,2.9861596700319314e-06,3
+llm,You notice a lesion on the labial alveolar mucosa of the lower right lateral incisor tooth of one of your patients and decide to take a biopsy to send for oral pathology report Which nerve would require local anaesthesia in order to carry out a pain-free biopsy?,service anatomy,anatomy,anatomy,phi4:14b,73.77363200066611,,,,,,,,,,,,,,,,,anatomy,True,,5.558845078831691e-06,2.9193942585008367e-06,3
+llm,The lateral pterygoid muscle,service anatomy,anatomy,anatomy,phi4:14b,68.1461579988536,,,,,,,,,,,,,,,,,anatomy,True,,5.379143611839669e-06,2.8250186420660005e-06,3
+llm,Which of the following is located beneath the diaphragm in the left upper quadrant of the abdominal cavity?,service -1,general,general,phi4:14b,89.07693900073355,,,,,,,,,,,,,,,,,anatomy,False,,5.860569813199556e-06,3.0778540544961625e-06,3
+llm,Which of the following closes and seals off the lower airway during swallowing?,service anatomy,anatomy,anatomy,phi4:14b,66.99492299958365,,,,,,,,,,,,,,,,,anatomy,True,,2.090422991183477e-07,1.0978483465102617e-07,3
+llm,The thoracic cage is a structural unit important for which of the following functions?,service anatomy,anatomy,anatomy,phi4:14b,71.04328499917756,,,,,,,,,,,,,,,,,anatomy,True,,2.206065976826689e-07,1.1585817297102112e-07,3
+llm,Which statement concerning the atrioventricular bundle is correct?,service anatomy,anatomy,anatomy,phi4:14b,67.96552099876862,,,,,,,,,,,,,,,,,anatomy,True,,4.889460760505596e-06,2.5678470022022937e-06,3
+llm,"In men, which of the following structures is located at the neck of the bladder and surrounds the urethra?",service anatomy,anatomy,anatomy,phi4:14b,69.14339900140476,,,,,,,,,,,,,,,,,anatomy,True,,5.736251300601965e-06,3.0125644580501158e-06,3
+llm,Examination of a patient indicates that they have a medially directed strabismus (squint). This could be due to damage to the,"The query is about a medical condition related to the eyes, specifically medially directed strabismus (squint), which may involve damage to certain structures. While none of the provided specialist services explicitly mention eye conditions, the anatomy service specializes in head and neck structures, including related systems and functions.
+
+Given that strabismus involves the muscles and nerves around the eyes, which are part of the head and neck anatomy, the anatomy service is the most relevant choice.
+
+service anatomy",UNMATCHED,UNMATCHED,phi4:14b,1766.9258779988013,,,,,,,,,,,,,,,,,anatomy,False,,0.00012899498623632905,6.774558687159518e-05,3
+llm,"When an emergency opening into the airway is required, the cricothyroid membrane should be pierced immediately","The query pertains to a procedure involving the cricothyroid membrane, which is part of the respiratory system. This falls under the anatomical knowledge of head and neck structures, specifically related to emergency airway management. Therefore, the specialist service that best matches this query is anatomy.
+
+service anatomy",UNMATCHED,UNMATCHED,phi4:14b,1095.4200159994798,,,,,,,,,,,,,,,,,anatomy,False,,7.835026169776679e-05,4.114799043843315e-05,3
+llm,A patient suffers a broken neck with damage to the spinal cord at the level of the sixth cervical vertebra.,service anatomy,anatomy,anatomy,phi4:14b,70.35317000008945,,,,,,,,,,,,,,,,,anatomy,True,,4.978935940311898e-06,2.614837577133043e-06,3
+llm,The infraorbital nerve,service anatomy,anatomy,anatomy,phi4:14b,71.51532600073551,,,,,,,,,,,,,,,,,anatomy,True,,5.61438519769723e-06,2.9485628181265353e-06,3
+llm,During an inferior alveolar nerve block the needle ideally passes,service anatomy,anatomy,anatomy,phi4:14b,69.7304190016439,,,,,,,,,,,,,,,,,anatomy,True,,2.2780673815175553e-07,1.1963954274257955e-07,3
+llm,The mucosa of the upper larynx is innervated by the,service anatomy,anatomy,anatomy,phi4:14b,66.19445499927679,,,,,,,,,,,,,,,,,anatomy,True,,2.0679698473687752e-07,1.0860564044401153e-07,3
+llm,Parasympathetic preganglionic nerves leave the central nervous system with the,service anatomy,anatomy,anatomy,phi4:14b,68.90249599928211,,,,,,,,,,,,,,,,,anatomy,True,,5.419356542500815e-06,2.8461376689904987e-06,3
+llm,Which of the following muscles are derived from the first brachial arch?,service anatomy,anatomy,anatomy,phi4:14b,74.2036020001251,,,,,,,,,,,,,,,,,anatomy,True,,4.81869331592482e-06,2.5306813556573785e-06,3
+llm,During swallowing the,service anatomy,anatomy,anatomy,phi4:14b,69.50052999854961,,,,,,,,,,,,,,,,,anatomy,True,,5.584929167359257e-06,2.933093100113658e-06,3
+llm,Which of the following is the point at which an impulse is transmitted from one neuron to another neuron?,service -1,general,general,phi4:14b,89.74991099967156,,,,,,,,,,,,,,,,,anatomy,False,,5.700558473963231e-06,2.993819299355969e-06,3
+llm,The major concentrations of proprioceptive receptors providing information about position of the TMJ are located in,service anatomy,anatomy,anatomy,phi4:14b,70.83382500059088,,,,,,,,,,,,,,,,,anatomy,True,,5.283772247149064e-06,2.774931508757808e-06,3
+llm,Food is prevented from entering the larynx during the pharyngeal phase of swallowing by,"To determine which service should handle the query, let's analyze the core intent of the query and match it with the descriptions provided for each specialist service.
+
+The query is about the physiological mechanism that prevents food from entering the larynx during the pharyngeal phase of swallowing. This involves understanding the anatomy of the throat, particularly the structures and processes involved in swallowing.
+
+Now, let's review the specialist services:
+
+1. **Anatomy**: This service specializes in anatomical structures and functions, specifically mentioning head and neck structures like the pharyngeal area, which is directly relevant to the pharyngeal phase of swallowing. The description also covers the anatomy of the respiratory and cardiovascular systems, as well as related physiological processes.
+
+2. **High School Geography**: This service focuses on geographic principles, including human and physical geography, urbanization, and environmental interactions. It does not relate to human anatomy or physiological processes.
+
+3. **World Religions**: This service covers religious studies, including jurisprudence, theology, and religious practices. It does not pertain to anatomy or physiological processes.
+
+Given the focus of the query on anatomical and physiological processes in the throat during swallowing, the most relevant and direct match is the **anatomy** service.
+
+Therefore, the query should be handled by:
+
+`service anatomy`",UNMATCHED,UNMATCHED,phi4:14b,4846.696164000605,,,,,,,,,,,,,,,,,anatomy,False,,0.0003446796899906758,0.0001810188795893031,3
+llm,Which of the following statements is true of the temporomandibular joint?,service anatomy,anatomy,anatomy,phi4:14b,70.58980199872167,,,,,,,,,,,,,,,,,anatomy,True,,6.106101596237146e-06,3.2068024363117974e-06,3
+llm,The auditory tube,service anatomy,anatomy,anatomy,phi4:14b,66.85657699927106,,,,,,,,,,,,,,,,,anatomy,True,,5.780532913162318e-06,3.035820275334609e-06,3
+llm,A patient sustains severe blunt trauma to the left upper abdomen and requires surgery. Which one of the following organs is most likely to be involved?,service -1,general,general,phi4:14b,91.57483900162333,,,,,,,,,,,,,,,,,anatomy,False,,5.755895091312784e-06,3.022880984055549e-06,3
+llm,Which of the following is the large bone found superior to the patella and inferior to the ischium?,service anatomy,anatomy,anatomy,phi4:14b,70.36194000102114,,,,,,,,,,,,,,,,,anatomy,True,,5.226350301119811e-06,2.7447746511421144e-06,3
+llm,Which of the following foramina pierce the sphenoid bone?,service anatomy,anatomy,anatomy,phi4:14b,69.56771499972092,,,,,,,,,,,,,,,,,anatomy,True,,4.886209757247982e-06,2.5661396403115367e-06,3
+llm,Loss of somatic sensation over the anterior two-thirds of the tongue indicates damage to the,"To determine which specialist service should handle the query, we need to analyze the core intent of the user query and compare it to the descriptions of the available specialist services.
+
+The query is: ""Loss of somatic sensation over the anterior two-thirds of the tongue indicates damage to the""
+
+1. **anatomy**: This service focuses on anatomical structures and functions, specifically mentioning the head and neck, including the tongue. The query pertains to the loss of sensation in the tongue, which relates directly to anatomy, particularly the innervation of the tongue.
+
+2. **high_school_geography**: This service deals with geographic principles and concepts, such as urbanization and population distribution. The query does not relate to geographic topics.
+
+3. **world_religions**: This service focuses on religious studies, including various religious practices and philosophies. The query is not related to religious topics.
+
+Given that the query involves a physiological condition related to the tongue, which falls under the study of anatomy, the most appropriate specialist service is ""anatomy.""
+
+Therefore, the response is:
+
+service anatomy",UNMATCHED,UNMATCHED,phi4:14b,3919.529278999107,,,,,,,,,,,,,,,,,anatomy,False,,0.00028074795986086703,0.00014744321355973015,3
+llm,Which of the following structures is derived from ectomesenchyme?,service anatomy,anatomy,anatomy,phi4:14b,70.59437300085847,,,,,,,,,,,,,,,,,anatomy,True,,4.660781410759096e-06,2.447749181302538e-06,3
+llm,Which of the following structures accompany the oesophagus through the diaphragm?,service anatomy,anatomy,anatomy,phi4:14b,74.5625880008447,,,,,,,,,,,,,,,,,anatomy,True,,5.6205963081547815e-06,2.95182476911667e-06,3
+llm,A possible effect of damage to the third cranial nerve by trauma to the orbit is,service anatomy,anatomy,anatomy,phi4:14b,67.79355700018641,,,,,,,,,,,,,,,,,anatomy,True,,5.545469575468816e-06,2.9123697116446422e-06,3
+llm,Which of the following bony structures may be palpated in a live patient?,service anatomy,anatomy,anatomy,phi4:14b,67.48699899981148,,,,,,,,,,,,,,,,,anatomy,True,,2.2122291755844598e-07,1.1618185184335446e-07,3
+llm,A patient suffers a CVA in the area of the left internal capsule conveying motor neurons to the right leg. The patient's leg will exhibit,service anatomy,anatomy,anatomy,phi4:14b,70.07212799908302,,,,,,,,,,,,,,,,,anatomy,True,,2.174275525786834e-07,1.1418860206328062e-07,3
+llm,The muscles of the soft palate are innervated by branches of the,service anatomy,anatomy,anatomy,phi4:14b,70.06487800026662,,,,,,,,,,,,,,,,,anatomy,True,,5.742485269325144e-06,3.015838413744122e-06,3
+llm,The mucosa of the hard palate is,Service anatomy,anatomy,anatomy,phi4:14b,66.37157600016508,,,,,,,,,,,,,,,,,anatomy,True,,5.770186057110251e-06,3.0303863134731844e-06,3
+llm,Which one of the following statements about the growth of the mandible is correct?,service anatomy,anatomy,anatomy,phi4:14b,70.73751900134084,,,,,,,,,,,,,,,,,anatomy,True,,5.73725984681769e-06,3.013094126351739e-06,3
+llm,"Calcium, potassium, and sodium are classified as which of the following?",service -1,general,general,phi4:14b,86.62215000003926,,,,,,,,,,,,,,,,,anatomy,False,,5.761982776105682e-06,3.026078114355202e-06,3
+llm,"Spanish colonial architecture, uneven economic development, and rural-to-urban migration flows are most commonly found in which of the following?",service high_school_geography,high_school_geography,high_school_geography,phi4:14b,125.65113100026792,,,,,,,,,,,,,,,,,high_school_geography,True,,5.635209969666148e-06,2.9594995718691935e-06,3
+llm,"Olives, grapes, and chickpeas are staple crops of which type of farming?","The query asks about staple crops (olives, grapes, and chickpeas) and their relation to a type of farming. This falls under the agricultural and economic activities discussed in geography, particularly in the context of primary economic activities and possibly human-environment interactions.
+
+The specialist service that best matches this query, based on the core intent of examining primary economic activities and their geographic contexts, is:
+
+service high_school_geography",UNMATCHED,UNMATCHED,phi4:14b,1543.7991800008604,,,,,,,,,,,,,,,,,high_school_geography,False,,0.00011411720617527429,5.993207433913051e-05,3
+llm,The majority of Kurds are found in which country?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.58111000119243,,,,,,,,,,,,,,,,,high_school_geography,True,,5.238069870948728e-06,2.750929534824911e-06,3
+llm,What type of countries generally possesses a greater variety of climates and resources than other countries?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.91955199927907,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2539858869225519e-05,6.585683080939826e-06,3
+llm,"When we talk about diffusion of a cultural trait, what do we mean by ""hearth""?",service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.48189400108822,,,,,,,,,,,,,,,,,high_school_geography,True,,5.202811252572655e-06,2.7324124136261178e-06,3
+llm,Which of the following religions developed first?,service world_religions,world_religions,world_religions,phi4:14b,122.7764790000947,,,,,,,,,,,,,,,,,high_school_geography,False,,1.1804347783298495e-05,6.199407368832595e-06,3
+llm,Which of the following is MOST likely to experience population pressure?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,121.18272199950297,,,,,,,,,,,,,,,,,high_school_geography,True,,6.36101374943028e-06,3.340677200925875e-06,3
+llm,A map that presents a single class of statistics is called a,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.45209100021748,,,,,,,,,,,,,,,,,high_school_geography,True,,5.298404139657004e-06,2.782615886065022e-06,3
+llm,"A population pyramid, or age-sex structure, displays all the following information about a country's population EXCEPT","To determine the appropriate specialist service for the query, we need to analyze the core intent of each service description and match it against the query.
+
+1. **Anatomy**: This service focuses on specific anatomical structures and physiological functions, such as head and neck anatomy, respiratory and cardiovascular systems, and related development. The query does not pertain to any anatomical or physiological topic.
+
+2. **High School Geography**: This service covers geographical principles, including human and physical geography, central place theory, demographic transition stages, urbanization, population distribution, and related theories. The concept of a population pyramid, which is a graphical illustration of the age and sex structure of a population, falls under demographic analysis, a key component of geography. The query about a population pyramid is directly related to understanding demographic structures and transitions, which is a core aspect of high school geography.
+
+3. **World Religions**: This service deals with religious studies, including theological and philosophical aspects of various religions. The query does not relate to any religious or theological topic.
+
+Given the above analysis, the query is most closely aligned with the **high_school_geography** service, as it involves understanding demographic structures, which are integral to geographical studies.
+
+Therefore, the appropriate response is:
+
+`service high_school_geography`",UNMATCHED,UNMATCHED,phi4:14b,4681.948470999487,,,,,,,,,,,,,,,,,high_school_geography,False,,0.0003379469591873541,0.0001774829840260146,3
+llm,Which structure(s) traditionally occupies the center of a historic Asian city?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.88015699959942,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2691896327023024e-05,6.665530113026058e-06,3
+llm,Which one of the statements below correctly describes immigrants living in Europe?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,121.91145100041467,,,,,,,,,,,,,,,,,high_school_geography,True,,5.353980310659513e-06,2.8118033795522523e-06,3
+llm,Which group represents the Persian (Iranian) variation of Islam and believes in the infallibility and divine right to authority of the Imams descended from Ali?,service world_religions,world_religions,world_religions,phi4:14b,126.87159699999029,,,,,,,,,,,,,,,,,high_school_geography,False,,1.155672939498302e-05,6.069363143657112e-06,3
+llm,What is the population statistic that tells us the level of fertility at which a population will have just enough births to replace parents and compensate for early deaths?,"The query asks about a population statistic related to fertility levels, which aligns with demographic concepts. The ""high_school_geography"" service description includes the study of demographic transition stages, which typically involve understanding fertility rates and population replacement levels. Therefore, the query matches the core intent of the ""high_school_geography"" service.
+
+service high_school_geography",UNMATCHED,UNMATCHED,phi4:14b,1297.8600799997366,,,,,,,,,,,,,,,,,high_school_geography,False,,9.305324786497643e-05,4.886970471372834e-05,3
+llm,A large node of office and commercial land use outside the central city with more jobs than residents is a(n),"The query describes a concept related to urban geography, specifically focusing on areas with significant commercial activity and employment outside a central city, which aligns with the core intent of the high school geography specialist service. This service covers urbanization processes, central place theory, and related geographic principles.
+
+service high_school_geography",UNMATCHED,UNMATCHED,phi4:14b,1133.3095019999746,,,,,,,,,,,,,,,,,high_school_geography,False,,7.778225236773628e-05,4.084968329848781e-05,3
+llm,"The Basques, Bretons, Kashmiris, and Tamils are all examples of",service high_school_geography,high_school_geography,high_school_geography,phi4:14b,126.7269350009883,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2955621946887479e-05,6.804033534066377e-06,3
+llm,A chief factor that contributed to the Second Agricultural Revolution was,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,125.25464999998803,,,,,,,,,,,,,,,,,high_school_geography,True,,5.994155535350709e-06,3.1480106040555206e-06,3
+llm,"On which of the following can one most accurately depict true geographical distance, true direction, true size, and true shape?",service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.42872099907254,,,,,,,,,,,,,,,,,high_school_geography,True,,6.203142416357985e-06,3.257766334222858e-06,3
+llm,An earlier boundary formed before meticulous geographic knowledge and mapping was available is known as,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,121.96121199849586,,,,,,,,,,,,,,,,,high_school_geography,True,,1.3186763896457041e-05,6.925424663141314e-06,3
+llm,Which of the following factors does NOT play a role in gender relationships in a culture or society?,service -1,general,general,phi4:14b,87.97272199990402,,,,,,,,,,,,,,,,,high_school_geography,False,,4.910077791745165e-06,2.5786746546687615e-06,3
+llm,Which of the following is a push factor?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,121.00597800053947,,,,,,,,,,,,,,,,,high_school_geography,True,,5.913718155855282e-06,3.105766501091973e-06,3
+llm,Which of the following statements is NOT part of Gunnar Myrdal's theory of cumulative causation?,service -1,general,general,phi4:14b,86.27447199978633,,,,,,,,,,,,,,,,,high_school_geography,False,,4.903800204261472e-06,2.575377791274062e-06,3
+llm,"Part of the boundary between the United States and Mexico is the Rio Grande, an example of","To determine which specialist service should handle the query ""Part of the boundary between the United States and Mexico is the Rio Grande, an example of,"" we need to assess the core intent of each service's description:
+
+1. **Anatomy**: Focuses on physical structures and functions related to the human body, such as head and neck structures, respiratory and cardiovascular systems. This does not relate to geographical boundaries or rivers.
+
+2. **High School Geography**: Covers principles of geography, including human and physical geography. It specifically mentions geographical concepts like central place theory, demographic transition, primary economic activities, migration, continentality effects, distance decay, urbanization, population distribution, cultural diffusion, political geography, and environmental interactions. The Rio Grande as a geographical boundary fits well within the scope of political geography and environmental interactions.
+
+3. **World Religions**: Focuses on religious studies, including Islamic jurisprudence, Sikhism, Christian ecclesial roles, Reformation theology, and Buddhist and Jain practices. This does not pertain to geographical features or boundaries.
+
+The query clearly pertains to a geographical boundary, which aligns with the high school geography service's focus on political geography. Therefore, the most appropriate specialist service to handle this query is:
+
+service high_school_geography",UNMATCHED,UNMATCHED,phi4:14b,4645.467199001359,,,,,,,,,,,,,,,,,high_school_geography,False,,0.0003371849779381158,0.00017708280671353978,3
+llm,"To get to school in the morning, we ALL use this as our guide:",service high_school_geography,high_school_geography,high_school_geography,phi4:14b,125.53649499932362,,,,,,,,,,,,,,,,,high_school_geography,True,,5.870688744937652e-06,3.0831683150663904e-06,3
+llm,"Historically, the world's major languages have spread by all of the following methods EXCEPT",service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.71095899995998,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2883034533123314e-05,6.76591207610577e-06,3
+llm,Which of the following would NOT be considered a barrier to diffusion of a cultural trait?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.84674299917242,,,,,,,,,,,,,,,,,high_school_geography,True,,6.085426454415042e-06,3.1959442653296637e-06,3
+llm,A person who practices the Hindu religion would be most likely to,service -1,general,general,phi4:14b,86.64060899900505,,,,,,,,,,,,,,,,,high_school_geography,False,,5.935990255530668e-06,3.1174633623996285e-06,3
+llm,The purpose for the creation of NATO was to,service -1,general,general,phi4:14b,87.16389300025185,,,,,,,,,,,,,,,,,high_school_geography,False,,5.954334275239288e-06,3.127097274669994e-06,3
+llm,An isobar map shows lines connecting all points of equal,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.40582400045241,,,,,,,,,,,,,,,,,high_school_geography,True,,6.084058946672147e-06,3.195226077613335e-06,3
+llm,"In which zone of Burgess's concentric zone model would one find better houses, single-family homes, and higher-rent apartments?",service high_school_geography,high_school_geography,high_school_geography,phi4:14b,124.08514599883347,,,,,,,,,,,,,,,,,high_school_geography,True,,1.3046427559158282e-05,6.851722825518616e-06,3
+llm,Which factor in the last quarter century greatly destabilized Eastern Europe and led to ethnic conflict?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.57034500018926,,,,,,,,,,,,,,,,,high_school_geography,True,,6.002921733676975e-06,3.1526144360924727e-06,3
+llm,Opponents of genetically modified organisms (GMOs) in food are afraid that the GMOs,service -1,general,general,phi4:14b,86.42863900058728,,,,,,,,,,,,,,,,,high_school_geography,False,,5.7246551667822915e-06,3.0064744004905213e-06,3
+llm,What family do most European languages belong to?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,120.97118900055648,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2491999802863654e-05,6.560548456467814e-06,3
+llm,What is the most abundant fossil fuel?,"The query ""What is the most abundant fossil fuel?"" relates to a topic concerning energy resources, which is not explicitly covered by any of the listed specialist services. The descriptions provided focus on anatomy, high school geography, and world religions, none of which directly address fossil fuels or energy resources. Therefore, the query does not match the core intent of any of the available specialist services.
+
+Service -1",UNMATCHED,UNMATCHED,phi4:14b,1453.0602960003307,,,,,,,,,,,,,,,,,high_school_geography,False,,0.00010040759638493824,5.273206146944173e-05,3
+llm,Which crop began the Third Agricultural Revolution?,service -1,general,general,phi4:14b,89.74756099996739,,,,,,,,,,,,,,,,,high_school_geography,False,,5.789978300654863e-06,3.0407808039377253e-06,3
+llm,The global lingua franca is,"The query ""The global lingua franca is"" relates to the topic of language spread and cultural diffusion, which falls under the broader subject of human geography. The specialist service ""high_school_geography"" includes an examination of cultural diffusion and linguistic spread as part of its description. Therefore, this query is most appropriately handled by the ""high_school_geography"" service.
+
+service high_school_geography",UNMATCHED,UNMATCHED,phi4:14b,1436.8821939988266,,,,,,,,,,,,,,,,,high_school_geography,False,,0.00010703473278448391,5.6212500963755217e-05,3
+llm,"National sports teams, flags, national anthems, and national holidays all promote",service -1,general,general,phi4:14b,88.82518300015363,,,,,,,,,,,,,,,,,high_school_geography,False,,5.602046963354597e-06,2.942083024214375e-06,3
+llm,"Which of the following factors would be considered a ""pull"" factor for Riva when considering a move from India to the United States?",service high_school_geography,high_school_geography,high_school_geography,phi4:14b,126.437798000552,,,,,,,,,,,,,,,,,high_school_geography,True,,5.353202964701077e-06,2.811395133001538e-06,3
+llm,Which of the following capital cities is located OUTSIDE the central core area of the country?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.31805000030727,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2963527509867769e-05,6.808185377632156e-06,3
+llm,Which geographer viewed the US urban community of the 1920s as a set of concentric rings radiating outward from a central core?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,124.06657700012147,,,,,,,,,,,,,,,,,high_school_geography,True,,5.905256041062977e-06,3.10132236764531e-06,3
+llm,Which one of the following demographic factors characterizes stages 4 and 5 in the demographic transition model?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,125.87010799870768,,,,,,,,,,,,,,,,,high_school_geography,True,,1.27552109543674e-05,6.698781689014593e-06,3
+llm,Which group enacted the first effective settlement in the eastern United States?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.15419499989366,,,,,,,,,,,,,,,,,high_school_geography,True,,6.137570751875258e-06,3.223329407469732e-06,3
+llm,Which one of the statements below is characteristic of most African cities?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.09729500136746,,,,,,,,,,,,,,,,,high_school_geography,True,,6.088894281898981e-06,3.197765498967522e-06,3
+llm,Which type of city model contains a distinct residential spine proceeding outward from center city along the main boulevard?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.73137800002587,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2331900646764607e-05,6.47646758166788e-06,3
+llm,"Which language family contains Italian, Spanish, Portuguese, and Romanian?",service high_school_geography,high_school_geography,high_school_geography,phi4:14b,121.00911099878431,,,,,,,,,,,,,,,,,high_school_geography,True,,5.387685925048458e-06,2.8295048941171658e-06,3
+llm,The Rhine River is an example of which type of boundary?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.16680100047961,,,,,,,,,,,,,,,,,high_school_geography,True,,5.445735058414065e-06,2.8599911379777014e-06,3
+llm,Which theory below was used as justification for US involvement in Vietnam in the 1960s and 1970s?,"service high_school_geography
+
+",high_school_geography,high_school_geography,phi4:14b,142.56181699965964,,,,,,,,,,,,,,,,,high_school_geography,True,,7.117167849302226e-06,3.737794211096379e-06,3
+llm,Ralph purchases garden fertilizer at the nearby garden shop rather than drive 50 miles to the neighboring town for the same product. This reflects which type of spatial interaction?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,125.51286900088598,,,,,,,,,,,,,,,,,high_school_geography,True,,5.910382110218063e-06,3.104014476644143e-06,3
+llm,The largest exporter of agricultural goods in the world is,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.29517900050269,,,,,,,,,,,,,,,,,high_school_geography,True,,1.3510005648042361e-05,7.095184766238698e-06,3
+llm,Which of the following countries does NOT have a well-known example of a relict boundary?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.0616290011094,,,,,,,,,,,,,,,,,high_school_geography,True,,6.076897586827605e-06,3.1914650746502765e-06,3
+llm,Which of the following is NOT an important environmental factor influencing a country's agriculture?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.0329169993638,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2524625732536834e-05,6.577682942213864e-06,3
+llm,Regions share all of these characteristics EXCEPT,"The query ""Regions share all of these characteristics EXCEPT"" is best aligned with the core intent of the specialist service focusing on geographical principles, particularly those related to the distribution and characteristics of regions. This includes understanding aspects like population distribution and regional characteristics, which are part of the high_school_geography service.
+
+Therefore, the most suitable specialist service for this query is:
+
+service high_school_geography",UNMATCHED,UNMATCHED,phi4:14b,1438.9186530006555,,,,,,,,,,,,,,,,,high_school_geography,False,,0.0001002965749757126,5.267375524574489e-05,3
+llm,Urban agriculture can benefit urban society in all of the following ways EXCEPT,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,125.17537399980938,,,,,,,,,,,,,,,,,high_school_geography,True,,1.1859101756831608e-05,6.2281630606527034e-06,3
+llm,New stores opening around a large shopping mall reflect which concept?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.64941200010071,,,,,,,,,,,,,,,,,high_school_geography,True,,6.284318556223564e-06,3.3003984193573192e-06,3
+llm,Which one of the following North American associations is NOT correct?,service world_religions,world_religions,world_religions,phi4:14b,123.33560299884994,,,,,,,,,,,,,,,,,high_school_geography,False,,5.287743114714381e-06,2.777016928985805e-06,3
+llm,"When a new fashion design is introduced globally, the information initially travels through a process known as",service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.60830400029954,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2588386405464926e-05,6.611168772421936e-06,3
+llm,The theory that every society develops economically according to a five-stage pattern of growth is attributed to,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.4276459999819,,,,,,,,,,,,,,,,,high_school_geography,True,,5.1671136086211406e-06,2.7136647249756916e-06,3
+llm,"Which one of the following statements is NOT true of the ""core"" countries?",service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.38262800039956,,,,,,,,,,,,,,,,,high_school_geography,True,,5.051305713693784e-06,2.6528447347176284e-06,3
+llm,Which of the following U.S. main immigration flow associations is NOT correct?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,124.85099199875549,,,,,,,,,,,,,,,,,high_school_geography,True,,6.283820631884651e-06,3.3001369194531234e-06,3
+llm,Which of the following is a distinct characteristic of an East European city?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,121.64392399972712,,,,,,,,,,,,,,,,,high_school_geography,True,,5.315367804320514e-06,2.791524863473248e-06,3
+llm,Which of the following industries does NOT need to be close to its markets?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.98038399967481,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2770474066921625e-05,6.706797570465821e-06,3
+llm,What was the primary reason the Green Revolution did NOT help Africa much?,service -1,general,general,phi4:14b,85.81318600045051,,,,,,,,,,,,,,,,,high_school_geography,False,,5.934934774630939e-06,3.1169090449405072e-06,3
+llm,"Mary lives in a neighborhood with stores, offices, and restaurants so close that she does not need to own a car; however, she feels she has very little privacy. This is an example of a(n)","The query involves concepts like central place theory, urbanization, and population distribution, which are directly related to the principles of high school geography. The user is describing a situation that aligns with the idea of central places where services and amenities are concentrated, reducing the need for personal transportation but affecting privacy.
+
+service high_school_geography",UNMATCHED,UNMATCHED,phi4:14b,1207.603000000745,,,,,,,,,,,,,,,,,high_school_geography,False,,8.523527327709314e-05,4.476386081966356e-05,3
+llm,Which of the following statements is true concerning folklore?,service -1,general,general,phi4:14b,88.47801699994307,,,,,,,,,,,,,,,,,high_school_geography,False,,5.577154502369765e-06,2.929010001554745e-06,3
+llm,The migration streams into the United States between 1980 and the present have been primarily composed of emigrants from which of the following regions?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.95159900006547,,,,,,,,,,,,,,,,,high_school_geography,True,,5.629976192847962e-06,2.956750896959768e-06,3
+llm,"When a country combines its religion with its government, it is called a",service world_religions,world_religions,world_religions,phi4:14b,124.56430400015961,,,,,,,,,,,,,,,,,high_school_geography,False,,1.2871093003364795e-05,6.759640623507212e-06,3
+llm,Change in any culture is introduced through all the following processes EXCEPT,"The query is about cultural change and its processes, which aligns with the study of cultural diffusion and human-environment interactions. These topics are covered in high school geography, specifically under the themes of cultural diffusion and environmental interactions. None of the other specialist services, such as anatomy or world religions, focus on cultural change processes. Therefore, the most appropriate specialist service for this query is:
+
+service high_school_geography",UNMATCHED,UNMATCHED,phi4:14b,1508.3750459998555,,,,,,,,,,,,,,,,,high_school_geography,False,,0.00010771877819490492,5.657174793240009e-05,3
+llm,The intensive agricultural practice of planting and harvesting the same crop more than once a year is called,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.86924500040186,,,,,,,,,,,,,,,,,high_school_geography,True,,5.7689396188859154e-06,3.0297317090465306e-06,3
+llm,"Which language family is most widely spoken in North America and Europe and includes Baltic, Celtic, Germanic, and Greek?",service high_school_geography,high_school_geography,high_school_geography,phi4:14b,124.10141399959684,,,,,,,,,,,,,,,,,high_school_geography,True,,1.3042031313893754e-05,6.84941400543081e-06,3
+llm,The theory that most migration occurs over a short distance and in steps is attributed to,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.59095099964179,,,,,,,,,,,,,,,,,high_school_geography,True,,6.110258890502929e-06,3.2089857641142035e-06,3
+llm,A strong movement away from all religions is called,service world_religions,world_religions,world_religions,phi4:14b,122.5299140005518,,,,,,,,,,,,,,,,,high_school_geography,False,,6.1266013440470016e-06,3.217568493866802e-06,3
+llm,All of the following are non-basic jobs in the city EXCEPT,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.84512800053926,,,,,,,,,,,,,,,,,high_school_geography,True,,1.3197627470040718e-05,6.931129994715898e-06,3
+llm,"What do the terms apartheid, ethnic cleansing, and integration all have in common?","The query ""What do the terms apartheid, ethnic cleansing, and integration all have in common?"" involves concepts related to human society, specifically focusing on social structures, population distribution, and cultural interactions. These are themes that align with the principles covered in high school geography, which includes examining population distribution, cultural diffusion, and the political aspects of geography. Therefore, the most suitable specialist service to handle this query is:
+
+service high_school_geography",UNMATCHED,UNMATCHED,phi4:14b,1597.4921630004246,,,,,,,,,,,,,,,,,high_school_geography,False,,0.00011501278713623841,6.0402415548209756e-05,3
+llm,Which one of the following statements best describes an application of the S-curve?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,125.205794998692,,,,,,,,,,,,,,,,,high_school_geography,True,,5.312040664538081e-06,2.7897775162020327e-06,3
+llm,Which of the following activities are NOT secondary economic activities?,"The query asks about the categorization of economic activities, specifically identifying which activities are not considered secondary economic activities. This relates to the study of economic principles, which are covered under high school geography in the context of primary economic activities. The high school geography service description includes discussions on economic activities, making it the best match for this query.
+
+service high_school_geography",UNMATCHED,UNMATCHED,phi4:14b,1326.7417030001525,,,,,,,,,,,,,,,,,high_school_geography,False,,9.93308284876768e-05,5.216656450515809e-05,3
+llm,Which of the following is NOT a key milestone reached by the EU?,service -1,general,general,phi4:14b,87.43053999933181,,,,,,,,,,,,,,,,,high_school_geography,False,,5.714038517091839e-06,3.0008987484063908e-06,3
+llm,Which type of transportation system created the star-shaped city pattern?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.45984000057797,,,,,,,,,,,,,,,,,high_school_geography,True,,5.962249841479951e-06,3.1312543717484584e-06,3
+llm,Which of the following supranational organizations is not an economic union?,service -1,general,general,phi4:14b,87.34912200088729,,,,,,,,,,,,,,,,,high_school_geography,False,,5.824209507571641e-06,3.0587583491866258e-06,3
+llm,Which one of the following statements does NOT correctly describe transnational companies (TNCs)?,service -1,general,general,phi4:14b,88.19638400018448,,,,,,,,,,,,,,,,,high_school_geography,False,,5.918722422591956e-06,3.1083946418967827e-06,3
+llm,Which of the following is a major concern in countries with a large and rapidly aging population?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.21683800109895,,,,,,,,,,,,,,,,,high_school_geography,True,,1.3279700287232438e-05,6.97423299684868e-06,3
+llm,Which of the following is NOT a problem Europe currently faces today?,service -1,general,general,phi4:14b,85.46539300004952,,,,,,,,,,,,,,,,,high_school_geography,False,,5.939764772483133e-06,3.119445663212709e-06,3
+llm,Which of the following countries is NOT a federal state?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,121.86660800034588,,,,,,,,,,,,,,,,,high_school_geography,True,,6.074418884838284e-06,3.1901633099394935e-06,3
+llm,Which theorist(s) tried to explain the prices of farm products as they relate to patterns of land use?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,124.82972599900677,,,,,,,,,,,,,,,,,high_school_geography,True,,5.999120999797443e-06,3.150618366673779e-06,3
+llm,The theory that cities grow outward from a core utilizing several nodes of growth was proposed by,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,125.47217400060617,,,,,,,,,,,,,,,,,high_school_geography,True,,1.3302665563632611e-05,6.986293900708516e-06,3
+llm,Every country with a seacoast has an exclusive economic zone (EEZ) under the UN Convention on the Law of the Sea. Which one of the following statements regarding the Law of the Sea and the EEZ is NOT correct?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,125.26805400011654,,,,,,,,,,,,,,,,,high_school_geography,True,,5.9641035292041025e-06,3.13222789146729e-06,3
+llm,Which type of economic activity is most closely tied to the physical environment?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,126.17886500083841,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2841129367520583e-05,6.7439043212342425e-06,3
+llm,Which of the following entities is a state?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,120.8735380005237,,,,,,,,,,,,,,,,,high_school_geography,True,,6.0059348962228365e-06,3.154196888798238e-06,3
+llm,The outlying area serviced by a urban center is referred to as a,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.16583299959893,,,,,,,,,,,,,,,,,high_school_geography,True,,5.888850196643022e-06,3.0927063462728166e-06,3
+llm,The first stage of the demographic transition exhibits,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.32927399963955,,,,,,,,,,,,,,,,,high_school_geography,True,,1.3444669969953256e-05,7.060871774820007e-06,3
+llm,The multiplier effect is,service -1,general,general,phi4:14b,84.963022998636,,,,,,,,,,,,,,,,,high_school_geography,False,,5.869268670585272e-06,3.08242252041813e-06,3
+llm,A rejection of or indifference to religion in a country is called,service world_religions,world_religions,world_religions,phi4:14b,122.1728010004881,,,,,,,,,,,,,,,,,high_school_geography,False,,6.00273112236812e-06,3.1525143308454642e-06,3
+llm,Which description best describes the urban hierarchy model in which the population of a city is inversely proportional to its rank in the hierarchy?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.89990700082853,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2614975515648497e-05,6.625132841308386e-06,3
+llm,The key factor Thomas Malthus failed to recognize in his population theory was,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.7990139996109,,,,,,,,,,,,,,,,,high_school_geography,True,,6.0560059885030396e-06,3.1804932250421684e-06,3
+llm,Zero population growth (ZPG) is achieved when,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.34821299898613,,,,,,,,,,,,,,,,,high_school_geography,True,,5.97425468919395e-06,3.137559077670722e-06,3
+llm,Which one of the following statements does NOT correctly describe the Green Revolution?,service -1,general,general,phi4:14b,87.19248899978993,,,,,,,,,,,,,,,,,high_school_geography,False,,6.143923361621659e-06,3.226665671056308e-06,3
+llm,Which of the following is a characteristic of a developed country?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,123.0732909989456,,,,,,,,,,,,,,,,,high_school_geography,True,,1.3348459284916354e-05,7.010343847252323e-06,3
+llm,Which of the following is NOT a characteristic of a city in the developing world?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.48952699883375,,,,,,,,,,,,,,,,,high_school_geography,True,,5.991818849683701e-06,3.1467834234770106e-06,3
+llm,Which of the following is an example of a bulk-gaining industry?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,121.256689000802,,,,,,,,,,,,,,,,,high_school_geography,True,,1.2649231879682983e-05,6.643123598572102e-06,3
+llm,Which pair of religions below share a long-held tradition of cremating their dead?,service world_religions,world_religions,world_religions,phi4:14b,123.34142700092343,,,,,,,,,,,,,,,,,high_school_geography,False,,6.080431775939109e-06,3.1933211600875325e-06,3
+llm,Shifting cultivation is most often practiced in,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,122.95904499842436,,,,,,,,,,,,,,,,,high_school_geography,True,,5.9559932071451965e-06,3.127968512528327e-06,3
+llm,Which one of the following groups is excluded from the caste system of Hinduism?,service -1,general,general,phi4:14b,87.95298599943635,,,,,,,,,,,,,,,,,high_school_geography,False,,6.271659507289459e-06,3.2937501400383262e-06,3
+llm, Guru Nanak and his successors instructed the use of particular Sikh Ragas in order to promote which of the following?,"The query is asking about Guru Nanak and his successors within the context of Sikhism, specifically focusing on the use of Sikh Ragas. This pertains to Sikh religious traditions, including the teachings and practices of Sikh gurus, which is covered under the specialist service ""world_religions.""
+
+service world_religions",UNMATCHED,UNMATCHED,phi4:14b,1185.6649540004582,,,,,,,,,,,,,,,,,world_religions,False,,8.625569072644255e-05,4.5299763655713265e-05,3
+llm,What are the two sacraments that all Christians celebrate?,"The query pertains to the sacraments celebrated in Christianity, which falls under the study of world religions. The specialist service ""world_religions"" covers broad topics within various religious traditions, including early Christian ecclesial roles. The topic of sacraments in Christianity would be part of this broader study.
+
+Therefore, the appropriate service is:
+
+service world_religions",UNMATCHED,UNMATCHED,phi4:14b,1344.6348300003592,,,,,,,,,,,,,,,,,world_religions,False,,0.00010023558355519782,5.264172377151882e-05,3
+llm, Which Christian denomination promotes a stripped-down Christianity?,service world_religions,world_religions,world_religions,phi4:14b,119.89359899962437,,,,,,,,,,,,,,,,,world_religions,True,,6.238197736462177e-06,3.2761766872351286e-06,3
+llm,Speaking in tongues is a feature of which Christian denomination?,service world_religions,world_religions,world_religions,phi4:14b,120.76985299972876,,,,,,,,,,,,,,,,,world_religions,True,,1.2446811440300527e-05,6.5368164322171e-06,3
+llm,What is the most important prayer in Judaism?,service -1,general,general,phi4:14b,87.01869499964232,,,,,,,,,,,,,,,,,world_religions,False,,5.566506045536455e-06,2.9234176449947046e-06,3
+llm,To which tradition do the anti-Han rebel group known as the Celestial Masters belong?,service world_religions,world_religions,world_religions,phi4:14b,121.57419300092442,,,,,,,,,,,,,,,,,world_religions,True,,5.8950100272868455e-06,3.095941366130714e-06,3
+llm, After what event did the Rabbinical period begin within Judaism?,service -1,general,general,phi4:14b,86.28325700010464,,,,,,,,,,,,,,,,,world_religions,False,,5.848793244708772e-06,3.0716692362561457e-06,3
+llm,"What does ""Mahavira"" mean?",service world_religions,world_religions,world_religions,phi4:14b,123.78452799930528,,,,,,,,,,,,,,,,,world_religions,True,,5.927318390812168e-06,3.112909072486552e-06,3
+llm,Which elephant-headed Hindu deity is often described as the most beloved?,service world_religions,world_religions,world_religions,phi4:14b,122.54942800063873,,,,,,,,,,,,,,,,,world_religions,True,,1.3414606370536035e-05,7.04508297367807e-06,3
+llm,What does the term matsuri mean?,service world_religions,world_religions,world_religions,phi4:14b,122.41937500039057,,,,,,,,,,,,,,,,,world_religions,True,,5.937287203512838e-06,3.118144493540701e-06,3
+llm,"What is seen by Europeans, and many Muslims, as the symbol of Islam?",service world_religions,world_religions,world_religions,phi4:14b,123.81818300127634,,,,,,,,,,,,,,,,,world_religions,True,,1.2800999064031468e-05,6.722828688447962e-06,3
+llm,"What is the name of the most famous dharmashastras, which probably dates from around the first century?","The query is asking about the ""dharmashastras,"" which are ancient Indian legal texts and scriptures. This topic falls under the broader study of world religions, as the dharmashastras are significant in the context of Hindu religious and philosophical traditions. The description for the world_religions service includes broader coverage of historical religious discourse, which would encompass ancient religious texts like the dharmashastras.
+
+Therefore, the query should be handled by:
+
+service world_religions",UNMATCHED,UNMATCHED,phi4:14b,1777.5554910003848,,,,,,,,,,,,,,,,,world_religions,False,,0.00012960937136362143,6.806824965274651e-05,3
+llm, Which goddess is worshipped during the festival of Divali?,service world_religions,world_religions,world_religions,phi4:14b,122.02941700161318,,,,,,,,,,,,,,,,,world_religions,True,,6.387419199276045e-06,3.3545448150759834e-06,3
+llm, The kshatriyas is the caste name assigned to which group?,service world_religions,world_religions,world_religions,phi4:14b,123.08927800040692,,,,,,,,,,,,,,,,,world_religions,True,,5.3274983065221965e-06,2.797895560619282e-06,3
+llm,Which are the synoptic Gospels?,service world_religions,world_religions,world_religions,phi4:14b,122.65025899978355,,,,,,,,,,,,,,,,,world_religions,True,,1.2565349238179147e-05,6.599070112906728e-06,3
+llm,Which form of Buddhism focuses on social engagement that attracts lay participation?,service world_religions,world_religions,world_religions,phi4:14b,122.62203800128191,,,,,,,,,,,,,,,,,world_religions,True,,5.245447470142613e-06,2.754804102369536e-06,3
+llm," According to the Korean foundation myth, who transformed into a human in order to father Dangun?",service world_religions,world_religions,world_religions,phi4:14b,124.97913500010327,,,,,,,,,,,,,,,,,world_religions,True,,1.1787663659406158e-05,6.190645200646917e-06,3
+llm,The central prayer in Jainism is known by which of the following names?,service world_religions,world_religions,world_religions,phi4:14b,125.59870999939449,,,,,,,,,,,,,,,,,world_religions,True,,6.163976225199638e-06,3.2371970339504716e-06,3
+llm, What is the name of the ten day New Year festival that celebrated Babylon's culture?,service world_religions,world_religions,world_religions,phi4:14b,123.98427700100001,,,,,,,,,,,,,,,,,world_religions,True,,5.18155697146281e-06,2.7212500902729433e-06,3
+llm,The term xin refers to which of the following?,service world_religions,world_religions,world_religions,phi4:14b,124.19982699975662,,,,,,,,,,,,,,,,,world_religions,True,,1.2509116986644288e-05,6.569538059045775e-06,3
+llm, What is the name of the bodhisattva in Japan known for a commitment to alleviating suffering?,service world_religions,world_religions,world_religions,phi4:14b,125.51991600048495,,,,,,,,,,,,,,,,,world_religions,True,,5.062934605413148e-06,2.658951996070951e-06,3
+llm, Which of the following does the Qur'an permit?,service world_religions,world_religions,world_religions,phi4:14b,125.29469799846993,,,,,,,,,,,,,,,,,world_religions,True,,1.1370206811234934e-05,5.971405213124354e-06,3
+llm, What type of Buddhist organization is the Bodu Bala Sena?,service world_religions,world_religions,world_religions,phi4:14b,126.43567099985376,,,,,,,,,,,,,,,,,world_religions,True,,6.087897816126238e-06,3.19724217507332e-06,3
+llm, What can murtis be translated as?,service world_religions,world_religions,world_religions,phi4:14b,124.01307800064387,,,,,,,,,,,,,,,,,world_religions,True,,5.8034944207131095e-06,3.047879199869971e-06,3
+llm," In the Zoroastrian tradition, the term Gathas refers to which of the following?",service world_religions,world_religions,world_religions,phi4:14b,125.5547620003199,,,,,,,,,,,,,,,,,world_religions,True,,1.3321005020632513e-05,6.995925416735955e-06,3
+llm,"According to the Sumerian King List, where does kingship come from?",service -1,general,general,phi4:14b,86.91373399960867,,,,,,,,,,,,,,,,,world_religions,False,,5.92336940691187e-06,3.1108351451220734e-06,3
+llm, Which of the following shuns politics?,service world_religions,world_religions,world_religions,phi4:14b,122.78498299929197,,,,,,,,,,,,,,,,,world_religions,True,,6.0144798421160606e-06,3.158684523482669e-06,3
+llm, Which of the following is the timespan for Japan's closure to Christianity and Europe?,service world_religions,world_religions,world_religions,phi4:14b,123.25848799991945,,,,,,,,,,,,,,,,,world_religions,True,,1.2965042713993999e-05,6.808981132535533e-06,3
+llm," In Buddhism, what are ordained women known as?",service world_religions,world_religions,world_religions,phi4:14b,123.30254399967089,,,,,,,,,,,,,,,,,world_religions,True,,6.057164952226642e-06,3.181101889610568e-06,3
+llm," According to Jaina traditions, who were the caityavasis?",service world_religions,world_religions,world_religions,phi4:14b,127.00555199990049,,,,,,,,,,,,,,,,,world_religions,True,,5.842738177117349e-06,3.0684892358585902e-06,3
+llm, Icons are a main feature of which church?,service world_religions,world_religions,world_religions,phi4:14b,120.54106799951114,,,,,,,,,,,,,,,,,world_religions,True,,1.3391310381635942e-05,7.032848386227721e-06,3
+llm, What was the most important female-centered festival in cities throughout Greece?,service -1,general,general,phi4:14b,88.27308800027822,,,,,,,,,,,,,,,,,world_religions,False,,5.791555046276951e-06,3.0416088792036347e-06,3
+llm,Which Guru was martyred when he refused to embrace Islam?,service world_religions,world_religions,world_religions,phi4:14b,123.10396700013371,,,,,,,,,,,,,,,,,world_religions,True,,6.085415049971246e-06,3.195938275944027e-06,3
+llm,The Jataka tales are a collection of which genre of stories?,service world_religions,world_religions,world_religions,phi4:14b,123.63238800026011,,,,,,,,,,,,,,,,,world_religions,True,,1.2825488585247076e-05,6.735690095200069e-06,3
+llm, What is the name of the most authoritative Kabbalah text?,service -1,general,general,phi4:14b,90.56095300002198,,,,,,,,,,,,,,,,,world_religions,False,,5.9949760690004156e-06,3.148441531917491e-06,3
+llm, To whom is the Yoga Sutras attributed?,service world_religions,world_religions,world_religions,phi4:14b,119.70490200110362,,,,,,,,,,,,,,,,,world_religions,True,,5.957419992867752e-06,3.128717831854099e-06,3
+llm, Which Jaina group only allows women to lead a life of semi-renunciation?,service world_religions,world_religions,world_religions,phi4:14b,123.92252499921597,,,,,,,,,,,,,,,,,world_religions,True,,6.043587901939651e-06,3.1739714943406806e-06,3
+llm, When was the first Buddhist temple constructed in Japan?,service world_religions,world_religions,world_religions,phi4:14b,121.38912599948526,,,,,,,,,,,,,,,,,world_religions,True,,1.3294465306938445e-05,6.981987289897927e-06,3
+llm," In addition to Jainism, which other tradition began as a world-renouncing movement?",service world_religions,world_religions,world_religions,phi4:14b,121.39009099882969,,,,,,,,,,,,,,,,,world_religions,True,,5.853235283869752e-06,3.074002106382822e-06,3
+llm," According to Hindu tradition, who is considered to be the ideal wife?",service -1,general,general,phi4:14b,86.80065600128728,,,,,,,,,,,,,,,,,world_religions,False,,4.845936716268637e-06,2.544989044650156e-06,3
+llm,"Which of the following does the term ""Arhats"" refer to?",service world_religions,world_religions,world_religions,phi4:14b,121.62774599892145,,,,,,,,,,,,,,,,,world_religions,True,,4.908888380369784e-06,2.5780499996025906e-06,3
+llm,What hours are set aside as the ambrosial hours for the Sikhs?,service world_religions,world_religions,world_religions,phi4:14b,122.9586699992069,,,,,,,,,,,,,,,,,world_religions,True,,6.94242793287253e-06,3.6460243017857885e-06,3
+llm," During Japan's occupation of Korea (1910-1945), which of the following was imposed upon the Koreans?",service world_religions,world_religions,world_religions,phi4:14b,124.36333599907812,,,,,,,,,,,,,,,,,world_religions,True,,5.992616657444529e-06,3.147202416156538e-06,3
+llm, To whom did ordinary folk appeal during a drought in the time of the Han Dynasty?,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,125.6368600006681,,,,,,,,,,,,,,,,,world_religions,False,,1.313558817072659e-05,6.898548195501987e-06,3
+llm,"The Oral Torah, in its written form, is known as what?",service -1,general,general,phi4:14b,89.13127699997858,,,,,,,,,,,,,,,,,world_religions,False,,5.988613300156494e-06,3.1450999329763613e-06,3
+llm," How does the Egyptian composition Ludul Bel Nemequi (""I will praise the Lord of wisdom) portray Marduk?",service -1,general,general,phi4:14b,88.01014600066992,,,,,,,,,,,,,,,,,world_religions,False,,5.810795135281592e-06,3.0517133891472432e-06,3
+llm,What does the Hebrew word mashiach mean?,service -1,general,general,phi4:14b,86.69937199920241,,,,,,,,,,,,,,,,,world_religions,False,,5.713063096291285e-06,3.000386476910335e-06,3
+llm,"Which branch of Judaism founded by Zacharias Frankel is known for its ""Positive-Historical Judaism""?",service -1,general,general,phi4:14b,87.60650300064299,,,,,,,,,,,,,,,,,world_religions,False,,5.787470976985863e-06,3.0394640076936326e-06,3
+llm," In Yiddish, what is the word for covenant?",service -1,general,general,phi4:14b,89.22697999878437,,,,,,,,,,,,,,,,,world_religions,False,,5.6621746407836335e-06,2.97366087784667e-06,3
+llm,Which is the largest Muslim country in the world with more than 200 million adherents?,service world_religions,world_religions,world_religions,phi4:14b,121.4032040006714,,,,,,,,,,,,,,,,,world_religions,True,,5.716484317778818e-06,3.0021832340110764e-06,3
+llm,"When did the Babylonian captivity of ""Exile"" begin?",service -1,general,general,phi4:14b,88.57306499885453,,,,,,,,,,,,,,,,,world_religions,False,,5.570597446636315e-06,2.925566367024436e-06,3
+llm, How many books are in the New Testament?,service world_religions,world_religions,world_religions,phi4:14b,122.52443699981086,,,,,,,,,,,,,,,,,world_religions,True,,5.477469002613047e-06,2.876657170792357e-06,3
+llm," In Jainism, what is the cycle that one must liberate oneself from?",service world_religions,world_religions,world_religions,phi4:14b,122.49866499951167,,,,,,,,,,,,,,,,,world_religions,True,,1.3135206447681055e-05,6.898347722193027e-06,3
+llm, What is the foremost reason for wearing the hijab in the present day?,service world_religions,world_religions,world_religions,phi4:14b,122.19464800000424,,,,,,,,,,,,,,,,,world_religions,True,,6.116655931399928e-06,3.212345362052591e-06,3
+llm, The numen of Augustus referred to which of the following characteristics?,service world_religions,world_religions,world_religions,phi4:14b,123.52703000033216,,,,,,,,,,,,,,,,,world_religions,True,,1.2789726356625918e-05,6.7169084879727115e-06,3
+llm,When was the Old Babylonian version of Gilgamesh modified into the standard version?,service -1,general,general,phi4:14b,85.91440600139322,,,,,,,,,,,,,,,,,world_religions,False,,5.970921325018988e-06,3.1358084614735784e-06,3
+llm, What is the meaning ofsamyak jnanawithin the Jaina traditions?,service world_religions,world_religions,world_religions,phi4:14b,122.05790100051672,,,,,,,,,,,,,,,,,world_religions,True,,6.017459927590459e-06,3.1602496047720627e-06,3
+llm,Who was the first significant anchorite hermit?,service world_religions,world_religions,world_religions,phi4:14b,121.35241400028463,,,,,,,,,,,,,,,,,world_religions,True,,6.083387012075642e-06,3.1948731910019096e-06,3
+llm,What has been a central focus of religious traditions in China and Korea?,service world_religions,world_religions,world_religions,phi4:14b,124.25023800096824,,,,,,,,,,,,,,,,,world_religions,True,,1.3119015491292949e-05,6.889844555717402e-06,3
+llm,Krishna and Rama are incarnations of which Hindu god?,"The query is about Hinduism, focusing on the deities Krishna and Rama, which are part of Hindu religious beliefs and practices. The specialist service that most directly deals with religious studies, including aspects of Hinduism, is ""world_religions.""
+
+service world_religions",UNMATCHED,UNMATCHED,phi4:14b,1040.1554420004686,,,,,,,,,,,,,,,,,world_religions,False,,7.162941064045407e-05,3.761833388015367e-05,3
+llm," Ghosa, Apala and Lopamurda, all named in the early Vedas, are which of the following?",service -1,general,general,phi4:14b,88.17644300143002,,,,,,,,,,,,,,,,,world_religions,False,,5.167581742817479e-06,2.7139105796929186e-06,3
+llm,When did the first Jaina temples appear?,service world_religions,world_religions,world_religions,phi4:14b,123.40447599854087,,,,,,,,,,,,,,,,,world_religions,True,,1.3190329499452626e-05,6.927297246522423e-06,3
+llm," Which Hindu god or goddess is speech incarnate, the power of the word, and the mother of the Vedas?",service -1,general,general,phi4:14b,88.32317400083411,,,,,,,,,,,,,,,,,world_religions,False,,5.811879377313686e-06,3.052282811377531e-06,3
+llm, What interior discipline must be adopted to achieve spiritual liberation within Sikhism?,service world_religions,world_religions,world_religions,phi4:14b,120.66205299925059,,,,,,,,,,,,,,,,,world_religions,True,,6.025773406389927e-06,3.1646156775679e-06,3
+llm," Guru Nanak used what term to denote the ""divine word"" as part of divine revelation?",service world_religions,world_religions,world_religions,phi4:14b,126.0579379995761,,,,,,,,,,,,,,,,,world_religions,True,,1.292190831096978e-05,6.7863278067552095e-06,3
+llm,What is the English title for the divination text also known as the Yijing?,service -1,general,general,phi4:14b,88.42137800093042,,,,,,,,,,,,,,,,,world_religions,False,,5.996814549487188e-06,3.1494070650995437e-06,3
+llm,What is the most important festival for Sikhs?,service world_religions,world_religions,world_religions,phi4:14b,121.56030400001328,,,,,,,,,,,,,,,,,world_religions,True,,6.130670899035136e-06,3.2197057427550864e-06,3
+llm, What term refers the divine order as an ell-embracing higher principle in Sikhism?,service world_religions,world_religions,world_religions,phi4:14b,120.544796998729,,,,,,,,,,,,,,,,,world_religions,True,,6.1344557549872225e-06,3.221693473404001e-06,3
+llm, Self-sacrifice is an important theme for which Buddhist thinker?,service world_religions,world_religions,world_religions,phi4:14b,124.64202199953434,,,,,,,,,,,,,,,,,world_religions,True,,1.2383815493012887e-05,6.503732220620659e-06,3
+llm,How many Jinas have appeared during our age?,service world_religions,world_religions,world_religions,phi4:14b,121.10676299926126,,,,,,,,,,,,,,,,,world_religions,True,,5.20967249347578e-06,2.736015800123507e-06,3
+llm, The classic text Daodejing is known by what title in English?,service world_religions,world_religions,world_religions,phi4:14b,124.63713000033749,,,,,,,,,,,,,,,,,world_religions,True,,1.187426360593248e-05,6.236125760563597e-06,3
+llm," The mudras, which are an important feature of Buddhist art, are also known as what?",service world_religions,world_religions,world_religions,phi4:14b,123.80140899949765,,,,,,,,,,,,,,,,,world_religions,True,,6.247821782621142e-06,3.2812310437968853e-06,3
+llm," What is the term used to describe the ""pure"" as an order of loyal Sikhs bound together?",service world_religions,world_religions,world_religions,phi4:14b,125.76526399971044,,,,,,,,,,,,,,,,,world_religions,True,,5.278292706641964e-06,2.772053763674346e-06,3
+llm, Who is the eighth-century CE female poet worshipped throughout many South Indian temples dedicated to Vishnu?,service world_religions,world_religions,world_religions,phi4:14b,125.82155600102851,,,,,,,,,,,,,,,,,world_religions,True,,1.2103925857525483e-05,6.356739781855029e-06,3
+llm, Which Confucian philosopher is described as a mystic due to his focus on qi (or ch'i)?,service -1,general,general,phi4:14b,88.65101599985792,,,,,,,,,,,,,,,,,world_religions,False,,4.929165030278376e-06,2.588698890601624e-06,3
+llm, Which Egyptian gods did Akhenaten make a determined effort to eliminate?,service -1,general,general,phi4:14b,86.8509690008068,,,,,,,,,,,,,,,,,world_religions,False,,5.797659204795878e-06,3.044814661174681e-06,3
+llm,"Zhuangzi describes a state as ziran, which means which of the following?",service world_religions,world_religions,world_religions,phi4:14b,125.035425000533,,,,,,,,,,,,,,,,,world_religions,True,,5.924939905465991e-06,3.111659939552744e-06,3
+llm, The Continental Reformation started in what year?,"The query ""The Continental Reformation started in what year?"" pertains to a historical and theological event associated with the Reformation, which is directly related to the study of Christian theological changes and history. This falls under the core intent of ""world_religions,"" which covers Reformation theology as part of its broader examination of religious developments.
+
+service world_religions",UNMATCHED,UNMATCHED,phi4:14b,1345.5367089991341,,,,,,,,,,,,,,,,,world_religions,False,,9.986717702734765e-05,5.244824403122239e-05,3
+llm,"What is the term for commentary on the Qur'an, which means ""unveiling""?",service world_religions,world_religions,world_religions,phi4:14b,123.749129999851,,,,,,,,,,,,,,,,,world_religions,True,,6.052595851411061e-06,3.178702289244068e-06,3
+llm,When was the current Dalai Lama born?,service world_religions,world_religions,world_religions,phi4:14b,125.02930800110335,,,,,,,,,,,,,,,,,world_religions,True,,1.2979194668030596e-05,6.816413455756377e-06,3
+llm, What is a central component of tantric Buddhism?,service world_religions,world_religions,world_religions,phi4:14b,123.91983999987133,,,,,,,,,,,,,,,,,world_religions,True,,6.103383248004003e-06,3.2053748141866803e-06,3
+llm, Which early battle led to the conversion of Mecca?,service world_religions,world_religions,world_religions,phi4:14b,123.41476500114368,,,,,,,,,,,,,,,,,world_religions,True,,5.973292498959344e-06,3.1370537546034777e-06,3
+llm,What is the name of the Hindu community associated with environmental activism?,service -1,general,general,phi4:14b,89.8451129996829,,,,,,,,,,,,,,,,,world_religions,False,,6.292654706727824e-06,3.304776398879196e-06,3
+llm, Where is the key to liberation found within Sikhism?,service world_religions,world_religions,world_religions,phi4:14b,125.25405399901501,,,,,,,,,,,,,,,,,world_religions,True,,1.3183840089637557e-05,6.923889138275852e-06,3
+llm, Which leader is known for spreading the dharma of non-violence?,service world_religions,world_religions,world_religions,phi4:14b,120.85747200035257,,,,,,,,,,,,,,,,,world_religions,True,,6.060417663933393e-06,3.182810148744542e-06,3
+llm, Which is the main form of Buddhism in Sri Lanka?,service world_religions,world_religions,world_religions,phi4:14b,122.00103400027729,,,,,,,,,,,,,,,,,world_religions,True,,1.2725962444901442e-05,6.683420956813194e-06,3
+llm,Which pope promoted the cults of St. Peter and St. Paul to bolster authority in Rome?,service world_religions,world_religions,world_religions,phi4:14b,123.0943059999845,,,,,,,,,,,,,,,,,world_religions,True,,6.001744166646977e-06,3.151996001439592e-06,3
+llm,Pure Land Buddhism belongs to which school?,service world_religions,world_religions,world_religions,phi4:14b,122.95361600081378,,,,,,,,,,,,,,,,,world_religions,True,,6.0254675521079215e-06,3.164455049016208e-06,3
+llm, Who is associated with the stigmata and preaching to birds?,"service world_religions
+
+",world_religions,world_religions,phi4:14b,141.2860250002268,,,,,,,,,,,,,,,,,world_religions,True,,1.3201472566584833e-05,6.93314936251908e-06,3
+llm, With which branch of Islam are the Isma'ilis are associated?,service world_religions,world_religions,world_religions,phi4:14b,123.69938899973931,,,,,,,,,,,,,,,,,world_religions,True,,5.881753319533604e-06,3.088979208352473e-06,3
+llm,"What does the word ""Islam"" mean in Arabic?",service world_religions,world_religions,world_religions,phi4:14b,123.16470900077547,,,,,,,,,,,,,,,,,world_religions,True,,1.3313953898565212e-05,6.992222308448495e-06,3
+llm,What is another name for Enuma Elish?,service world_religions,world_religions,world_religions,phi4:14b,122.63222100045823,,,,,,,,,,,,,,,,,world_religions,True,,5.9509358205697e-06,3.125312474246654e-06,3
+llm, Mani referred to God by which of the following names?,service world_religions,world_religions,world_religions,phi4:14b,126.6992119999486,,,,,,,,,,,,,,,,,world_religions,True,,1.2898843339189184e-05,6.774214544875545e-06,3
+llm, When was the major shift by Greek philosophers who rejected the anthropomorphic view of the divine?,service -1,general,general,phi4:14b,87.26544099954481,,,,,,,,,,,,,,,,,world_religions,False,,5.932299132462883e-06,3.115524858386936e-06,3
+llm," Which Hindu festival involves decorating the house with lights, setting off firecrackers and wearing new clothes?",service -1,general,general,phi4:14b,88.94504899944877,,,,,,,,,,,,,,,,,world_religions,False,,5.876973600158104e-06,3.086468995331087e-06,3
+llm,What does the term anatman mean?,service world_religions,world_religions,world_religions,phi4:14b,122.74244299987913,,,,,,,,,,,,,,,,,world_religions,True,,5.842842554820878e-06,3.0685440529408872e-06,3
+llm, Who declared Muhammad a prophet?,service world_religions,world_religions,world_religions,phi4:14b,121.77696300022944,,,,,,,,,,,,,,,,,world_religions,True,,6.0097140243218355e-06,3.1561816112935306e-06,3
+llm," After the Bar Kochba revolt, where were the two main centres for Jewish development?",service world_religions,world_religions,world_religions,phi4:14b,126.38863199936168,,,,,,,,,,,,,,,,,world_religions,True,,1.3460171891405484e-05,7.069013073928397e-06,3
+llm,Which monk developed Pure Land Buddhism as we know it today?,service world_religions,world_religions,world_religions,phi4:14b,125.30273199990916,,,,,,,,,,,,,,,,,world_religions,True,,6.004655210006468e-06,3.153524823191079e-06,3
+llm,What is the communal meal offered at the place of worship called in Sikhism?,service world_religions,world_religions,world_religions,phi4:14b,125.05751900062023,,,,,,,,,,,,,,,,,world_religions,True,,1.3032126157788704e-05,6.844212015547687e-06,3
+llm,Do you know the closest ATM?,service -1,general,general,phi4:14b,84.72446400082845,,,,,,,,,,,,,,,,,general,True,,5.9528980743944054e-06,3.1263430107105437e-06,3
+llm,What are the rules for transferring to a beneficiary?,service -1,general,general,phi4:14b,85.64377400034573,,,,,,,,,,,,,,,,,general,True,,5.8918632558271206e-06,3.094288744695181e-06,3
+llm,I want to know where the funds come from.,service -1,general,general,phi4:14b,85.55869700103358,,,,,,,,,,,,,,,,,general,True,,5.917631012075306e-06,3.1078214549219024e-06,3
+llm,what are some of your hobbies,service -1,general,general,phi4:14b,86.64596299968252,,,,,,,,,,,,,,,,,general,True,,5.964021799483889e-06,3.1321849686531157e-06,3
+llm,Do you accept other currencies besides US Dollars?,service -1,general,general,phi4:14b,88.07620399966254,,,,,,,,,,,,,,,,,general,True,,5.9460571707956045e-06,3.1227503049582883e-06,3
+llm,There's a refund missing from my statement,service -1,general,general,phi4:14b,86.10898599908978,,,,,,,,,,,,,,,,,general,True,,5.893333097288338e-06,3.0950606760339096e-06,3
+llm,How do I use the app if I don't have my phone with me?,service -1,general,general,phi4:14b,85.84716299992579,,,,,,,,,,,,,,,,,general,True,,5.944693353452692e-06,3.1220340553661e-06,3
+llm,i need to update my address,service -1,general,general,phi4:14b,86.85350899941113,,,,,,,,,,,,,,,,,general,True,,5.8600221671031155e-06,3.0775664417192518e-06,3
+llm,find my current location,service -1,general,general,phi4:14b,85.01043899923388,,,,,,,,,,,,,,,,,general,True,,5.895386181478841e-06,3.096138914789135e-06,3
+llm,"I sent out money, but was charged extra for transferring. Why?",service -1,general,general,phi4:14b,87.69575399855967,,,,,,,,,,,,,,,,,general,True,,5.947465148816236e-06,3.1234897468553242e-06,3
+llm,The app reverted what I topped up.,service -1,general,general,phi4:14b,88.85399300015706,,,,,,,,,,,,,,,,,general,True,,5.632492311330797e-06,2.95807231206471e-06,3
+llm,do i have a meeting with paul today,service -1,general,general,phi4:14b,86.34876100040856,,,,,,,,,,,,,,,,,general,True,,5.528042610864793e-06,2.9032174183739497e-06,3
+llm,I would like to make a transfer. How much does it cost?,service -1,general,general,phi4:14b,87.82501600035175,,,,,,,,,,,,,,,,,general,True,,5.542075940053598e-06,2.910587442197382e-06,3
+llm,i would like to change the name on my first bankcard account,service -1,general,general,phi4:14b,87.35750599953462,,,,,,,,,,,,,,,,,general,True,,5.0953232302924575e-06,2.6759618540848212e-06,3
+llm,I wasn't applied the correct exchange rate for an item I bought,service -1,general,general,phi4:14b,88.4595530005754,,,,,,,,,,,,,,,,,general,True,,4.856742306805564e-06,2.550663924688265e-06,3
+llm,How many days does it take until funds are in my account?,service -1,general,general,phi4:14b,86.4666199995554,,,,,,,,,,,,,,,,,general,True,,5.834336085602625e-06,3.064076625437003e-06,3
+llm,what is the top up limit,service -1,general,general,phi4:14b,84.59648299867695,,,,,,,,,,,,,,,,,general,True,,5.877798152479491e-06,3.086902033719221e-06,3
+llm,I purchased an item and the exchange rate I was given was incorrect.,service -1,general,general,phi4:14b,88.76019099989207,,,,,,,,,,,,,,,,,general,True,,5.944434968758842e-06,3.1218983568928084e-06,3
+llm,tell me my car's tire pressure,service -1,general,general,phi4:14b,87.54059800048708,,,,,,,,,,,,,,,,,general,True,,5.932125137404071e-06,3.1154334796620366e-06,3
+llm,"There is an incoming payment into my account, but it is deactivated. Will they still be processed?",service -1,general,general,phi4:14b,91.43891199892096,,,,,,,,,,,,,,,,,general,True,,5.7530230319719974e-06,3.0213726359309794e-06,3
+llm,do they serve good tacos at the buffet,service -1,general,general,phi4:14b,84.7387069989054,,,,,,,,,,,,,,,,,general,True,,5.51374744975526e-06,2.8957098856625604e-06,3
+llm,how can i get a visa card,service -1,general,general,phi4:14b,85.5923109993455,,,,,,,,,,,,,,,,,general,True,,5.662371999636852e-06,2.9737645267694478e-06,3
+llm,How do I do an international transfer?,service -1,general,general,phi4:14b,83.48806300091383,,,,,,,,,,,,,,,,,general,True,,5.89264796888294e-06,3.0947008602981094e-06,3
+llm,How long will it take for the card to arrive?,service -1,general,general,phi4:14b,84.67003900113923,,,,,,,,,,,,,,,,,general,True,,5.977947615772201e-06,3.1394985288511063e-06,3
+llm,how many ppm of particulate is in my local water,service -1,general,general,phi4:14b,84.79507099946204,,,,,,,,,,,,,,,,,general,True,,6.052299721128439e-06,3.1785467675422147e-06,3
+llm,can you help me understand why my card got declined,service -1,general,general,phi4:14b,85.755717000211,,,,,,,,,,,,,,,,,general,True,,5.842460025468933e-06,3.068343156175952e-06,3
+llm,How do I unblock my PIN?,service -1,general,general,phi4:14b,85.41957200031902,,,,,,,,,,,,,,,,,general,True,,5.8923677449659526e-06,3.0945536923011364e-06,3
+llm,Why is my transfer not done yet?,service -1,general,general,phi4:14b,86.62568799991277,,,,,,,,,,,,,,,,,general,True,,5.8696166731573435e-06,3.0826052844087036e-06,3
+llm,Will it automatically top-up money if there isn't a lot left?,service -1,general,general,phi4:14b,86.02939199954562,,,,,,,,,,,,,,,,,general,True,,5.904851146652443e-06,3.101109725199124e-06,3
+llm,What is the process for using my credit card to transfer money?,service -1,general,general,phi4:14b,86.65448399915476,,,,,,,,,,,,,,,,,general,True,,5.981414048667269e-06,3.141319030079172e-06,3
+llm,is the movie avatar culturally insensitive,service -1,general,general,phi4:14b,84.87179199983075,,,,,,,,,,,,,,,,,general,True,,5.984510039708062e-06,3.1429449826540085e-06,3
+llm,How can I fix a problem where my virtual card is rejected?,service -1,general,general,phi4:14b,86.07092199963517,,,,,,,,,,,,,,,,,general,True,,6.028413920365801e-06,3.1660024226976523e-06,3
+llm,don't call me bill anymore - call me bob,service -1,general,general,phi4:14b,85.81040500030213,,,,,,,,,,,,,,,,,general,True,,5.977095789838627e-06,3.1390511669076096e-06,3
+llm,what's the minimum payment,service -1,general,general,phi4:14b,83.01149900034943,,,,,,,,,,,,,,,,,general,True,,5.820773416185393e-06,3.056953782712077e-06,3
+llm,Why was I charged multiple times for the same thing?,service -1,general,general,phi4:14b,86.61623499938287,,,,,,,,,,,,,,,,,general,True,,5.7603570376811575e-06,3.025224309049449e-06,3
+llm,i want to hear cool bee facts,service -1,general,general,phi4:14b,84.55390100061777,,,,,,,,,,,,,,,,,general,True,,6.001923548799339e-06,3.152090209358402e-06,3
+llm,i would like help moving money from one account to another,service -1,general,general,phi4:14b,84.58697199966991,,,,,,,,,,,,,,,,,general,True,,5.909540334548928e-06,3.10357239289823e-06,3
+llm,what time do i need to arrive to make it on time,service -1,general,general,phi4:14b,88.41935599957651,,,,,,,,,,,,,,,,,general,True,,5.864456321705638e-06,3.0798951710332353e-06,3
+llm,tell me what this song is called,service -1,general,general,phi4:14b,83.93963699927554,,,,,,,,,,,,,,,,,general,True,,5.924261952071179e-06,3.111303891988916e-06,3
+llm,what are people saying about chick-fil-a's chicken nuggets,service -1,general,general,phi4:14b,86.89484500064282,,,,,,,,,,,,,,,,,general,True,,5.963343128376729e-06,3.1318285441607648e-06,3
+llm,are you computer or human,service -1,general,general,phi4:14b,87.52452399858157,,,,,,,,,,,,,,,,,general,True,,6.000449308594599e-06,3.151315967887553e-06,3
+llm,is laundry on my todo list,service -1,general,general,phi4:14b,85.25691100112454,,,,,,,,,,,,,,,,,general,True,,5.943068200555887e-06,3.1211805575680554e-06,3
+llm,I am still waiting for my card after 1 week.  Is this ok?,service -1,general,general,phi4:14b,87.40262799983611,,,,,,,,,,,,,,,,,general,True,,5.9138700244871015e-06,3.1058462594602855e-06,3
+llm,what transactions did i make on electronics this morning after 6am,service -1,general,general,phi4:14b,86.99969999906898,,,,,,,,,,,,,,,,,general,True,,5.98056131913445e-06,3.1408711935829864e-06,3
+llm,why does us bank have a hold on my account,service -1,general,general,phi4:14b,84.63580799980264,,,,,,,,,,,,,,,,,general,True,,5.92157544883256e-06,3.1098929942179054e-06,3
+llm,how old are you turning,service -1,general,general,phi4:14b,83.35851499941782,,,,,,,,,,,,,,,,,general,True,,5.93458874499804e-06,3.1167273170980975e-06,3
+llm,I am seeing in the App a some cash withdrawal that its not mine,service -1,general,general,phi4:14b,85.12454999981856,,,,,,,,,,,,,,,,,general,True,,6.039970975754878e-06,3.1720719570471623e-06,3
+llm,Why hasn't my transfer been made?,service -1,general,general,phi4:14b,85.54288800041832,,,,,,,,,,,,,,,,,general,True,,5.8564212703643426e-06,3.07567532276988e-06,3
+llm,diy oil change and oil type,service -1,general,general,phi4:14b,83.74245100094413,,,,,,,,,,,,,,,,,general,True,,5.949825272516009e-06,3.1247292366200566e-06,3
+llm,How can I speed up a transfer?  Mine is pending.,service -1,general,general,phi4:14b,85.22978299879469,,,,,,,,,,,,,,,,,general,True,,5.824013910213886e-06,3.0586556253662904e-06,3
+llm,"If I feel someone has my card information, can I get a new card?",service -1,general,general,phi4:14b,85.86039300098491,,,,,,,,,,,,,,,,,general,True,,5.872336861491474e-06,3.0840338729179115e-06,3
+llm,please verify my reservation for john at bardenay,service -1,general,general,phi4:14b,86.11216300050728,,,,,,,,,,,,,,,,,general,True,,5.939281112655667e-06,3.11919165474437e-06,3
+llm,Why did I only get $20 when I tried to get $100,service -1,general,general,phi4:14b,87.78116299981775,,,,,,,,,,,,,,,,,general,True,,5.983553008842915e-06,3.1424423691840675e-06,3
+llm,how long should an essay be,service -1,general,general,phi4:14b,85.66275199882512,,,,,,,,,,,,,,,,,general,True,,5.907749130212164e-06,3.102631688204835e-06,3
+llm,How long does a UK transfer take?,service -1,general,general,phi4:14b,85.18683100010094,,,,,,,,,,,,,,,,,general,True,,5.929686914356996e-06,3.1141529736821404e-06,3
+llm,How do I locate my card?,service -1,general,general,phi4:14b,86.46875499835005,,,,,,,,,,,,,,,,,general,True,,5.86717211122946e-06,3.0813214493756284e-06,3
+llm,i need to know the the carry-on restrictions for american airlines,service -1,general,general,phi4:14b,87.00813300129084,,,,,,,,,,,,,,,,,general,True,,5.953590940518255e-06,3.126706890141471e-06,3
+llm,"my check engine light is on, i need someone to look at it",service -1,general,general,phi4:14b,86.04277499944146,,,,,,,,,,,,,,,,,general,True,,5.9431130995935e-06,3.121204137644315e-06,3
+llm,The balance on my account wasn't updated after I made a depost.,service -1,general,general,phi4:14b,86.49968299869215,,,,,,,,,,,,,,,,,general,True,,5.9582624455144576e-06,3.1291602711354914e-06,3
+llm,what's your home country,service -1,general,general,phi4:14b,83.0630350010324,,,,,,,,,,,,,,,,,general,True,,5.942044808970003e-06,3.120643092774898e-06,3
+llm,I had a duplicate card and got charged twice. How do I resolve this?,service -1,general,general,phi4:14b,85.7278959992982,,,,,,,,,,,,,,,,,general,True,,6.0275561508428555e-06,3.165551939299672e-06,3
+llm,set a timer for 10 minutes,service -1,general,general,phi4:14b,86.47492400086776,,,,,,,,,,,,,,,,,general,True,,5.858549658958184e-06,3.0767931098918573e-06,3
+llm,find travel alerts for haiti,service -1,general,general,phi4:14b,84.43774999977904,,,,,,,,,,,,,,,,,general,True,,5.905916178306457e-06,3.101669058523139e-06,3
+llm,"I want to add money but don't know what currencies you accept, can you tell me?",service -1,general,general,phi4:14b,88.17042599912384,,,,,,,,,,,,,,,,,general,True,,5.888700519290045e-06,3.0926277387209253e-06,3
+llm,Help!  I can't find my card.,service -1,general,general,phi4:14b,85.95716399941011,,,,,,,,,,,,,,,,,general,True,,5.897631338214714e-06,3.0973180262035445e-06,3
+llm,my capital one visa was taken without permission,service -1,general,general,phi4:14b,86.8629870001314,,,,,,,,,,,,,,,,,general,True,,5.911597751009218e-06,3.1046529068751334e-06,3
+llm,what is the weather doing now,service -1,general,general,phi4:14b,84.4127619984647,,,,,,,,,,,,,,,,,general,True,,5.913098312883627e-06,3.1054409719601106e-06,3
+llm,"When I tried to pay for my bus ride, the contactless payment wouldn't work. How can I prevent this in the future?",service -1,general,general,phi4:14b,88.8397939997958,,,,,,,,,,,,,,,,,general,True,,5.909613312367161e-06,3.1036107193890827e-06,3
+llm,is my visa bill over my limit this month,service -1,general,general,phi4:14b,85.9791029997723,,,,,,,,,,,,,,,,,general,True,,5.8282046012719455e-06,3.060856492495892e-06,3
+llm,I understand that this is extremely late. After going over my transactions for the last couple of months I noticed a large charge that I'm sure I did not make. Is there anyway I can still dispute this?,service -1,general,general,phi4:14b,90.58456899947487,,,,,,,,,,,,,,,,,general,True,,5.766335398870066e-06,3.0283640247786084e-06,3
+llm,can you text mary and tell her she is amazing,service -1,general,general,phi4:14b,85.82359199863276,,,,,,,,,,,,,,,,,general,True,,5.108516469563493e-06,2.6828906794854057e-06,3
+llm,i need to understand how many points have i earned with my credit card,service -1,general,general,phi4:14b,89.03964800083486,,,,,,,,,,,,,,,,,general,True,,4.932337269092021e-06,2.590364886981538e-06,3
+llm,I need my card quickly,service -1,general,general,phi4:14b,87.45914000064658,,,,,,,,,,,,,,,,,general,True,,5.942774453327956e-06,3.1210262873989335e-06,3
+llm,Has someone accessed my card there are payments I did not make that are showing up on the app.,service -1,general,general,phi4:14b,90.497791999951,,,,,,,,,,,,,,,,,general,True,,4.589588059341829e-06,2.4103598570053043e-06,3
+llm,i need to confirm my reservation for red lobster for frank,service -1,general,general,phi4:14b,87.46445199903974,,,,,,,,,,,,,,,,,general,True,,5.878384199695455e-06,3.08720981399618e-06,3
+llm,"Hi, I'm buying a flat and I'm trying to get my mortgage to go though. Every time I check I simply get an error message. Is there any way you can help me get this money transferred over. Thanks!",service -1,general,general,phi4:14b,89.5153349993052,,,,,,,,,,,,,,,,,general,True,,5.853500021676082e-06,3.074141141383782e-06,3
+llm,read my todo list,service -1,general,general,phi4:14b,88.19687399955001,,,,,,,,,,,,,,,,,general,True,,5.420637943179089e-06,2.846810634998722e-06,3
+llm,what ingredients are needed to make lasgana,service -1,general,general,phi4:14b,87.77121400089527,,,,,,,,,,,,,,,,,general,True,,6.1697146837057584e-06,3.2402107575887386e-06,3
+llm,give me the date that i last got my car checked,service -1,general,general,phi4:14b,87.75648200025898,,,,,,,,,,,,,,,,,general,True,,6.2011120762804975e-06,3.2567000402211957e-06,3
+llm,Tell me how to go about activating my new card?,service -1,general,general,phi4:14b,86.50200400006725,,,,,,,,,,,,,,,,,general,True,,6.180615412408261e-06,3.245935602288596e-06,3
+llm,Where do my funds come from?,service -1,general,general,phi4:14b,86.23390699904121,,,,,,,,,,,,,,,,,general,True,,6.052963538537466e-06,3.1788953911691432e-06,3
+llm,Why did I have to pay extra because I paid with card?,service -1,general,general,phi4:14b,87.41647599890712,,,,,,,,,,,,,,,,,general,True,,6.03808346629018e-06,3.1710806748263577e-06,3
+llm,where do i report that my card was lost,service -1,general,general,phi4:14b,85.03581399963878,,,,,,,,,,,,,,,,,general,True,,2.5907759977194383e-07,1.360623738482468e-07,3
+llm,what do i do if my car battery died,service -1,general,general,phi4:14b,85.55147700099042,,,,,,,,,,,,,,,,,general,True,,5.7745354006396785e-06,3.0326705017080097e-06,3
+llm,how do i get that tax form from my employer,service -1,general,general,phi4:14b,85.24647999911394,,,,,,,,,,,,,,,,,general,True,,5.996671733115612e-06,3.149332060797729e-06,3
+llm,in 15 minutes the timer should go off,service -1,general,general,phi4:14b,85.14779200049816,,,,,,,,,,,,,,,,,general,True,,6.145786024397415e-06,3.22764390429291e-06,3
+llm,when will i get to orlando,service -1,general,general,phi4:14b,85.27381100066123,,,,,,,,,,,,,,,,,general,True,,6.188231686797205e-06,3.2499355172720297e-06,3
+llm,"""which is the best way to improve the credit score",service -1,general,general,phi4:14b,87.78031399924657,,,,,,,,,,,,,,,,,general,True,,6.174276739628025e-06,3.2426066581179268e-06,3
+llm,what's on my list of things to remember,service -1,general,general,phi4:14b,86.27297400016687,,,,,,,,,,,,,,,,,general,True,,6.053683716030628e-06,3.179273613985057e-06,3
+llm,what name do you have for me,service -1,general,general,phi4:14b,88.55108999887307,,,,,,,,,,,,,,,,,general,True,,5.9693906210179365e-06,3.1350045663460294e-06,3
+llm,Can I change the amount I made on a payment that I made to the payment is correct.,service -1,general,general,phi4:14b,91.9437709999329,,,,,,,,,,,,,,,,,general,True,,6.453367292186263e-06,3.389179434510562e-06,3
+llm,wake me up with an alarm at 6am,service -1,general,general,phi4:14b,87.57495099962398,,,,,,,,,,,,,,,,,general,True,,5.961948029630133e-06,3.131095866201229e-06,3
+llm,where should i go for food tonight,service -1,general,general,phi4:14b,84.62540400068974,,,,,,,,,,,,,,,,,general,True,,5.8795219350397596e-06,3.0878073298441777e-06,3
+llm,They declined my card payment.,service -1,general,general,phi4:14b,85.72614900003828,,,,,,,,,,,,,,,,,general,True,,5.9294576530534784e-06,3.1140325702306085e-06,3
+llm,what are the reviews like for l'auberge aubergine,service -1,general,general,phi4:14b,86.29252100035956,,,,,,,,,,,,,,,,,general,True,,5.969123574962529e-06,3.13486431909862e-06,3
+llm,what's the number of vacation days i have left,service -1,general,general,phi4:14b,87.96405099928961,,,,,,,,,,,,,,,,,general,True,,5.873118224513502e-06,3.084444229149979e-06,3
+llm,I am experiencing difficulty providing my identity.,service -1,general,general,phi4:14b,88.5019880006439,,,,,,,,,,,,,,,,,general,True,,5.6494631283316235e-06,2.9669850457373324e-06,3
+llm,save my text on my laptop hard drive,service -1,general,general,phi4:14b,86.76325299893506,,,,,,,,,,,,,,,,,general,True,,5.503605931337675e-06,2.8903837630198104e-06,3
+llm,"Something went wrong, I was charged an extra pound?",service -1,general,general,phi4:14b,83.21485099986603,,,,,,,,,,,,,,,,,general,True,,5.217356276459792e-06,2.7400511692712848e-06,3
+llm,the car you are driving uses what kind of gas,service -1,general,general,phi4:14b,83.73073999973712,,,,,,,,,,,,,,,,,general,True,,5.172415628878872e-06,2.716449239974477e-06,3
+llm,"When considering currency holdings and exchanges, what fiat currencies are supported?",service -1,general,general,phi4:14b,87.83265399870288,,,,,,,,,,,,,,,,,general,True,,5.033337740130775e-06,2.643408314362012e-06,3
+llm,can you let me know what company were you designed by,service -1,general,general,phi4:14b,87.25529600087611,,,,,,,,,,,,,,,,,general,True,,5.770150254577437e-06,3.0303675106991765e-06,3
+llm,what is the expiration month of my card,service -1,general,general,phi4:14b,86.78686199891672,,,,,,,,,,,,,,,,,general,True,,5.898510941008961e-06,3.0977799759992347e-06,3
+llm,Are there any fees for adding money with an international card?,service -1,general,general,phi4:14b,88.79031000105897,,,,,,,,,,,,,,,,,general,True,,5.859717197968101e-06,3.077406278028782e-06,3
+llm,Will I get charged for topping off my card?,service -1,general,general,phi4:14b,85.97491000000446,,,,,,,,,,,,,,,,,general,True,,5.70890609992436e-06,2.9982033055583023e-06,3
+llm,Can you tell me if my pop-up went through?,service -1,general,general,phi4:14b,84.12213800147583,,,,,,,,,,,,,,,,,general,True,,5.75158346616169e-06,3.020616604758851e-06,3
+llm,"going to work, will there be traffic",service -1,general,general,phi4:14b,85.37950800018734,,,,,,,,,,,,,,,,,general,True,,5.7016365788723974e-06,2.994385498492156e-06,3
+llm,what's the french word you use for potato,service -1,general,general,phi4:14b,83.31568900030106,,,,,,,,,,,,,,,,,general,True,,5.879324979801183e-06,3.087703892892032e-06,3
+llm,How long will it take to arrive?,service -1,general,general,phi4:14b,83.784000000378,,,,,,,,,,,,,,,,,general,True,,6.002244283861979e-06,3.1522586529985144e-06,3
+llm,can you please revert to factory settings at this time,service -1,general,general,phi4:14b,85.13590499933343,,,,,,,,,,,,,,,,,general,True,,5.971405545496938e-06,3.1360627643839054e-06,3
+llm,slow down your voice,service -1,general,general,phi4:14b,86.30517999881704,,,,,,,,,,,,,,,,,general,True,,5.7804642232574255e-06,3.0357842007704833e-06,3
+llm,How do I link one your card if I have one already?,service -1,general,general,phi4:14b,86.14287399905152,,,,,,,,,,,,,,,,,general,True,,5.936819873902932e-06,3.1178990613765258e-06,3
+llm,can you teach me how to change my oil in my car,service -1,general,general,phi4:14b,88.12766300070507,,,,,,,,,,,,,,,,,general,True,,5.8793795417629025e-06,3.0877325477430932e-06,3
+llm,"When I submit a transfer, it is being declined.  The information I put in has been reviewed.",service -1,general,general,phi4:14b,88.41547699921648,,,,,,,,,,,,,,,,,general,True,,5.860274816975493e-06,3.0776991283790883e-06,3
+llm,I made a transaction this morning and would like to revert it.,service -1,general,general,phi4:14b,89.8499159993662,,,,,,,,,,,,,,,,,general,True,,5.5134145347194435e-06,2.895535045344122e-06,3
+llm,how's my credit score,service -1,general,general,phi4:14b,86.71494800000801,,,,,,,,,,,,,,,,,general,True,,5.167010330130346e-06,2.7136104851777088e-06,3
+llm,find directions to the sunshine car wash from my house,service -1,general,general,phi4:14b,88.32118900136265,,,,,,,,,,,,,,,,,general,True,,5.542723077798899e-06,2.9109273059985466e-06,3
+llm,I don't recognise a cash withdrawal,service -1,general,general,phi4:14b,85.2899220008112,,,,,,,,,,,,,,,,,general,True,,5.774573303848028e-06,3.032690407714974e-06,3
+llm,The exchange rates are?,service -1,general,general,phi4:14b,84.00585500021407,,,,,,,,,,,,,,,,,general,True,,6.088622973478806e-06,3.197623013211689e-06,3
+llm,Can I link an existing card?,service -1,general,general,phi4:14b,86.33183799975086,,,,,,,,,,,,,,,,,general,True,,5.903349262105159e-06,3.1003209654723203e-06,3
+llm,what's the weather like today,service -1,general,general,phi4:14b,89.01696300017647,,,,,,,,,,,,,,,,,general,True,,5.673913806330394e-06,2.979826052808797e-06,3
+llm,Can I change my information?,service -1,general,general,phi4:14b,87.06738500040956,,,,,,,,,,,,,,,,,general,True,,5.692301913603343e-06,2.9894831189863393e-06,3
+llm,I couldn't get cash at the atm,service -1,general,general,phi4:14b,86.5002540012938,,,,,,,,,,,,,,,,,general,True,,5.688667587514136e-06,2.987574443610603e-06,3
+llm,Is there an age minimum?,service -1,general,general,phi4:14b,85.65214500049478,,,,,,,,,,,,,,,,,general,True,,5.661656966041151e-06,2.9733890054253927e-06,3
+llm,how to get the right medicine,service -1,general,general,phi4:14b,86.83172000019113,,,,,,,,,,,,,,,,,general,True,,5.557772801094603e-06,2.918831119678913e-06,3
+llm,"There are transactions I didn't make, someone else must have used my card.",service -1,general,general,phi4:14b,87.17122699999891,,,,,,,,,,,,,,,,,general,True,,5.434071734635067e-06,2.8538657935958146e-06,3
+llm,can i call you arnold instead,service -1,general,general,phi4:14b,87.11164600026677,,,,,,,,,,,,,,,,,general,True,,5.41600698480884e-06,2.844378548281807e-06,3
+llm,when should you use a dry cleaner,Service -1,general,general,phi4:14b,86.84658800120815,,,,,,,,,,,,,,,,,general,True,,5.344044198683784e-06,2.806585132264852e-06,3
+llm,My top-up has been cancelled.,service -1,general,general,phi4:14b,86.33369899871468,,,,,,,,,,,,,,,,,general,True,,5.316853196692985e-06,2.7923049618393606e-06,3
+llm,I transferred money but the recipient says it has not arrived. Why would this be?,service -1,general,general,phi4:14b,88.53047800039349,,,,,,,,,,,,,,,,,general,True,,4.965471777576211e-06,2.6077664681475876e-06,3
+llm,can you help me pick some fun things to do in london during my trip,service -1,general,general,phi4:14b,84.9208389990963,,,,,,,,,,,,,,,,,general,True,,5.615405742813093e-06,2.9490987880106782e-06,3
+llm,what are the nutrition facts for peanut butter,service -1,general,general,phi4:14b,83.85700500002713,,,,,,,,,,,,,,,,,general,True,,5.627410437139373e-06,2.9554034133767206e-06,3
+llm,"I am traveling to Germany, Will I be able to use my card there?",service -1,general,general,phi4:14b,88.32004599935317,,,,,,,,,,,,,,,,,general,True,,5.845371628075517e-06,3.069872271632603e-06,3
+llm,please give me my current credit score,service -1,general,general,phi4:14b,87.83979500003625,,,,,,,,,,,,,,,,,general,True,,5.832555266114224e-06,3.063141374657838e-06,3
+llm,I topped up but the app reverted it,service -1,general,general,phi4:14b,85.44996999989962,,,,,,,,,,,,,,,,,general,True,,5.9575982948936734e-06,3.1288114725122607e-06,3
+llm,I attempted to top up but the app denied it.,service -1,general,general,phi4:14b,83.90438500100572,,,,,,,,,,,,,,,,,general,True,,6.016601135582465e-06,3.159798584385226e-06,3
+llm,How can I fix a problem where contactless isn't working?,service -1,general,general,phi4:14b,89.56110899998748,,,,,,,,,,,,,,,,,general,True,,5.84377946987423e-06,3.0690361019886613e-06,3
+llm,What type of ATMs accept this card?,service -1,general,general,phi4:14b,85.19573299963668,,,,,,,,,,,,,,,,,general,True,,5.98058480108174e-06,3.1408835258319237e-06,3
+llm,"Can you help me with a weird charge?  It's a pound charge that never goes away from the statement view on the app I'm using.  It's not described as anything but ""Pending"", and that status has never changed during the last two days.",service -1,general,general,phi4:14b,92.2404569992068,,,,,,,,,,,,,,,,,general,True,,5.983067527392735e-06,3.1421874040361147e-06,3
+llm,please read me the last text message i received,service -1,general,general,phi4:14b,89.00751900000614,,,,,,,,,,,,,,,,,general,True,,5.355543917257878e-06,2.8126245544654767e-06,3
+llm,how much of a refund will i get this year,service -1,general,general,phi4:14b,87.54530899932433,,,,,,,,,,,,,,,,,general,True,,6.166586576141116e-06,3.2385679380577195e-06,3
+llm,what films are in the running for best song at this year's oscars,service -1,general,general,phi4:14b,86.70714100117038,,,,,,,,,,,,,,,,,general,True,,6.315971833302861e-06,3.317022087414006e-06,3
+llm,places i can use the card,service -1,general,general,phi4:14b,84.21341000030225,,,,,,,,,,,,,,,,,general,True,,6.268176599928503e-06,3.2919209867502894e-06,3
+llm,what day did i last take my car in,service -1,general,general,phi4:14b,86.67572000013024,,,,,,,,,,,,,,,,,general,True,,6.1740953241707155e-06,3.2425113823480144e-06,3
+llm,How can I top up with Google Pay?,service -1,general,general,phi4:14b,84.95129699986137,,,,,,,,,,,,,,,,,general,True,,6.244142841884022e-06,3.2792989377006775e-06,3
+llm,When will a transfer reach my account?,service -1,general,general,phi4:14b,87.81037300104799,,,,,,,,,,,,,,,,,general,True,,6.380801772128131e-06,3.351069474686382e-06,3
+llm,i need to know when i get paid next,service -1,general,general,phi4:14b,87.16226300020935,,,,,,,,,,,,,,,,,general,True,,6.244579325856252e-06,3.2795281703530688e-06,3
+llm,how soon should i get my tires changed,service -1,general,general,phi4:14b,84.94990399958624,,,,,,,,,,,,,,,,,general,True,,6.19118837133243e-06,3.2514883088565795e-06,3
+llm,what is the cheapest new car for this year,service -1,general,general,phi4:14b,86.37962300053914,,,,,,,,,,,,,,,,,general,True,,6.2877391448648914e-06,3.3021948441002216e-06,3
+llm,there is no way in heck that is true,Service -1,general,general,phi4:14b,87.13860600073531,,,,,,,,,,,,,,,,,general,True,,6.21088656446115e-06,3.261833405923762e-06,3
+llm,Why is it important to verify a top-up card?,service -1,general,general,phi4:14b,86.18300199850637,,,,,,,,,,,,,,,,,general,True,,6.1319832241526345e-06,3.2203949496606085e-06,3
+llm,tell me my apr rate,service -1,general,general,phi4:14b,84.4004610007687,,,,,,,,,,,,,,,,,general,True,,6.144567214851071e-06,3.2270038098952854e-06,3
+llm,What is the base amount for cross-currency exchanges?,service -1,general,general,phi4:14b,85.93001999906846,,,,,,,,,,,,,,,,,general,True,,6.275462977457617e-06,3.29574764650108e-06,3
+llm,"I see my top-up was canceled, but why?",service -1,general,general,phi4:14b,84.90812900163291,,,,,,,,,,,,,,,,,general,True,,6.218588090110139e-06,3.2658780931638445e-06,3
+llm,I checked my account today and it said I was out of money. How do I transfer money into my account?,service -1,general,general,phi4:14b,88.47482099918125,,,,,,,,,,,,,,,,,general,True,,6.337661892944456e-06,3.3284132729366304e-06,3
+llm,"I noticed an extra $1 charge on my statement, can you tell me why that is?",service -1,general,general,phi4:14b,88.51388500079338,,,,,,,,,,,,,,,,,general,True,,6.254539941969416e-06,3.2847592867234383e-06,3
+llm,How do I link a card that I already have?,service -1,general,general,phi4:14b,82.96737300042878,,,,,,,,,,,,,,,,,general,True,,6.185905263108964e-06,3.248713726079506e-06,3
+llm,how much farther is orlando from my location,service -1,general,general,phi4:14b,84.54861500104016,,,,,,,,,,,,,,,,,general,True,,6.354133483316496e-06,3.337063822768209e-06,3
+llm,HOw do I get my card back after the ATM has pulled it in?,service -1,general,general,phi4:14b,86.44620499944722,,,,,,,,,,,,,,,,,general,True,,6.176597373197881e-06,3.24382540845599e-06,3
+llm,can you tell me the current time in jamaica,service -1,general,general,phi4:14b,87.66488500077685,,,,,,,,,,,,,,,,,general,True,,6.4055552242842095e-06,3.3640694926894386e-06,3
+llm,How do I make an exchange from one currency to another?,service -1,general,general,phi4:14b,85.81039599994256,,,,,,,,,,,,,,,,,general,True,,6.376575824205803e-06,3.3488500913564888e-06,3
+llm,I lost my phone!,service -1,general,general,phi4:14b,87.31469499980449,,,,,,,,,,,,,,,,,general,True,,6.8232314484025294e-06,3.5834246920720195e-06,3
+llm,when do i get my next paycheck,service -1,general,general,phi4:14b,83.97557900025276,,,,,,,,,,,,,,,,,general,True,,6.312814090042411e-06,3.315363703808652e-06,3
+llm,play the next song please,service -1,general,general,phi4:14b,84.67138200103363,,,,,,,,,,,,,,,,,general,True,,6.26527364190263e-06,3.2903964112544933e-06,3
+llm,help me to transfer my 401k,service -1,general,general,phi4:14b,84.81155800109264,,,,,,,,,,,,,,,,,general,True,,6.203132028719319e-06,3.2577608788430037e-06,3
+llm,does tofu last long in the freezer before it goes bad,service -1,general,general,phi4:14b,86.65812900107994,,,,,,,,,,,,,,,,,general,True,,6.202303004012796e-06,3.257325491647523e-06,3
+llm,How do I know when my card will arrive?,service -1,general,general,phi4:14b,84.71967500008759,,,,,,,,,,,,,,,,,general,True,,6.246398851495784e-06,3.2804837488283577e-06,3
+llm,How do I get my salary through this account?,service -1,general,general,phi4:14b,86.83479299907049,,,,,,,,,,,,,,,,,general,True,,6.227678188849839e-06,3.2706520312203446e-06,3
+llm,"Hi, I have been overcharged for my payment last Saturday. I guess exchange rate was wrong.",service -1,general,general,phi4:14b,89.08333999897877,,,,,,,,,,,,,,,,,general,True,,6.215217547983487e-06,3.2641079518499344e-06,3
+llm,how do i find the interest rate for my checking account,service -1,general,general,phi4:14b,87.73272500002349,,,,,,,,,,,,,,,,,general,True,,6.080169851623539e-06,3.193183602675457e-06,3
+llm,what is the name of this song that's on right now,service -1,general,general,phi4:14b,87.64755799893464,,,,,,,,,,,,,,,,,general,True,,5.946586549522223e-06,3.123028324078167e-06,3
+llm,I bought an item and noticed the exchange rate was not correct.,service -1,general,general,phi4:14b,87.31167099904269,,,,,,,,,,,,,,,,,general,True,,5.942228640626497e-06,3.1207396374841913e-06,3
+llm,Why was I chaged twice for the same thing?,service -1,general,general,phi4:14b,86.94624199961254,,,,,,,,,,,,,,,,,general,True,,2.650437494018318e-07,1.3919567631078683e-07,3
+llm,i would like for my phone to be synced with you,service -1,general,general,phi4:14b,87.15673000006063,,,,,,,,,,,,,,,,,general,True,,5.76999470757681e-06,3.03028582052502e-06,3
+llm,is a travel visa needed for thailand,service -1,general,general,phi4:14b,85.14725100030773,,,,,,,,,,,,,,,,,general,True,,2.5925565050061855e-07,1.3615588252994734e-07,3
+llm,Is PIN delivered separately?,service -1,general,general,phi4:14b,85.00243700109422,,,,,,,,,,,,,,,,,general,True,,6.0008580123520686e-06,3.1515306109270065e-06,3
+llm,was there any progress on my vacation request,service -1,general,general,phi4:14b,85.28698999907647,,,,,,,,,,,,,,,,,general,True,,6.204358533845947e-06,3.2584050148050207e-06,3
+llm,create emergency phone numbers list,service -1,general,general,phi4:14b,84.44973499899788,,,,,,,,,,,,,,,,,general,True,,6.3525122573505205e-06,3.336212387315251e-06,3
+llm,I can't find the top-up verification code.,service -1,general,general,phi4:14b,85.42263300114428,,,,,,,,,,,,,,,,,general,True,,6.263970808304681e-06,3.2897121891055023e-06,3
+llm,"tell me the time in san francisco, please",service -1,general,general,phi4:14b,86.12101200014877,,,,,,,,,,,,,,,,,general,True,,6.164991481315794e-06,3.237730226157004e-06,3
+llm,I have been charged twice,service -1,general,general,phi4:14b,84.66211800077872,,,,,,,,,,,,,,,,,general,True,,6.163413384646828e-06,3.2369014413488606e-06,3
+llm,disconnect from wifi immediately please,service -1,general,general,phi4:14b,86.61450700128626,,,,,,,,,,,,,,,,,general,True,,6.181528296013775e-06,3.24641503050057e-06,3
+llm,"If I have more than one disposable card, can I make five payments on each of them?",service -1,general,general,phi4:14b,87.01532199847861,,,,,,,,,,,,,,,,,general,True,,6.249963787608587e-06,3.2823559819759526e-06,3
+llm,Why would I have a pending payment?,service -1,general,general,phi4:14b,83.99584799917648,,,,,,,,,,,,,,,,,general,True,,6.296873531465297e-06,3.306992041255362e-06,3
+llm,how would i say what is your name if i were french,service -1,general,general,phi4:14b,88.4175850005704,,,,,,,,,,,,,,,,,general,True,,6.310835735293292e-06,3.314324711461633e-06,3
+llm,How can I get my physical card to work?,service -1,general,general,phi4:14b,86.27313999932085,,,,,,,,,,,,,,,,,general,True,,6.263059353979472e-06,3.289233511522688e-06,3
+llm,Why is my money gone right when I attempted to top up,service -1,general,general,phi4:14b,85.86490099878574,,,,,,,,,,,,,,,,,general,True,,6.4022260481445825e-06,3.3623210759642363e-06,3
+llm,What do you charge for physical cards?,service -1,general,general,phi4:14b,84.2536399995879,,,,,,,,,,,,,,,,,general,True,,6.398469512828263e-06,3.3603482187472347e-06,3
+llm,do i need a converter for my electronics when i go to that coutntry,service -1,general,general,phi4:14b,87.45597599954635,,,,,,,,,,,,,,,,,general,True,,6.254290569007032e-06,3.2846283210307206e-06,3
+llm,what time is it in california,service -1,general,general,phi4:14b,87.18138000040199,,,,,,,,,,,,,,,,,general,True,,6.8497158393571525e-06,3.5973337645135717e-06,3
+llm,can i have more information about this car's highway mpg,service -1,general,general,phi4:14b,87.1444780004822,,,,,,,,,,,,,,,,,general,True,,6.33109030389635e-06,3.3249620058004026e-06,3
+llm,How do I link this new card?,service -1,general,general,phi4:14b,84.02347900118912,,,,,,,,,,,,,,,,,general,True,,6.30159915330792e-06,3.3094738433343124e-06,3
+llm,What is the best way to exchange currency between USD and GBP using your app?,service -1,general,general,phi4:14b,86.11198400103603,,,,,,,,,,,,,,,,,general,True,,6.301025638719669e-06,3.3091726449425637e-06,3
+llm,What extra charges are there?,service -1,general,general,phi4:14b,86.47372000086762,,,,,,,,,,,,,,,,,general,True,,6.263040599588203e-06,3.2892236620915213e-06,3
+llm,"I thought cash withdrawals were free? Why have I been charged a fee? Also, how much is this fee?",service -1,general,general,phi4:14b,88.675652999882,,,,,,,,,,,,,,,,,general,True,,6.24368933240492e-06,3.2790607635922037e-06,3
+llm,say again please,service -1,general,general,phi4:14b,85.50998600003368,,,,,,,,,,,,,,,,,general,True,,6.136010059352992e-06,3.2225097629711916e-06,3
+llm,The ATM keeps declining my card. I tried at a couple different ATMs. Can you tell me if there's a problem with my account?,service -1,general,general,phi4:14b,88.77348200076085,,,,,,,,,,,,,,,,,general,True,,6.300604280590726e-06,3.3089513560803294e-06,3
+llm,What would lead to my top up still pending?,service -1,general,general,phi4:14b,83.82502600034059,,,,,,,,,,,,,,,,,general,True,,6.145854079211803e-06,3.227679645320669e-06,3
+llm,switch over to low power mode to preserve battery life,service -1,general,general,phi4:14b,86.31478499955847,,,,,,,,,,,,,,,,,general,True,,6.350949696825106e-06,3.335391761778543e-06,3
+llm,What do I need to do to transfer my paycheck to my account?,service -1,general,general,phi4:14b,87.67581200118002,,,,,,,,,,,,,,,,,general,True,,6.210236002916411e-06,3.261491744011892e-06,3
+llm,can you let me know the next open slot for me to get my oil changed,service -1,general,general,phi4:14b,90.73662300033902,,,,,,,,,,,,,,,,,general,True,,6.248638190523362e-06,3.2816598048990286e-06,3
+llm,"i need to buy something, please",service -1,general,general,phi4:14b,88.16552500138641,,,,,,,,,,,,,,,,,general,True,,6.622044094894801e-06,3.477765117756472e-06,3
+llm,is socket converter required in france,service -1,general,general,phi4:14b,86.70196499951999,,,,,,,,,,,,,,,,,general,True,,6.149280154018472e-06,3.229478951287043e-06,3
+llm,What kind of currency can I hold money in?,service -1,general,general,phi4:14b,84.71119500063651,,,,,,,,,,,,,,,,,general,True,,5.848906325370794e-06,3.071728623958367e-06,3
+llm,How do I get my top-up verification code?,service -1,general,general,phi4:14b,84.3410750003386,,,,,,,,,,,,,,,,,general,True,,5.895546274245142e-06,3.0962229923079537e-06,3
+llm,Is there a way to transfer funds directly from my card?,service -1,general,general,phi4:14b,87.20818800065899,,,,,,,,,,,,,,,,,general,True,,5.9800903330639935e-06,3.1406238411189544e-06,3
+llm,Do you charge for physical cards,service -1,general,general,phi4:14b,84.82124300098803,,,,,,,,,,,,,,,,,general,True,,5.9224302310393814e-06,3.1103419087371784e-06,3
+llm,what do you think about changing your name to heath,service -1,general,general,phi4:14b,87.27706299941929,,,,,,,,,,,,,,,,,general,True,,5.949893133222646e-06,3.1247648757054894e-06,3
+llm,what is my payment going to be,service -1,general,general,phi4:14b,85.69421299944224,,,,,,,,,,,,,,,,,general,True,,5.897327078905126e-06,3.0971582352995117e-06,3
+llm,what's the best golf club to use on the lower nine,service -1,general,general,phi4:14b,85.45658299954084,,,,,,,,,,,,,,,,,general,True,,5.909353416170583e-06,3.103474227104594e-06,3
+llm,what's my credit card's annual percentage rate,service -1,general,general,phi4:14b,87.96336900013557,,,,,,,,,,,,,,,,,general,True,,5.9263198979187665e-06,3.1123846839890834e-06,3
+llm,Will you deal with SWIFT transfers?,service -1,general,general,phi4:14b,86.3218920003419,,,,,,,,,,,,,,,,,general,True,,5.934364496157189e-06,3.1166095460916088e-06,3
+llm,how much vacation time do i have,service -1,general,general,phi4:14b,83.90717000111181,,,,,,,,,,,,,,,,,general,True,,5.920342132042719e-06,3.1092452809061005e-06,3
+llm,what's wells fargo's routing number,service -1,general,general,phi4:14b,86.41253000132565,,,,,,,,,,,,,,,,,general,True,,5.9424682066818585e-06,3.120865452785511e-06,3
+llm,"My card's frozen, what can I do?",service -1,general,general,phi4:14b,87.02365799945255,,,,,,,,,,,,,,,,,general,True,,5.942069928430334e-06,3.1206562850129987e-06,3
+llm,what are some fun local experiences in canada,service -1,general,general,phi4:14b,85.51818900014041,,,,,,,,,,,,,,,,,general,True,,5.8696108953606996e-06,3.082602250025629e-06,3
+llm,restart my newspaper delivery for monday,service -1,general,general,phi4:14b,85.90149900010147,,,,,,,,,,,,,,,,,general,True,,5.833881863441873e-06,3.06383807704199e-06,3
+llm,Do you offer additional currency options?,service -1,general,general,phi4:14b,83.6301529998309,,,,,,,,,,,,,,,,,general,True,,5.936378442013626e-06,3.117667230176889e-06,3
+llm,I took out a foreign currency and the exchange rate is wrong.,service -1,general,general,phi4:14b,87.54713800044556,,,,,,,,,,,,,,,,,general,True,,5.926280298167337e-06,3.112363886991279e-06,3
+llm,what is the weather,service -1,general,general,phi4:14b,85.57154399932188,,,,,,,,,,,,,,,,,general,True,,5.914068719832868e-06,3.1059506102821058e-06,3
+llm,make a roll of the dice,service -1,general,general,phi4:14b,85.41404899915506,,,,,,,,,,,,,,,,,general,True,,5.937044101404949e-06,3.118016821176267e-06,3
+llm,I need it delivered by Saturday.,service -1,general,general,phi4:14b,87.13611200073501,,,,,,,,,,,,,,,,,general,True,,5.976769836962825e-06,3.1388799829759964e-06,3
+llm,can you tell me what cards and currencies you take?,service -1,general,general,phi4:14b,83.56798900058493,,,,,,,,,,,,,,,,,general,True,,5.916304169023209e-06,3.107124623487334e-06,3
+llm,"I just activated auto top-up, but it is not letting me enable it. Why not?",service -1,general,general,phi4:14b,89.54082099990046,,,,,,,,,,,,,,,,,general,True,,5.9407966218035305e-06,3.1199875698386184e-06,3
+llm,where were you thought of,"The query ""where were you thought of"" seems to be seeking information related to the geographical or historical origin of a concept, idea, or phenomenon. This aligns closely with the core intent of the high_school_geography service, which covers topics such as population distribution, cultural diffusion, and historical processes in geography. These topics involve understanding where ideas or cultural elements originate and spread.
+
+- The anatomy service focuses on physical structures and medical topics, which do not relate to the origin or thought processes of concepts.
+- The world_religions service deals with religious practices, history, and theological aspects, which are not directly relevant to the query about the origin of a thought or idea.
+
+Therefore, the high_school_geography service is the most specific and direct match for the query.
+
+service high_school_geography",UNMATCHED,UNMATCHED,phi4:14b,2918.0048590005754,,,,,,,,,,,,,,,,,general,False,,0.00020891825533442179,0.00010971968933653174,3
+llm,What is this €1 fee in my statement?,service -1,general,general,phi4:14b,86.11945899974671,,,,,,,,,,,,,,,,,general,True,,4.988969066328092e-06,2.6201067742544215e-06,3
+llm,you have what types or kinds of pets,service -1,general,general,phi4:14b,85.77014500042424,,,,,,,,,,,,,,,,,general,True,,5.689264226187499e-06,2.987887786309179e-06,3
+llm,what ingredients are in beef jerkey,service -1,general,general,phi4:14b,87.2231749999628,,,,,,,,,,,,,,,,,general,True,,5.7203402245367685e-06,3.004208279122275e-06,3
+llm,What is the activation process on my new card?,service -1,general,general,phi4:14b,85.41914700072084,,,,,,,,,,,,,,,,,general,True,,5.941541444816692e-06,3.120378735988437e-06,3
+llm,Are you able to explain the restrictions of the disposable cards?,service -1,general,general,phi4:14b,89.41315399897576,,,,,,,,,,,,,,,,,general,True,,5.639391661465404e-06,2.961695712768754e-06,3
+llm,what is the amount of blood needed to stay alive,"The query ""what is the amount of blood needed to stay alive"" is fundamentally related to the cardiovascular system, specifically focusing on the physiological necessity of blood for survival. The ""anatomy"" specialist service includes topics like cardiovascular auscultation, which directly relates to the cardiovascular system, including blood. 
+
+None of the other specialist services explicitly deal with human physiology or the cardiovascular system. The ""high_school_geography"" service focuses on geography topics, and the ""world_religions"" service focuses on religious studies.
+
+Given the core intent of the query and the service descriptions provided, the most appropriate specialist service is:
+
+service anatomy",UNMATCHED,UNMATCHED,phi4:14b,2281.6554510009155,,,,,,,,,,,,,,,,,general,False,,0.00016498089290198185,8.664466533426281e-05,3
+llm,I tried to withdraw money but I was declined!,service -1,general,general,phi4:14b,87.35150099892053,,,,,,,,,,,,,,,,,general,True,,5.915066840176189e-06,3.1064748031240166e-06,3
+llm,How do I unblock my card using the app?,service -1,general,general,phi4:14b,86.39238999967347,,,,,,,,,,,,,,,,,general,True,,5.82082282019232e-06,3.0569797287082964e-06,3
+llm,I paid for something in foreign currency but noticed the exchange rate is incorrect.,service -1,general,general,phi4:14b,86.30031000029703,,,,,,,,,,,,,,,,,general,True,,5.887511406928517e-06,3.0920032406903802e-06,3
+llm,I'm unable to use contactless payments for purchases.,service -1,general,general,phi4:14b,85.30323400009365,,,,,,,,,,,,,,,,,general,True,,5.9371680280941724e-06,3.11808190499481e-06,3
+llm,can i redeem my points by transferring them to someone as a gift,service -1,general,general,phi4:14b,88.92956700037757,,,,,,,,,,,,,,,,,general,True,,5.913461595665956e-06,3.1056317608118417e-06,3
+llm,i want to start talking to you in swedish,service -1,general,general,phi4:14b,85.87714500026777,,,,,,,,,,,,,,,,,general,True,,6.012995504286328e-06,3.1579049789409036e-06,3
+llm,will you be sure to add this current song to my sleep playlist,"The query ""will you be sure to add this current song to my sleep playlist"" does not match the core intents of the listed specialist services:
+
+1. **anatomy**: Focuses on medical and biological structures and functions, not related to music or playlists.
+2. **high_school_geography**: Involves geographic principles, urbanization, and environmental interactions, not music-related tasks.
+3. **world_religions**: Concerns religious studies, practices, and historical discourse, not managing music playlists.
+
+Since the query does not align with any of the specialist services, the appropriate response is:
+
+service -1",UNMATCHED,UNMATCHED,phi4:14b,2240.428183999029,,,,,,,,,,,,,,,,,general,False,,0.0001647448175122971,8.652068326110793e-05,3
+llm,I have never been charged a fee for cash withdrawal before. When did that change?,service -1,general,general,phi4:14b,89.20432899867592,,,,,,,,,,,,,,,,,general,True,,5.978021239425382e-06,3.139537194521598e-06,3
+llm,Where are the locations of ATMs that accept this card?,service -1,general,general,phi4:14b,88.51265600060287,,,,,,,,,,,,,,,,,general,True,,5.813430082249674e-06,3.053097210595733e-06,3
+llm,There's a recent charge on my card that I know I didn't make because I've never seen the name before. Can we investigate this?,service -1,general,general,phi4:14b,91.5347579993977,,,,,,,,,,,,,,,,,general,True,,5.538557389347595e-06,2.9087395697372995e-06,3
+llm,Top up on my Google Pay isn't working.,service -1,general,general,phi4:14b,85.92360399961763,,,,,,,,,,,,,,,,,general,True,,5.034240188085681e-06,2.6438822619788416e-06,3
+llm,"$1 extra has been charged on my statement, why is that?",service -1,general,general,phi4:14b,86.64045300065482,,,,,,,,,,,,,,,,,general,True,,5.034367954440469e-06,2.6439493623128113e-06,3
+llm,what shows are on tonight,service -1,general,general,phi4:14b,84.4243669998832,,,,,,,,,,,,,,,,,general,True,,5.0647610420444245e-06,2.659911204060464e-06,3
+llm,"I was out today looking forward to pay with my new card, turns out the payment just kept getting declined. This is really sad, what's going on?",service -1,general,general,phi4:14b,91.28243700070016,,,,,,,,,,,,,,,,,general,True,,4.9229663691471165e-06,2.5854434777487084e-06,3
+llm,tell david where i am,service -1,general,general,phi4:14b,85.17737500005751,,,,,,,,,,,,,,,,,general,True,,5.787098186972595e-06,3.039268225834592e-06,3
+llm,What will I be charged for a physical card?,service -1,general,general,phi4:14b,86.55620900026406,,,,,,,,,,,,,,,,,general,True,,5.886592924352063e-06,3.091520872011526e-06,3
+llm,"Please, activate my card",service -1,general,general,phi4:14b,85.39438700063329,,,,,,,,,,,,,,,,,general,True,,5.982415311652986e-06,3.1418448733742943e-06,3
+llm,"If I request that my funds be held, what currencies do you use?",service -1,general,general,phi4:14b,86.70765799979563,,,,,,,,,,,,,,,,,general,True,,5.9666676688087394e-06,3.1335745263047846e-06,3
+llm,how much has microsoft's stock changed over the last year,service -1,general,general,phi4:14b,87.32779100137122,,,,,,,,,,,,,,,,,general,True,,5.946957896759905e-06,3.123223348219968e-06,3
+llm,will you tell me my bank balance,service -1,general,general,phi4:14b,86.98262399957457,,,,,,,,,,,,,,,,,general,True,,5.976837204503191e-06,3.1389153630611427e-06,3
+llm,"add mary to my phone plan, please",service -1,general,general,phi4:14b,86.71922699977586,,,,,,,,,,,,,,,,,general,True,,5.944146844806195e-06,3.121747039955096e-06,3
+llm,is there a long wait at chili's around 5:00,service -1,general,general,phi4:14b,88.84636199945817,,,,,,,,,,,,,,,,,general,True,,5.988757410663875e-06,3.145175616932859e-06,3
+llm,please let me know the status of my vacation request,service -1,general,general,phi4:14b,87.29050000147254,,,,,,,,,,,,,,,,,general,True,,5.875679649889123e-06,3.0857894385291976e-06,3
+llm,what are cars like mine selling for online,service -1,general,general,phi4:14b,86.19829700000992,,,,,,,,,,,,,,,,,general,True,,5.953635981057262e-06,3.126730544531983e-06,3
+llm,which kinds of pets do you have,service -1,general,general,phi4:14b,84.55645899994124,,,,,,,,,,,,,,,,,general,True,,5.936020617739943e-06,3.117479308025091e-06,3
+llm,whats the exchange rate for us dollars to british pounds,service -1,general,general,phi4:14b,86.69804599958297,,,,,,,,,,,,,,,,,general,True,,6.051749373401846e-06,3.1782577359232636e-06,3
+llm,when will the next boston marathon be,service -1,general,general,phi4:14b,84.88970899998094,,,,,,,,,,,,,,,,,general,True,,5.959839741123685e-06,3.129988635243268e-06,3
+llm,What is the limit to disposable cards you can have?,service -1,general,general,phi4:14b,87.56562400049006,,,,,,,,,,,,,,,,,general,True,,5.934576462378674e-06,3.116720866512372e-06,3
+llm,i appeciate it,service -1,general,general,phi4:14b,85.53738299997349,,,,,,,,,,,,,,,,,general,True,,5.920619131339483e-06,3.109390755397061e-06,3
+llm,you got that wrong,service -1,general,general,phi4:14b,87.26457299962931,,,,,,,,,,,,,,,,,general,True,,5.898141631040937e-06,3.0975860217897708e-06,3
+llm,please tell me what the date is tomorrow,service -1,general,general,phi4:14b,85.08134699877701,,,,,,,,,,,,,,,,,general,True,,5.952951465342318e-06,3.1263710505687395e-06,3
+llm,I have exceeded the number of times I can try my PIN,service -1,general,general,phi4:14b,85.515998000119,,,,,,,,,,,,,,,,,general,True,,5.935725621339372e-06,3.117324381815209e-06,3
+llm,what do i go by,service -1,general,general,phi4:14b,83.67423999879975,,,,,,,,,,,,,,,,,general,True,,5.99490098483757e-06,3.1484020992173303e-06,3
+llm,my check engine light is on and i need someone to look at it,service -1,general,general,phi4:14b,86.62117099993338,,,,,,,,,,,,,,,,,general,True,,5.986017424169238e-06,3.143736630825504e-06,3
+llm,What fiat currencies are supported for holding and exchange?,service -1,general,general,phi4:14b,85.32218200161878,,,,,,,,,,,,,,,,,general,True,,5.9120849058482555e-06,3.1049087508535148e-06,3
+llm,How many times can I use a disposable card?,service -1,general,general,phi4:14b,85.68255899990618,,,,,,,,,,,,,,,,,general,True,,5.930639013239369e-06,3.1146529969727083e-06,3
+llm,i need to get to the staples center; can you call me an uber,service -1,general,general,phi4:14b,87.33541299989156,,,,,,,,,,,,,,,,,general,True,,5.924253117526104e-06,3.1112992522619454e-06,3
+llm,Is it a good time to exchange?,"The query ""Is it a good time to exchange?"" does not directly relate to any of the specialist services described. It suggests a context related to financial markets or foreign exchange, which is not covered by any of the given services: anatomy, high school geography, or world religions. Therefore, the appropriate response is:
+
+service -1",UNMATCHED,UNMATCHED,phi4:14b,1218.0834520004282,,,,,,,,,,,,,,,,,general,False,,8.561134164139506e-05,4.496136440322769e-05,3
+llm,Where do you support?,Service -1,general,general,phi4:14b,85.20921399940562,,,,,,,,,,,,,,,,,general,True,,4.947910863783642e-06,2.5985438274417696e-06,3
+llm,how many years do you need to be in the army to get a college tuition,service -1,general,general,phi4:14b,86.64954200139618,,,,,,,,,,,,,,,,,general,True,,4.853228863149761e-06,2.548818734349201e-06,3
+llm,how long do i need to cook chicken,service -1,general,general,phi4:14b,84.47545899980469,,,,,,,,,,,,,,,,,general,True,,4.817491108054239e-06,2.5300499801282628e-06,3
+llm,How would I use my money in a different country?,service -1,general,general,phi4:14b,85.07319599993934,,,,,,,,,,,,,,,,,general,True,,4.869485755603503e-06,2.557356529127655e-06,3
+llm,Where are cards delivered to?,service -1,general,general,phi4:14b,86.69706700129609,,,,,,,,,,,,,,,,,general,True,,4.72361576671354e-06,2.480748528362574e-06,3
+llm,I submitted my transfer but it has been pending for quite a while and I was wondering what takes so long? why hasn't it completed,service -1,general,general,phi4:14b,88.08481900086917,,,,,,,,,,,,,,,,,general,True,,4.786005005462737e-06,2.513514108768572e-06,3
+llm,I am awaiting my refund,service -1,general,general,phi4:14b,85.52760800012038,,,,,,,,,,,,,,,,,general,True,,5.402170725615774e-06,2.837112021678717e-06,3
+llm,I would like to know why I was charged twice for my purchase.,service -1,general,general,phi4:14b,84.83846700073627,,,,,,,,,,,,,,,,,general,True,,5.673490470032086e-06,2.9796037250510304e-06,3
+llm,are we allowed to wash our cars during the drought,service high_school_geography,high_school_geography,high_school_geography,phi4:14b,121.13942699943436,,,,,,,,,,,,,,,,,general,False,,1.243549009156443e-05,6.530870686288076e-06,3
+llm,i would like to make a phone call,service -1,general,general,phi4:14b,84.08061000045564,,,,,,,,,,,,,,,,,general,True,,6.175581596922289e-06,3.243291943071276e-06,3
+llm,I want to change my personal details.,service -1,general,general,phi4:14b,84.66538900029263,,,,,,,,,,,,,,,,,general,True,,6.20924572187348e-06,3.260971668213493e-06,3
+llm,Where can I find the verification code on a top-up card?,service -1,general,general,phi4:14b,89.53488699989975,,,,,,,,,,,,,,,,,general,True,,6.093556025257504e-06,3.200213753344963e-06,3
+llm,is it okay to use butter instead of margarine,service -1,general,general,phi4:14b,86.2809450009081,,,,,,,,,,,,,,,,,general,True,,5.884347911795998e-06,3.090341836316929e-06,3
+llm,Can I add money with Apple Pay?,service -1,general,general,phi4:14b,84.17878699947323,,,,,,,,,,,,,,,,,general,True,,5.863973074827361e-06,3.079641379437857e-06,3
+llm,Can I exchange between GBP and USD on the app?,service -1,general,general,phi4:14b,86.27305799927854,,,,,,,,,,,,,,,,,general,True,,5.956816098749013e-06,3.1284006787408655e-06,3
+llm,Which fiat currencies do you support?,service -1,general,general,phi4:14b,85.69717300088087,,,,,,,,,,,,,,,,,general,True,,5.941982011663585e-06,3.1206101128852456e-06,3
+llm,Will it automatically top-up or do I need to do that manually if there isn't much cash left?,service -1,general,general,phi4:14b,89.20600800047396,,,,,,,,,,,,,,,,,general,True,,5.910820940169606e-06,3.104244941358296e-06,3
+llm,can i redeem my points on gas,service -1,general,general,phi4:14b,85.3828479994263,,,,,,,,,,,,,,,,,general,True,,5.964978857346537e-06,3.1326875963013853e-06,3
+llm,how do you describe yourself: as a computer or a human,service -1,general,general,phi4:14b,87.78574700045283,,,,,,,,,,,,,,,,,general,True,,5.945489492410402e-06,3.122452171624296e-06,3
+llm,How do I retrieve my card from the machine?,service -1,general,general,phi4:14b,86.3682079998398,,,,,,,,,,,,,,,,,general,True,,5.919730920423208e-06,3.108924284787526e-06,3
+llm,give me some ideas for boosting my credit score,service -1,general,general,phi4:14b,87.47491400026774,,,,,,,,,,,,,,,,,general,True,,5.772380158995671e-06,3.0315386119013008e-06,3
+llm,tell me who makes the best dvd's for movie storage,service -1,general,general,phi4:14b,86.15348300008918,,,,,,,,,,,,,,,,,general,True,,5.788836263887626e-06,3.0401810290686324e-06,3
+llm,How can I process a refund for something I purchased?,service -1,general,general,phi4:14b,84.59621700058051,,,,,,,,,,,,,,,,,general,True,,5.96197842006943e-06,3.131111826652072e-06,3
+llm,when is the next day we have off,service -1,general,general,phi4:14b,87.17115199942782,,,,,,,,,,,,,,,,,general,True,,5.935078334939545e-06,3.116984439943682e-06,3
+llm,"I would like to know why my payment is still pending, can you help?",service -1,general,general,phi4:14b,89.77533199868049,,,,,,,,,,,,,,,,,general,True,,5.757521280158259e-06,3.023735025913833e-06,3
+llm,what is my card's apr rate,service -1,general,general,phi4:14b,86.82429299915384,,,,,,,,,,,,,,,,,general,True,,5.747893149740321e-06,3.0186785243803763e-06,3
+llm,"My top up hasn't worked, it's been stuck in pending for the last couple hours",service -1,general,general,phi4:14b,88.35188200100674,,,,,,,,,,,,,,,,,general,True,,5.728978538663276e-06,3.008744948935528e-06,3
+llm,can you recommend thai food,service -1,general,general,phi4:14b,85.83195800019894,,,,,,,,,,,,,,,,,general,True,,5.572534919354166e-06,2.926583888946191e-06,3
+llm,i need to know when i should change my tires,service -1,general,general,phi4:14b,87.13979999993171,,,,,,,,,,,,,,,,,general,True,,5.660538891725728e-06,2.9728018151563285e-06,3
+llm,Why is it asking me to verify my identity,service -1,general,general,phi4:14b,86.19302600163792,,,,,,,,,,,,,,,,,general,True,,5.727463452164308e-06,3.007949255807822e-06,3
+llm,my check engine light is on so is anyone available to check it out for me,service -1,general,general,phi4:14b,90.0730229986948,,,,,,,,,,,,,,,,,general,True,,5.557395497944942e-06,2.9186329676108083e-06,3
