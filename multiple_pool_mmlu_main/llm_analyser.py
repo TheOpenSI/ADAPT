@@ -34,6 +34,6 @@ if __name__ == "__main__":
 
     for model in models:
         run = LLMAnalyser(model)
-        run.run(sizes=[3, 5, 8, 10])
+        run.run(sizes=[3, 5, 8, 10,12])
         print(model)
         print(run.summary)
