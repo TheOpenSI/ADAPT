@@ -17,7 +17,7 @@ from services.QueryAnalyser import QueryAnalyser
 
 
 DATA_DIR = os.path.join(BASE_DIR, "data")
-RESULTS_DIR = os.path.join(BASE_DIR, "multiple_pool_mmlu_main") 
+# RESULTS_DIR = os.path.join(BASE_DIR, "multiple_pool_mmlu_main_llms1") 
 
 VERBOSE = False
 
@@ -41,20 +41,20 @@ MODEL_CONFIGS = [
 
 
     # MMLU 
-    dict(cls=SemanticRouter,     model_name="BAAI/bge-large-en-v1.5",                 gap_c0=0.0414378404724972,    gap_c1=0.0258604648943965),
-    dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-0.6B",              gap_c0=0.0656028415682195,    gap_c1=0.0310740313710783),
-    dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-4B",                gap_c0=0.0422606686361122,    gap_c1=0.0377345378031683),
-    dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-8B",                gap_c0=0.0450064337793612,    gap_c1=0.0320985377434572),
-    dict(cls=SemanticRouter,     model_name="sentence-transformers/all-MiniLM-L6-v2", gap_c0=0.0591920715547621,    gap_c1=0.0373567435186182),
-    dict(cls=ColBERTRouter,      model_name="colbert-ir/colbertv2.0",                 gap_c0=0.0288773592483827,    gap_c1=0.0338278594519532),
-    dict(cls=ColBERTRouter,      model_name="lightonai/Reason-ModernColBERT",         gap_c0=0.009402908231611,     gap_c1=0.0143608883834988),
-    dict(cls=ColBERTRouter,      model_name="LiquidAI/LFM2-ColBERT-350M",             gap_c0=0.0004168144807071,    gap_c1=0.0006800418008519),
-    dict(cls=ColBERTRouter,      model_name="mixedbread-ai/mxbai-colbert-large-v1",   gap_c0=0.0708325129249966,    gap_c1=0.030293833348334),
-    dict(cls=CrossEncoderRouter, model_name="BAAI/bge-reranker-v2-m3",                gap_c0=-2.817241357735089e-05, gap_c1=6.552021866976728e-05),
-    dict(cls=CrossEncoderRouter, model_name="mixedbread-ai/mxbai-rerank-large-v2",    gap_c0=-0.0659658628073286,   gap_c1=0.1814973089698127),
-    dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-0.6B",               gap_c0=0.4932341604194318,    gap_c1=0.6281111330374358),
-    dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-4B",                 gap_c0=0.7619168450102123,    gap_c1=0.5764531084422818),
-    dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-8B",                 gap_c0=0.4553012840843541,    gap_c1=0.8689560175683376),
+    # dict(cls=SemanticRouter,     model_name="BAAI/bge-large-en-v1.5",                 gap_c0=0.0414378404724972,    gap_c1=0.0258604648943965),
+    # dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-0.6B",              gap_c0=0.0656028415682195,    gap_c1=0.0310740313710783),
+    # dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-4B",                gap_c0=0.0422606686361122,    gap_c1=0.0377345378031683),
+    # dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-8B",                gap_c0=0.0450064337793612,    gap_c1=0.0320985377434572),
+    # dict(cls=SemanticRouter,     model_name="sentence-transformers/all-MiniLM-L6-v2", gap_c0=0.0591920715547621,    gap_c1=0.0373567435186182),
+    # dict(cls=ColBERTRouter,      model_name="colbert-ir/colbertv2.0",                 gap_c0=0.0288773592483827,    gap_c1=0.0338278594519532),
+    # dict(cls=ColBERTRouter,      model_name="lightonai/Reason-ModernColBERT",         gap_c0=0.009402908231611,     gap_c1=0.0143608883834988),
+    # dict(cls=ColBERTRouter,      model_name="LiquidAI/LFM2-ColBERT-350M",             gap_c0=0.0004168144807071,    gap_c1=0.0006800418008519),
+    # dict(cls=ColBERTRouter,      model_name="mixedbread-ai/mxbai-colbert-large-v1",   gap_c0=0.0708325129249966,    gap_c1=0.030293833348334),
+    # dict(cls=CrossEncoderRouter, model_name="BAAI/bge-reranker-v2-m3",                gap_c0=-2.817241357735089e-05, gap_c1=6.552021866976728e-05),
+    # dict(cls=CrossEncoderRouter, model_name="mixedbread-ai/mxbai-rerank-large-v2",    gap_c0=-0.0659658628073286,   gap_c1=0.1814973089698127),
+    # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-0.6B",               gap_c0=0.4932341604194318,    gap_c1=0.6281111330374358),
+    # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-4B",                 gap_c0=0.7619168450102123,    gap_c1=0.5764531084422818),
+    # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-8B",                 gap_c0=0.4553012840843541,    gap_c1=0.8689560175683376),
 
 
     # MEDMCQA
@@ -87,12 +87,12 @@ MODEL_CONFIGS = [
     # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-4B",         zscore_c0=0.65949, zscore_c1=0.66648),
     # dict(cls=ColBERTRouter,      model_name="lightonai/Reason-ModernColBERT", zscore_c0=0.48782, zscore_c1=0.83210),
 
-    # dict(cls=QueryAnalyser, model_name="qwen2.5:14b"),
-    # dict(cls=QueryAnalyser, model_name="qwen2.5:32b"),
-    # dict(cls=QueryAnalyser, model_name="phi4:14b"),
-    # dict(cls=QueryAnalyser, model_name="qwen2.5:7b"),
-    # dict(cls=QueryAnalyser, model_name="llama3.1:8b"),
-    # dict(cls=QueryAnalyser, model_name="qwen3:32b"),
+    dict(cls=QueryAnalyser, model_name="qwen2.5:14b"),
+    dict(cls=QueryAnalyser, model_name="qwen2.5:32b"),
+    dict(cls=QueryAnalyser, model_name="phi4:14b"),
+    dict(cls=QueryAnalyser, model_name="qwen2.5:7b"),
+    dict(cls=QueryAnalyser, model_name="llama3.1:8b"),
+    dict(cls=QueryAnalyser, model_name="qwen3:32b"),
 ]
 
 
@@ -199,4 +199,6 @@ def run_all():
     print(f"{'=' * 70}\n")
 
 if __name__ == "__main__":
-    run_all()
+    for run_number in range(1, 6):
+        RESULTS_DIR = os.path.join(BASE_DIR, "multiple_pool_mmlu_main_llms5runs", f"run{run_number}")
+        run_all()
