@@ -5,6 +5,7 @@ from abc import ABC, abstractmethod
 
 class AnalyserBase(ABC):
     tag = "base"
+    k14_sets = [1]
 
     def __init__(self, model):
         self.model = model
@@ -31,7 +32,7 @@ class AnalyserBase(ABC):
         rows = []
         for size in sizes:
             if size == 14:
-                set_numbers = [1]
+                set_numbers = self.k14_sets
             else:
                 set_numbers = [1, 2, 3, 4, 5]
 
