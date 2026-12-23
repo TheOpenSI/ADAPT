@@ -1,10 +1,10 @@
 import numpy as np
 import pandas as pd
 import os
+
 from abc import ABC, abstractmethod
 
-ROOT = "../../multiple_pool_mmlu_main/retrieval_models/pool_analysis"
-
+ROOT = f"{os.path.dirname(os.path.abspath(__file__))}/../multiple_pool_mmlu_main/pool_analysis_retrievals"
 
 class ThresholdBase(ABC):
     tag = "base"
