@@ -17,27 +17,17 @@ from services.QueryAnalyser import QueryAnalyser
 
 
 DATA_DIR = os.path.join(BASE_DIR, "data")
-# RESULTS_DIR = os.path.join(BASE_DIR, "multiple_pool_mmlu_main_llms1") 
+RESULTS_DIR = os.path.join(BASE_DIR, "multiple_pool_mmlu_main_1") 
 
 VERBOSE = False
 
 APPLY_GATE = True 
-GATE = "gap"    # "gap" or "margin" or "max"
+GATE = "gap"    
 
 CONDITIONS = [14]
-# CONDITIONS = [3,5,7,9]
-# CONDITIONS = [9]
 
 
 MODEL_CONFIGS = [
-
-    # MMLU constants on medmcqa 
-    # dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-8B",   gap_c0=0.04501, gap_c1=0.03210),
-    # dict(cls=SemanticRouter, model_name="BAAI/bge-large-en-v1.5", gap_c0=0.04144, gap_c1=0.02586), 
-    # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-4B", gap_c0=0.76192, gap_c1=0.57645),
-    # dict(cls=CrossEncoderRouter, model_name="mixedbread-ai/mxbai-rerank-large-v2", gap_c0=-0.06597, gap_c1=0.18150), 
-    # dict(cls=ColBERTRouter, model_name="lightonai/Reason-ModernColBERT", gap_c0=0.00940, gap_c1=0.01436), 
-    # dict(cls=ColBERTRouter, model_name="LiquidAI/LFM2-ColBERT-350M", gap_c0=0.00042, gap_c1=0.00068), 
 
 
     # MMLU 
@@ -58,34 +48,15 @@ MODEL_CONFIGS = [
 
 
     # MEDMCQA
-    # dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-0.6B", gap_c0=0.057401, gap_c1=0.032875),
-    # dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-4B",   gap_c0=0.053238, gap_c1=0.019881),
     # dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-8B",   gap_c0=0.032083, gap_c1=0.043901),
-    # dict(cls=SemanticRouter,     model_name="sentence-transformers/all-MiniLM-L6-v2", gap_c0=0.058811, gap_c1=0.032671),
-    # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-0.6B",  gap_c0=0.291404, gap_c1=0.703123),
-    # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-8B",    gap_c0=0.932232, gap_c1=0.277994),
-    # dict(cls=CrossEncoderRouter, model_name="BAAI/bge-reranker-v2-m3",   gap_c0=-0.000038, gap_c1=0.000095),
-    # dict(cls=ColBERTRouter,      model_name="colbert-ir/colbertv2.0",    gap_c0=0.043856, gap_c1=0.024976),
-    # dict(cls=ColBERTRouter,      model_name="mixedbread-ai/mxbai-colbert-large-v1", gap_c0=0.063783, gap_c1=0.026992),
-
     # dict(cls=SemanticRouter,     model_name="BAAI/bge-large-en-v1.5",    gap_c0=0.030415, gap_c1=0.020155),
+
     # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-4B",    gap_c0=0.890826, gap_c1=0.616486),
     # dict(cls=CrossEncoderRouter, model_name="mixedbread-ai/mxbai-rerank-large-v2", gap_c0=0.050393, gap_c1=0.074527),
+
     # dict(cls=ColBERTRouter,      model_name="lightonai/Reason-ModernColBERT", gap_c0=0.003726, gap_c1=0.018837),
     # dict(cls=ColBERTRouter,      model_name="LiquidAI/LFM2-ColBERT-350M", gap_c0=0.000571, gap_c1=0.000518),
 
-
-    # dict(cls=SemanticRouter,     model_name="BAAI/bge-large-en-v1.5",         margin_c0=0.08763, margin_c1=-0.02419),
-    # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-4B",         margin_c0=1.83264, margin_c1=-0.44286),
-    # dict(cls=ColBERTRouter,      model_name="lightonai/Reason-ModernColBERT", margin_c0=0.02531, margin_c1=-0.00174),
-
-    # dict(cls=SemanticRouter,     model_name="BAAI/bge-large-en-v1.5",         max_c0=0.40949,   max_c1=0.01799),
-    # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-4B",         max_c0=-10.03722, max_c1=0.87981),
-    # dict(cls=ColBERTRouter,      model_name="lightonai/Reason-ModernColBERT", max_c0=0.58796,   max_c1=0.00308),
-
-    # dict(cls=SemanticRouter,     model_name="BAAI/bge-large-en-v1.5",         zscore_c0=0.81821, zscore_c1=0.55536),
-    # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-4B",         zscore_c0=0.65949, zscore_c1=0.66648),
-    # dict(cls=ColBERTRouter,      model_name="lightonai/Reason-ModernColBERT", zscore_c0=0.48782, zscore_c1=0.83210),
 
     dict(cls=QueryAnalyser, model_name="qwen2.5:14b"),
     dict(cls=QueryAnalyser, model_name="qwen2.5:32b"),
@@ -112,10 +83,7 @@ def run_all():
 
     for k in CONDITIONS:
         service_desc_path = os.path.join(DATA_DIR, "dataset", f"service_descriptions_{k}.json")
-        # service_desc_path = os.path.join(DATA_DIR, "dataset", f"medmcqa_service_descriptions_{k}.json")
-        # dataset_path = os.path.join(DATA_DIR, "dataset", f"medmcqa_test_eval_service_{k}_mmlu_general.csv")
         dataset_path = os.path.join(DATA_DIR, "dataset", f"mmlu_test_eval_service_{k}_300.csv")
-        # dataset_path = os.path.join(DATA_DIR, "dataset", f"dummy_general.csv")
         
 
         print(f"\n{'*' * 70}")
