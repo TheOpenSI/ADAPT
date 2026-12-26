@@ -1,0 +1,7 @@
+model,percentile,c0,c1
+bi-encoder_BAAI-bge-large-en-v1.5,90,0.030415385,0.02015549
+bi-encoder_Qwen-Qwen3-Embedding-8B,90,0.032082913,0.043901422
+colbert_LiquidAI-LFM2-ColBERT-350M,90,0.000571093,0.000518432
+colbert_lightonai-Reason-ModernColBERT,90,0.003725529,0.018836755
+cross-encoder_Qwen-Qwen3-Reranker-4B,90,0.890826127,0.616485697
+cross-encoder_mixedbread-ai-mxbai-rerank-large-v2,90,0.050392991,0.074527396

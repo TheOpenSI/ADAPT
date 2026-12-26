@@ -47,17 +47,6 @@ MODEL_CONFIGS = [
     # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-8B",                 gap_c0=0.4553012840843541,    gap_c1=0.8689560175683376),
 
 
-    # MEDMCQA
-    # dict(cls=SemanticRouter,     model_name="Qwen/Qwen3-Embedding-8B",   gap_c0=0.032083, gap_c1=0.043901),
-    # dict(cls=SemanticRouter,     model_name="BAAI/bge-large-en-v1.5",    gap_c0=0.030415, gap_c1=0.020155),
-
-    # dict(cls=CrossEncoderRouter, model_name="Qwen/Qwen3-Reranker-4B",    gap_c0=0.890826, gap_c1=0.616486),
-    # dict(cls=CrossEncoderRouter, model_name="mixedbread-ai/mxbai-rerank-large-v2", gap_c0=0.050393, gap_c1=0.074527),
-
-    # dict(cls=ColBERTRouter,      model_name="lightonai/Reason-ModernColBERT", gap_c0=0.003726, gap_c1=0.018837),
-    # dict(cls=ColBERTRouter,      model_name="LiquidAI/LFM2-ColBERT-350M", gap_c0=0.000571, gap_c1=0.000518),
-
-
     dict(cls=QueryAnalyser, model_name="qwen2.5:14b"),
     dict(cls=QueryAnalyser, model_name="qwen2.5:32b"),
     dict(cls=QueryAnalyser, model_name="phi4:14b"),
