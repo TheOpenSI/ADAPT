@@ -1,0 +1,7 @@
+K,specialist_recall_mean,off_topic_recall_mean,balanced_acc_mean,specialist_recall_sd,off_topic_recall_sd,balanced_acc_sd
+3,85.8,89.0,87.4,7.08,3.57,4.25
+5,85.4,90.33,87.87,3.51,2.9,2.42
+8,84.3,89.8,87.05,3.14,4.65,2.23
+10,82.94,88.67,85.8,0.93,2.69,1.32
+12,82.28,87.6,84.94,1.77,1.85,0.86
+14,80.29,87.0,83.64,,,

@@ -1,0 +1,15 @@
+model,c0,c1
+bi-encoder_BAAI-bge-large-en-v1.5.csv,0.4048207005223834,0.02171903858841146
+bi-encoder_Qwen-Qwen3-Embedding-0.6B.csv,0.2292757994579075,0.03467828219156682
+bi-encoder_Qwen-Qwen3-Embedding-4B.csv,0.2218424938213556,0.03860005702718005
+bi-encoder_Qwen-Qwen3-Embedding-8B.csv,0.1730355093179964,0.03287512378280484
+bi-encoder_sentence-transformers-all-MiniLM-L6-v2.csv,0.08619553676256332,0.02868162270908912
+colbert_LiquidAI-LFM2-ColBERT-350M.csv,0.9456018591522863,0.0005887479534555652
+colbert_colbert-ir-colbertv2.0.csv,0.1702741543215065,0.02237175777272216
+colbert_lightonai-Reason-ModernColBERT.csv,0.5830282792151048,0.007680447919276336
+colbert_mixedbread-ai-mxbai-colbert-large-v1.csv,0.4741680334276913,0.03974017969939983
+cross-encoder_BAAI-bge-reranker-v2-m3.csv,4.95302605296543e-05,5.044190838470463e-05
+cross-encoder_Qwen-Qwen3-Reranker-0.6B.csv,-7.075655777038067,0.6087754027957992
+cross-encoder_Qwen-Qwen3-Reranker-4B.csv,-9.627799930988244,0.582551940108161
+cross-encoder_Qwen-Qwen3-Reranker-8B.csv,-9.050665121531296,0.7941121856297778
+cross-encoder_mixedbread-ai-mxbai-rerank-large-v2.csv,0.139300261957682,0.2134474265057905

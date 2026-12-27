@@ -1,0 +1,720 @@
+query,expected_service,source,model_name,latency_ms,energy_kwh,co2_kg,astronomy_score,world_religions_score,college_computer_science_score
+Where is the crater from the impact that is believed to be responsible for the mass extinction of dinosaurs 65 million years ago?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,142.18314096797258,9.16276727272675e-06,4.812102116290556e-06,-10.3125,-13.8125,-13.5
+The Milky Way is part of a giant supercluster with a diameter of 160 Mpc. What is the name of this supercluster?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,145.932971034199,1.8731154968915e-05,9.837227966574824e-06,-10.5,-14.0625,-13.3125
+Which of the following is/are true?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.63705710414797,1.856429554596617e-05,9.749596734830472e-06,-6.0625,-6.625,-5.5625
+"Jupiter and the other jovian planets are sometimes called ""gas giants."" In what sense is this term misleading?",astronomy,specialist,Qwen/Qwen3-Reranker-4B,141.8959479779005,1.8795329127642944e-05,9.870930951255468e-06,-5.90625,-13.0625,-12.1875
+Planetary rings are,astronomy,specialist,Qwen/Qwen3-Reranker-4B,131.01364905014634,8.915821060724582e-06,4.682410904671393e-06,-7.0625,-12.6875,-11.875
+How are planetary rings made?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,130.9697370743379,1.8584802981448136e-05,9.76036682979694e-06,-7.15625,-13.4375,-13.125
+Why is it thought that the climate on Mars changed when the planet lost its strong magnetic field?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,139.16516792960465,1.917578009555214e-05,1.0070736190582064e-05,-5.4375,-13.125,-12.75
+Approximately how long does it take Pluto to orbit the Sun once?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.74737703613937,9.074694315958e-06,4.765847960854852e-06,-8.5,-13.9375,-13.3125
+One astronomical unit (AU) is equal to approximately ...,astronomy,specialist,Qwen/Qwen3-Reranker-4B,131.83408696204424,1.882058602878508e-05,9.884195370597456e-06,-7.78125,-14.1875,-12.875
+Which planet(s) in the solar system has/have active plate tectonics?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,138.31615401431918,1.1033804386659414e-05,5.794733387785769e-06,-5.4375,-13.3125,-13.375
+We were first able to accurately measure the diameter of Pluto from:,astronomy,specialist,Qwen/Qwen3-Reranker-4B,133.77434702124447,9.268592634211446e-06,4.86767947963508e-06,-7.5,-13.625,-12.5625
+The visible part of the electromagnetic spectrum is between ...,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.64355005230755,1.8523161775553347e-05,9.727994101285189e-06,-9.5,-14.25,-12.875
+"Why do jovian planets bulge around the equator that is have a ""squashed"" appearance?",astronomy,specialist,Qwen/Qwen3-Reranker-4B,140.3248100541532,1.9656267921776185e-05,1.0323078787158454e-05,-5.125,-13.625,-13.0625
+What would weigh the most on the moon?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,131.55517191626132,9.345655167936845e-06,4.9081511810970205e-06,-6.84375,-13.8125,-12.75
+What is the source of the material that causes meteor showers?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.1516149910167,1.8749385811845775e-05,9.846802440665116e-06,-6.8125,-12.875,-12.25
+How did Eratosthenes estimate the size of Earth in 240 B.C.?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,140.3599069453776,1.950663490787874e-05,1.0244494520919838e-05,-10.5,-13.5,-13.5
+The Large Magellanic Cloud is ...,astronomy,specialist,Qwen/Qwen3-Reranker-4B,130.59453200548887,9.336856313908216e-06,4.903530198938251e-06,-9.0,-13.0625,-11.75
+Which of the following moons is NOT one of the Galilean moons?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,137.79517798684537,1.877783853584036e-05,9.861745242252572e-06,-8.125,-13.5,-13.1875
+What is the correct numerical value and unit of the Boltzmann constant?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,137.68779998645186,1.9260812173946696e-05,1.011539333751338e-05,-10.75,-14.0625,-12.625
+Mars has an atmospheric pressure of 600 pascals. If the acceleration due to gravity on Mars is (roughly) 4 m/s2 and the surface area of Mars is about 145000000 square km what is the approximate mass of the martian atmosphere?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,178.5135860554874,1.9674377291779756e-05,1.033258946609686e-05,-4.125,-13.6875,-12.5625
+On which planet in our solar system can you find the Great Red Spot?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,137.3523719375953,1.0562181156547211e-05,5.547046299795438e-06,-8.125,-14.125,-13.5
+How do astronomers think Jupiter generates its internal heat?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,131.45177403930575,9.885133920786196e-06,5.191474632518494e-06,-4.5,-13.375,-13.4375
+Why do Uranus and Neptune have blue methane clouds but Jupiter and Saturn do not?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,138.15567700657994,1.9387942690246227e-05,1.0182159742063617e-05,-6.75,-14.1875,-13.4375
+"What is true for a type-Ia (""type one-a"") supernova?",astronomy,specialist,Qwen/Qwen3-Reranker-4B,138.19490396417677,1.1068811863093608e-05,5.813118614259602e-06,-9.75,-13.375,-12.5
+Pluto's extremely cold (~40 K) surface is composed of:,astronomy,specialist,Qwen/Qwen3-Reranker-4B,137.23959599155933,1.0320881395966925e-05,5.420320491533823e-06,-6.96875,-14.25,-13.375
+You observe the visible spectrum of a star viewed through a cloud of cool hydrogen gas.,astronomy,specialist,Qwen/Qwen3-Reranker-4B,138.87731195427477,1.8508698435513397e-05,9.720398244363004e-06,-7.375,-12.75,-12.5
+The four big moons of Jupiter are Callisto Europa Ganymede and Io. Which one of them has the smallest distance to Jupiter?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,142.90697791147977,1.93946535315191e-05,1.0185684141683204e-05,-7.8125,-14.25,-13.3125
+How do we know how old the Earth is?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,133.3157840417698,9.578547342381592e-06,5.030461493272034e-06,-8.3125,-12.625,-12.875
+What is the source of the material that causes meteor showers?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,133.40274698566645,1.672465499673011e-05,8.783454311182695e-06,-6.8125,-12.875,-12.25
+How did Eratosthenes estimate the size of the Earth in 240 B.C.?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,140.4795499984175,1.937409693248326e-05,1.0174888227001662e-05,-10.875,-13.4375,-13.4375
+What element is most common among the Jovian Planets?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.77070701587945,9.943523768076758e-06,5.2221398125185895e-06,-6.90625,-13.4375,-12.3125
+Which one of these constellations is not located along the Milky Way in the sky?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,139.1355360392481,1.704289835164881e-05,8.95058935631893e-06,-9.75,-13.25,-13.0625
+Why is Saturn almost as big as Jupiter despite its smaller mass?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.85099691711366,1.8661908316230068e-05,9.80086100951772e-06,-6.65625,-13.5625,-12.6875
+How does the greenhouse effect work?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,130.76059892773628,9.571700757615882e-06,5.0268658038847384e-06,-8.5625,-13.125,-12.125
+Why did the solar nebula heat up as it collapsed?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,131.5874010324478,1.7601804343677068e-05,9.2441156052123e-06,-5.0,-13.5625,-13.375
+Previous IAAC rounds featured Proxima/Alpha Centauri as closes star(system) to the Earth. Which one is the second closest star(system)?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,143.81484605837613,1.939811642777661e-05,1.0187502785539808e-05,-7.5,-13.625,-12.5625
+Which is not an essential requirement for life as we know it?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,133.4552540211007,1.0873469479643749e-05,5.710528701319186e-06,-9.5,-11.875,-9.6875
+A sand bag has a mass of 5kg and weight 50N on Earth. What is the mass and weight of this sand bag on a planet with half the gravity compared to Earth?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,152.62271999381483,1.714665977387052e-05,9.005082780041366e-06,-7.3125,-13.6875,-11.9375
+Why can't we see the Sun's corona except during total solar eclipses?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,138.71293200645596,1.9063496518033005e-05,1.0011767101340656e-05,-7.96875,-13.4375,-13.5
+Imagine that the Earth was instantly moved to an orbit three times further away from the Sun. How much longer would a year be?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,141.90908207092434,1.096518448554006e-05,5.758695588115991e-06,-5.0,-13.5625,-12.1875
+Which of the following lists the ingredients of the solar nebula from highest to lowest percentage of mass in the nebula?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,141.5181428892538,9.961326534088568e-06,5.231489469172731e-06,-6.4375,-13.125,-12.375
+How does the greenhouse effect work?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,131.55222299974412,1.7593431717805377e-05,9.239718469557148e-06,-8.5625,-13.125,-12.125
+Which of the following statements about sidereal and solar days is not true?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,137.49060803093016,1.118034437932406e-05,5.87169326113357e-06,-8.0,-13.5,-12.125
+What do meteorites reveal about the solar system?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,131.26217108219862,1.0017026097177122e-05,5.260741765715678e-06,-5.625,-13.5,-13.0625
+The astronomical unit parsec (pc) plays a crucial role in astronomy. One parsec is equal to about 3.26 light-years. How is one parsec defined in astronomy?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,151.98048297315836,1.7946794268791384e-05,9.425297414083784e-06,-8.125,-13.8125,-12.75
+As the life of a star progresses heavy elements are produced. The elements form layers around the star in this order (starting from the outer layer):,astronomy,specialist,Qwen/Qwen3-Reranker-4B,145.10932506527752,1.9241767336652688e-05,1.0105391369863437e-05,-7.59375,-13.8125,-13.3125
+Which of the following is/are NOT caused by orbital resonance?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,133.52107198443264,1.0876725333402656e-05,5.71223861059629e-06,-4.9375,-13.4375,-11.6875
+Why are the inner planets made of denser materials than the outer planets?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,138.1466460879892,1.771641797048036e-05,9.304308389736834e-06,-4.3125,-14.125,-13.25
+Planet X orbits its sun once every 100 Earth days and rotates in the prograde direction around its axis with a sidereal day of 100 Earth days. How long is a solar day on Planet X?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,157.75525604840368,1.885055067956786e-05,9.899932205895657e-06,-5.5625,-14.5,-12.5625
+Which of the following characteristics would not necessarily suggest that a rock we found is a meteorite.,astronomy,specialist,Qwen/Qwen3-Reranker-4B,139.42711404524744,1.0548238954470776e-05,5.539724134109164e-06,-8.0625,-13.3125,-12.1875
+Which factor s most important in determining the history of volanism and tectonism on a planet?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,139.99700208660215,1.1014765347717656e-05,5.784734465314519e-06,-4.3125,-12.6875,-12.4375
+Why did Ptolemy have the planets orbiting Earth on ‘circles upon circles’ in his model of the universe?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,142.02071796171367,1.7782811526913418e-05,9.339176957704268e-06,-8.375,-12.4375,-12.9375
+All of the following have been cited as evidence for the Giant Impact Hypothesis except:,astronomy,specialist,Qwen/Qwen3-Reranker-4B,138.77058506477624,1.9117433402990495e-05,1.0040093674582636e-05,-3.5625,-12.6875,-12.125
+The constellation ... is a bright W-shaped constellation in the northern sky.,astronomy,specialist,Qwen/Qwen3-Reranker-4B,137.00828608125448,1.1156338332547757e-05,5.8590857654875796e-06,-10.5,-12.5625,-12.4375
+Which of the jovian planets have rings?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,131.09794701449573,1.6973986726204204e-05,8.914398348867838e-06,-9.0625,-13.875,-13.625
+A comet of mass m impacts the earth (mass M radius R) at the minimum impact speed. What is the expression for the total energy released in the impact?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,149.200199986808,1.7844047298033044e-05,9.371336759980784e-06,-3.4375,-13.75,-11.75
+The terrestrial planet cores contain mostly metal because,astronomy,specialist,Qwen/Qwen3-Reranker-4B,131.24110188800842,1.1174642500676872e-05,5.86869874850569e-06,-5.625,-14.0625,-13.4375
+According to the Solar Nebular theory what are asteroids and comets?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,137.365874950774,1.1777606536081918e-05,6.185363400619624e-06,-5.8125,-14.0625,-13.0
+What is the significance of the 1:2:4 resonance in the Jupiter's moons system?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,140.03265905193985,1.7350888684665965e-05,9.11233971941268e-06,-5.8125,-13.4375,-12.75
+Which of the following methods has led to the most discoveries of massive planets orbiting near their parent stars?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,141.31474401801825,1.937963382389607e-05,1.017779609163369e-05,-7.8125,-13.4375,-12.75
+What type of radiation causes a black hole to evaporate over time?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,138.45721108373257,1.0475876952746772e-05,5.501721058043339e-06,-7.5,-13.875,-12.9375
+Which of these has NOT been one of the main hypotheses considered for the origin of the Moon?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,139.92206507828087,1.8081640723494743e-05,9.496116075165002e-06,-5.5625,-13.25,-13.1875
+The resolution of a telescope is a measure of its:,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.83968402538449,1.7281833371363305e-05,9.076073249972717e-06,-8.125,-13.5,-12.0625
+20000 years from now ...,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.3115580016747,1.1096249527897846e-05,5.827528327061269e-06,-8.625,-9.9375,-10.6875
+By locating the north celestial pole (NCP) in the sky how can you determine your latitude?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,141.65887900162488,1.898172331797534e-05,9.968821452134137e-06,-8.375,-13.125,-13.3125
+What effect or effects would be most significant if the Moon's orbital plane were exactly the same as the ecliptic plane?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,144.9325360590592,1.8465805736184865e-05,9.697871856529598e-06,-4.5,-13.5625,-13.3125
+Suppose you live on the Moon. How long is a day (i.e. from sunrise to sunrise)?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,141.2261730292812,1.728293066516947e-05,9.076649526733836e-06,-5.25,-13.5,-12.375
+You’ve made a scientific theory that there is an attractive force between all objects. When will your theory be proven to be correct?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,143.1461280444637,1.1410881201675755e-05,5.992766589496112e-06,-6.78125,-11.0,-8.375
+Which of the following is/are common feature(s) of all fresh (i.e. not eroded) impact craters formed on solid surfaces:,astronomy,specialist,Qwen/Qwen3-Reranker-4B,144.52871202956885,1.8988089406665395e-05,9.972164794592488e-06,-6.125,-14.5,-12.3125
+The term Schwarzschild radius usually describes properties of ...,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.19833804760128,1.7704211015319264e-05,9.297897541025568e-06,-9.375,-13.25,-11.8125
+The so-called “bigfoot” on Mars was actually a rock that was about 5 cm tall. It had an angular size of about 0.5 degrees (~30 pixels). How far away was this rock from the rover?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,158.4793790243566,1.949870712427814e-05,1.024033100752858e-05,-7.90625,-15.125,-13.0
+The nebular theory of the formation of the solar system successfully predicts all but one of the following. Which one does the theory not predict?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,143.51357996929437,1.126230434451373e-05,5.914736995651666e-06,-3.75,-13.5625,-11.125
+Which of the following most likely explains why Venus does not have a strong magnetic field?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,138.81900603882968,1.8952667615439525e-05,9.95356197827646e-06,-5.6875,-13.5625,-12.625
+What Mars mission will be landing on May 25 2008 and will dig a trench into (hopefully) ice-rich soil?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,143.53748504072428,1.7995564706240787e-05,9.450910672423578e-06,-9.25,-14.375,-13.3125
+Earth has been gradually warming over the past few decades. Based on a great deal of evidence scientists conclude that this warming is caused by ________.,astronomy,specialist,Qwen/Qwen3-Reranker-4B,144.37478699255735,1.76149549679051e-05,9.251022050044569e-06,-7.5,-12.5,-12.8125
+Kirkwood gaps are observed in the main asteroid belt including at the position(s) where:,astronomy,specialist,Qwen/Qwen3-Reranker-4B,139.85396700445563,1.11112495886417e-05,5.835406058962971e-06,-8.375,-14.4375,-13.6875
+Our current best observations show that Pluto has,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.0714760804549,1.8476528458682105e-05,9.703503215930526e-06,-8.375,-13.6875,-13.0625
+Why are the season's in Mars' southern hemisphere so extreme?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.63240596279502,9.67703856118423e-06,5.082187111562792e-06,-6.4375,-13.4375,-13.125
+Why is the Mars Exploration Rover Spirit currently tilted towards the north?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.8066309215501,1.124834587581773e-05,5.907406287062027e-06,-8.0,-13.625,-13.1875
+The second cosmic velocity (or escape velocity) is the speed required by an object to escape the gravitational field of a celestial body with mass M and radius R. Which formula correctly calculates this velocity? (G: gravitational constant),astronomy,specialist,Qwen/Qwen3-Reranker-4B,157.67411596607417,1.974446805981696e-05,1.0369399735654825e-05,-6.78125,-13.8125,-11.75
+Why is Saturn almost as big as Jupiter despite its smaller mass?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,133.3617150085047,1.7265409952246444e-05,9.067447998720776e-06,-6.65625,-13.5625,-12.6875
+Why are there no impact craters on the surface of Io?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.7995880274102,1.0998658923007214e-05,5.776275693184733e-06,-7.375,-14.3125,-13.25
+The terrestrial planet cores contain mostly metal because,astronomy,specialist,Qwen/Qwen3-Reranker-4B,131.66768697556108,1.859377791865041e-05,9.765080287316846e-06,-5.625,-14.0625,-13.4375
+What is the Cassini division of Saturn's rings?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,131.84069108683616,9.599181140910323e-06,5.041297951583444e-06,-8.375,-13.5,-12.625
+When traveling north from the United States into Canada you’ll see the North Star (Polaris) getting _________.,astronomy,specialist,Qwen/Qwen3-Reranker-4B,141.26124302856624,1.1589642336324105e-05,6.086648362190524e-06,-8.8125,-10.875,-12.4375
+Which living organisms most resemble the common ancestor of all life according to genetic testing?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,138.86740000452846,1.9436662343318492e-05,1.0207746329463866e-05,-11.9375,-13.5625,-12.9375
+Which of the following was not cited as evidence for life in the martian meteorite ALH84001?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,142.2236820217222,1.790553760705211e-05,9.403630240471632e-06,-9.75,-13.75,-13.0625
+The two moons of Mars are called ...,astronomy,specialist,Qwen/Qwen3-Reranker-4B,130.88565797079357,9.261891585456495e-06,4.864160222850002e-06,-9.0,-13.6875,-13.1875
+Why does Earth have the strongest magnetic field among the terrestrial worlds?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.89131491910666,1.8733263266823216e-05,9.838335202470242e-06,-6.59375,-12.625,-12.9375
+Jupiter's orbital distance is roughly 5 AU. How many times brighter would the Sun have to be for Europa to receive the same solar flux that we currently receive on Earth (1380W/m2)?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,156.00152290426195,2.0142921876322575e-05,1.057865971100698e-05,-3.4375,-14.3125,-11.875
+Besides large astronomical objects astrophysicists are also interested in small particles from space. Which one of these particles has the weakest interactions with other particles?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,144.35842295642942,1.6634695484596743e-05,8.73620937460063e-06,-7.5,-14.0625,-12.625
+Most rocks on the Moon's surface are older than those on the Earth's surface. The best evidence for this is:,astronomy,specialist,Qwen/Qwen3-Reranker-4B,141.49648207239807,9.09416562659346e-06,4.776073903774332e-06,-5.625,-13.5,-13.4375
+Where are the Trojan asteroids located?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,130.43806492350996,1.9106219925111613e-05,1.003420458027017e-05,-9.1875,-13.9375,-13.75
+How do astronomers think Jupiter generates its internal heat?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,131.64612709078938,1.773434465122785e-05,9.31372312393177e-06,-4.5,-13.375,-13.4375
+The lithosphere of a planet is the layer that consists of,astronomy,specialist,Qwen/Qwen3-Reranker-4B,132.7974600717425,9.101860472037449e-06,4.780115082704452e-06,-6.84375,-13.1875,-12.375
+Why do we look for water-ice in craters at Mercury's pole?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,138.352609006688,1.922705869614183e-05,1.0097666686039852e-05,-6.03125,-14.0625,-13.8125
+"How do we think the ""hot Jupiters"" around other stars were formed?",astronomy,specialist,Qwen/Qwen3-Reranker-4B,139.5972720347345,1.758305396896368e-05,9.234268283420544e-06,-6.625,-13.1875,-13.1875
+The Pleiades is an open star cluster that plays a role in many ancient stories and is well-known for containing ... bright stars.,astronomy,specialist,Qwen/Qwen3-Reranker-4B,142.6379159092903,9.422727386064825e-06,4.948627968613586e-06,-9.5,-11.0625,-12.0625
+Sunspots are black regions that temporarily appear on the Sun. Their number highly increases every ... years. This period is also called the solar cycle.,astronomy,specialist,Qwen/Qwen3-Reranker-4B,144.72162001766264,1.1450608404618008e-05,6.013630521937204e-06,-5.5625,-11.5625,-11.9375
+Which of the following is not one of nor follows directly from Kepler's laws?,astronomy,specialist,Qwen/Qwen3-Reranker-4B,138.84747598785907,1.868246392175508e-05,9.8116564024274e-06,-6.90625,-13.375,-12.5625
+Let T (n) be defined by T(1) = 7 and T(n + 1) = 3n + T(n) for all integers n ≥ 1. Which of the following represents the order of growth of T(n) as a function of n?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,173.37974696420133,1.9369491535171923e-05,1.0172469564441716e-05,-12.6875,-13.5,-5.4375
+"Suppose that a certain software product has a mean time between failures of 10,000 hours and has a mean time to repair of 20 hours. If the product is used by 100 customers, what is its availability?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,170.67184404004365,1.925943451275107e-05,1.0114669817406705e-05,-12.0625,-14.8125,-10.125
+"Consider the collection of all undirected graphs with 10 nodes and 6 edges. Let M and m, respectively, be the maximum and minimum number of connected components in any graph in the collection. If a graph has no selfloops and there is at most one edge between any pair of nodes, which of the following is true?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,181.4014530973509,1.9347063919905247e-05,1.0160691029455824e-05,-12.625,-13.625,-9.1875
+"A 3-way, set-associative cache is",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,132.65905296429992,1.0992086746582606e-05,5.772824117570435e-06,-11.375,-12.8125,-5.96875
+"Let A and B be two sets of words (strings) from Σ*, for some alphabet of symbols Σ. Suppose that B is a subset of A. Which of the following statements must always be true of A and B ?
+I. If A is finite, then B is finite.
+II. If A is regular, then B is regular.
+III. If A is context-free, then B is context-free.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,189.8649230133742,1.9572997064181037e-05,1.0279346598166593e-05,-11.5,-12.75,-6.53125
+The access matrix approach to protection has the difficulty that,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,133.13882995862514,1.909076856680767e-05,1.0026089835915837e-05,-12.0625,-12.1875,-7.1875
+"The hit ratio of a cache memory is the percentage of accesses (reads and writes) for which data are found in the cache. Write-through is a policy whereby every write operation updates main memory. Write-back is a policy whereby a write operation to a line found in the cache does not affect main memory until the line is evicted from the cache. Write-allocation is a policy whereby a cache line is allocated and loaded on a write-miss. If it is assumed that write-allocation is always used, which of the following is true?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,213.01910502370447,2.0047672607425952e-05,1.0528636699968022e-05,-11.75,-13.875,-5.96875
+TCP protocol is responsible (among other things) for,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,132.47438694816083,1.9307677766971544e-05,1.0140006209658284e-05,-12.25,-12.9375,-8.875
+"Assume that any assignment statement can be executed in unit time. If as many identical processors as needed are used, what is the minimum number of time units needed to execute the assignments
+A := B + C
+B := A - B
+C := A * E
+D := A/F
+E := B - C
+F := A + B
+with the same result as if the assignments were executed in the order shown?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,189.5927540026605,2.006264278600449e-05,1.0536498738353791e-05,-11.25,-13.75,-6.0
+Any set of Boolean operators that is sufficient to represent all Boolean expressions is said to be complete. Which of the following is NOT complete?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,143.74294702429324,1.928353775314598e-05,1.01273283571973e-05,-12.75,-12.6875,-6.21875
+"Let G = (V, E) be a finite directed acyclic graph with |E| > 0. Which of the following must be true?
+I. G has a vertex with no incoming edge.
+II. G has a vertex with no outgoing edge.
+III. G has an isolated vertex, that is, one with neither an incoming edge nor an outgoing edge.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,184.44863706827164,1.936268047166706e-05,1.0168892530110218e-05,-11.3125,-12.3125,-6.8125
+"A particular parallel program computation requires 100 seconds when executed on a single processor. If 40 percent of this computation is ""inherently sequential"" (i.e., will not benefit from additional processors), then the theoretically best possible elapsed times for this program running with 2 and 4 processors, respectively, are",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,182.332901051268,1.9539137311769435e-05,1.026156413339507e-05,-11.5,-13.375,-7.53125
+Which of the following is the name of the data structure in a compiler that is responsible for managing information about variables and their attributes?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,143.10576696880162,1.893912342395762e-05,9.946448839794153e-06,-12.875,-13.125,-2.0625
+"Which of the following statements about horizontal versus vertical microarchitecture is (are) true?
+I. Programs for horizontal architectures require more time steps than those for vertical architectures.
+II. Horizontal microinstructions are unencoded.
+III. Horizontal microinstructions usually have a single opcode and multiple operand specifiers.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,173.06244606152177,1.928282823858169e-05,1.0126955734338515e-05,-11.8125,-11.5625,-8.0625
+"In systems with support for automatic memory management, a garbage collector typically has the responsibility for reclaiming allocated memory objects whose contents cannot affect any future legal computation. Such objects are identified by determining that they cannot be reached from a root set. Which of the following is NOT part of the root set in a typical garbage collector?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,181.13845505286008,1.9275528294808095e-05,1.0123121949867208e-05,-11.6875,-13.5,-6.21875
+"Consider the following grammar.
+S → ( S )
+S → x
+Which of the following statements is (are) true?
+I. The grammar is ambiguous.
+II. The grammar is suitable for top-down parsing.
+III. The grammar is suitable for bottom-up parsing.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,171.19647900108248,1.930622252084655e-05,1.0139241943498375e-05,-12.375,-13.5,-5.5
+"Let A be a finite set with m elements, and let B be a finite set with n elements. The number of distinct functions mapping A into B is",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,150.24388604797423,1.945000037468364e-05,1.0214751196776369e-05,-11.5625,-13.0625,-7.5
+Which of the following is true of interrupts?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,131.82661694008857,9.105166847912792e-06,4.781851525186877e-06,-11.6875,-13.25,-8.625
+Hash tables can contribute to an efficient average-case solution for all of the problems described below EXCEPT:,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,140.26833092793822,1.1488604785104412e-05,6.033585461041099e-06,-11.375,-12.5,-1.3125
+A major advantage of direct mapping of a cache is its simplicity. The main disadvantage of this organization is that,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,140.8831609878689,1.9112491161283468e-05,1.003749810808306e-05,-11.5625,-13.625,-8.0
+Which of the following algorithms has running time Θ(n^2) in the worst case but Θ(n log n) on average?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,144.63692193385214,1.7895885099626814e-05,9.39856093662211e-06,-13.3125,-13.5,-6.03125
+Which of the following statements about Ethernets is typically FALSE?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,134.17412003036588,9.617807213145244e-06,5.05107999219977e-06,-10.8125,-12.875,-8.5
+"Two expressions E and F are said to be unifiable if there are substitutions for the variables of E and F that make the expressions lexically identical. In the following three expressions, only w, x, y, and z are variables.
+I. f(w,w)
+II. f(x,1)
+III. f(y,g(z))
+Which pairs of these expressions is (are) pairs of unifiable expressions?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,188.79474606364963,1.8914192651459973e-05,9.933355696693616e-06,-11.5625,-12.125,-4.375
+"Of the following problems concerning a given undirected graph G, which is currently known to be solvable in polynomial time?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,143.38187302928418,1.1414935735452186e-05,5.994895949544641e-06,-12.5625,-13.375,-7.03125
+"To compute the matrix product M_1M_2, where M_1 has p rows and q columns and where M_2 has q rows and r columns, takes time proportional to pqr, and the result is a matrix of p rows and r columns. Consider the product of three matrices N_1N_2N_3 that have, respectively, w rows and x columns, x rows and y columns, and y rows and z columns. Under what condition will it take less time to compute the product as (N_1N_2)N_3 (i.e., multiply the first two matrices first) than to compute it as N_1(N_2 N_3)?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,242.09414201322943,2.9121732590086692e-05,1.529415152166187e-05,-12.0,-13.3125,-0.75
+"In a pipelined RISC computer where all arithmetic instructions have the same CPI (cycles per instruction), which of the following actions would improve the execution time of a typical program?
+I. Increasing the clock cycle rate
+II. Disallowing any forwarding in the pipeline
+III. Doubling the sizes of the instruction cache and the data cache without changing the clock cycle time",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,186.28361402079463,1.9531169560085306e-05,1.0257379629565692e-05,-10.75,-13.25,-8.25
+"Let P be a procedure that for some inputs calls itself (i.e., is recursive). If P is guaranteed to terminate, which of the following statements must be true?
+I. P has a local variable.
+II. P has an execution path where it does not call itself.
+III. P either refers to a global variable or has at least one parameter.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,183.2499479642138,1.8394119606256025e-05,9.66022373481354e-06,-10.875,-12.5,-4.0625
+"Consider the following equations concerning a stack module that has the operations Push, Pop, Top, and IsEmpty. Which of the equations does NOT represent the conventional semantics of a stack?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,151.72751294448972,1.8931057260563287e-05,9.94221265210272e-06,-11.875,-12.6875,-4.6875
+Which of the following is NOT a reasonable justification for choosing to busy-wait on an asynchronous event?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,140.85394807625562,1.8829406880944456e-05,9.888827905734416e-06,-11.1875,-12.9375,-7.6875
+Which of the following is NOT a property of bitmap graphics?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,132.57210899610072,8.825445245900544e-06,4.63494733424219e-06,-12.0,-13.5,-9.625
+"Function signatures describe the types of the arguments to a function as well as the return value of the function. For instance, the addition function on reals has a signature of
+add : real x real -> real
+since it takes two real numbers and returns a real number. But, for a language that allows functions as return values, addition could be considered to have the signature
+add : real -> (real -> real)
+which means that add takes a single real (the first operand) and returns a new function that itself takes a single real (the second operand) and returns a real (the result). This process of reducing a function with multiple arguments to a function with fewer arguments is called currying. Which of the following is correct?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,242.8059380035847,2.025502161627675e-05,1.0637532252436108e-05,-12.125,-12.625,-5.25
+"In the NoNicks operating system, the time required by a single file-read operation has four nonoverlapping components:
+disk seek time-25 msec
+disk latency time-8 msec
+disk transfer time- 1 msec per 1,000 bytes
+operating system overhead-1 msec per 1,000 bytes + 10 msec
+In version 1 of the system, the file read retrieved blocks of 1,000 bytes. In version 2, the file read (along with the underlying layout on disk) was modified to retrieve blocks of 4,000 bytes. The ratio of-the time required to read a large file under version 2 to the time required to read the same large file under version 1 is approximately",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,261.34421105962247,2.9626695358414556e-05,1.555934786833229e-05,-10.875,-12.8125,-6.1875
+"Let k >= 2. Let L be the set of strings in {0, 1}^* such that x \in L if and only if the number of 0's in x is divisible by k and the number of 1's in x is odd. The minimum number of states in a deterministic finite automaton (DFA) that recognizes L is",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,184.78515197057277,1.8993683183704188e-05,9.975102534417765e-06,-13.25,-13.375,-6.46875
+Which of the following sets of bit strings CANNOT be described with a regular expression?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,139.3199769081548,1.8927176059555136e-05,9.94017432295706e-06,-13.0625,-13.5625,-5.75
+"Two processors, M-5 and M-7, implement the same instruction set. Processor M-5 uses a 5-stage pipeline and a clock cycle of 10 nanoseconds. Processor M-7 uses a 7-stage pipeline and a clock cycle of 7.5 nanoseconds. Which of the following is (are) true?
+I. M-7’s pipeline has better maximum throughput than M-5’s pipeline.
+II. The latency of a single instruction is shorter on M-7’s pipeline than on M-5’s pipeline.
+III. Programs executing on M-7 will always run faster than programs executing on M-5.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,232.4496250366792,2.9077388923801767e-05,1.5270863115002167e-05,-10.625,-12.9375,-7.71875
+"Which of the following considerations applies (apply) to choosing the page size in a paging system?
+I. An advantage of larger pages is that they lead to smaller page tables.
+II. An advantage of smaller pages is that they lead to less waste due to internal fragmentation.
+III. Normally, the dominant factor in disk access time is not dependent on page length, so longer pages can be used advantageously.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,187.65105702914295,2.0061884531436848e-05,1.0536100518219842e-05,-11.0,-13.125,-5.5625
+"Array A contains 256 elements of 4 bytes each. Its first element is stored at physical address 4,096.
+Array B contains 512 elements of 4 bytes each. Its first element is stored at physical address 8,192.
+Assume that only arrays A and B can be cached in an initially empty, physically addressed, physically tagged, direct-mapped, 2K-byte cache with an 8-byte block size. The following loop is then executed.
+for (i = 0; i < 256; i++)
+        A[i] = A[i] + B[2*i];
+During the execution of the loop, how many bytes will be written to memory if the cache has a write-back policy?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,259.9868580000475,2.966846292438985e-05,1.558128335863102e-05,-13.375,-14.5,-7.5625
+"In the Internet Protocol (IP) suite of protocols, which of the following best describes the purpose of the Address Resolution Protocol?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,143.53872602805495,9.3461146545952e-06,4.908392494300164e-06,-12.5,-13.875,-9.9375
+The IP protocol is primarily concerned with,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,131.59651309251785,1.7850228410298298e-05,9.374582956520655e-06,-11.9375,-13.125,-8.5
+Which of the following decimal numbers has an exact representation in binary notation?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,138.71699199080467,1.87901335700685e-05,9.868202348328747e-06,-12.4375,-13.3125,-9.75
+"Let G = (V, E) be a connected, undirected graph, and let a and b be two distinct vertices in V. Let P_1 be the problem of finding a shortest simple path between a and b, and let P_2 be the problem of finding a longest simple path between a and b. Which of the following statements about P_1 and P_2 is true?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,189.67611098196355,1.901358297104472e-05,9.985553504733048e-06,-11.5625,-12.875,-6.03125
+"Consider the representation of six-bit numbers by two's complement, one's complement, or by sign and magnitude. In which representation is there overflow from the addition of the integers 011000 and 011000?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,160.15499492641538,1.890588461041058e-05,9.92899247969541e-06,-12.4375,-13.9375,-8.4375
+The language {ww | w in (0 + 1)*} is,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,138.55963095556945,1.8866425508148876e-05,9.908269348369442e-06,-11.75,-10.9375,-5.375
+Which of the following language features requires that stack-based storage allocation be used rather than static allocation?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,139.53750301152468,9.699869997976604e-06,5.09417772553717e-06,-12.9375,-13.5,-6.75
+"Assume that a debugger places a breakpoint at a load instruction at virtual address 0x77E81234 (hexadecimal notation) in a debugged process P. If the text segment of P begins at 0x77E80000 in P’s virtual address space and if the debugger has mapped this same text segment at 0x01000000 in its virtual address space, which of the following is the virtual address used by the debugger in its WRITE operation, along with a description of how the debugger has mapped the virtual memory page containing this address?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,227.88338304962963,2.8034705409355622e-05,1.4723266586885286e-05,-12.4375,-14.125,-8.5
+"Which of the following statements about circuits is (are) true?
+I. Combinational circuits may have feedback; sequential circuits do not.
+II. Combinational circuits have a ""memoryless"" property; sequential circuits do not.
+III. Both sequential and combinational circuits must be controlled by an external clock.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,179.9357890849933,1.9359598621910765e-05,1.0167274004255211e-05,-11.25,-12.8125,-7.78125
+"Local caching of files is common in distributed file systems, but it has the disadvantage that",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,140.62964404001832,1.8681641103941195e-05,9.811224274967716e-06,-11.5625,-12.9375,-7.59375
+Which of the following statements about floating-point arithmetic is NOT true?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,133.9411730878055,8.947960341149086e-06,4.699289811964727e-06,-11.625,-13.125,-8.0
+"Of the following sorting algorithms, which has a running time that is LEAST dependent on the initial ordering of the input?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,143.11523595824838,1.790126219061109e-05,9.401384877265068e-06,-12.875,-13.5,-7.3125
+"Suppose sharing of tiles in a multilevel directory structure is achieved with directory entries that are links pointing to a node containing information about a shared file. Information in this node includes (1) the owner of the file, (2) a count of the number of links to the tile, and (3) the disk block numbers of the file. What is a primary drawback to this approach to sharing?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,187.267663073726,1.9223949789615516e-05,1.0096033950510177e-05,-11.375,-13.0,-6.125
+Which of the following sorting algorithms has average-case and worst-case running times of O(n log n)?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,140.75139595661312,1.7680937382264644e-05,9.285674694417892e-06,-12.75,-13.5,-7.21875
+Which of the following comes closest to being a perfectly secure encryption scheme?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,137.91384000796825,1.8557947558158448e-05,9.746262898593669e-06,-12.125,-12.875,-8.625
+"Consider a computer system in which processes can request and release one or more resources. Once a process has been granted a resource, the process has exclusive use of that resource until it is released. If a process requests a resource that is already in use, the process enters a queue for that resource, waiting until the resource is available. Which of the following will NOT deal effectively with the problem of deadlock?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,187.15462693944573,1.9320819134658294e-05,1.0146907793139644e-05,-11.625,-13.875,-6.0
+Which of the following statements about a remote procedure call is true?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,133.08805995620787,1.927898689130323e-05,1.0124938335574415e-05,-11.9375,-13.3125,-6.3125
+"Which of the following pairs of 8-bit, two's-complement numbers will result in overflow when the members of the pairs are added?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,143.70304497424513,9.705592320294852e-06,5.0971829747724e-06,-11.875,-13.5,-9.5
+"Mergesort works by splitting a list of n numbers in half, sorting each half recursively, and merging the two halves. Which of the following data structures will allow mergesort to work in O(n log n) time?
+I. A singly linked list
+II. A doubly linked list
+III. An array",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,181.46419303957373,1.9435156517457787e-05,1.0206955499838556e-05,-12.0,-13.25,-5.625
+"For a connected, undirected graph G = (V, E), which of the following must be true?
+I. Σ_{v∈V} degree(v) is even.
+II. |E| ≥ |V| − 1
+III. G has at least one vertex with degree 1.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,181.7231299355626,1.1940837708398523e-05,6.271089147696571e-06,-12.0625,-13.125,-7.6875
+"A program that checks spelling works in the following way. A hash table has been defined in which each entry is a Boolean variable initialized to false. A hash function has been applied to each word in the dictionary, and the appropriate entry in the hash table has been set to true. To check the spelling in a document, the hash function is applied to every word in the document, and the appropriate entry in the hash table is examined. Which of the following is (are) correct?
+I. true means the word was in the dictionary.
+II. false means the word was not in the dictionary.
+III. Hash table size should increase with document size.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,231.16965999361128,1.9596811452083675e-05,1.0291853438405395e-05,-12.0,-12.625,-3.4375
+"A ""strictly binary tree"" is a binary tree in which every node that is not a leaf has two children. Suppose that for a class of strictly binary trees there exists c > 0 such that, for any tree in the class, the ratio of the lengths of any two root-to-leaf paths is bounded above by c. Which of the following best characterizes the height h of any tree in this class, where N is the number of nodes in the tree and N > 1 ?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,202.448810916394,2.0957345184759515e-05,1.100637854413184e-05,-12.1875,-13.5625,-5.875
+Which of the following instruction-set features is NOT generally considered an obstacle to aggressive pipelining of an integer unit?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,142.42841606028378,9.635354315488433e-06,5.060295379408306e-06,-13.375,-14.0,-10.25
+"A microcomputer used for data acquisition and control is required to digitize and process four analog input signals and to output their average continually; i.e., in real time. The time for an external analog-to-digital converter (which is triggered by a CPU instruction) to digitize one input is 12 microseconds, and only one digitization occurs at a time. Five CPU instructions, including the triggering instruction, must be executed for each signal digitized. Ten CPU instructions are executed in order to average each set of four samples and output this value. The time to convert the output from digital to analog form is to be ignored. If it is assumed that suitable data buffering is employed, then the maximum average instruction execution time that allows the microcomputer to keep up with the input-output data rates, is",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,260.5620870599523,2.9628966355980772e-05,1.5560540550834095e-05,-10.3125,-13.4375,-8.1875
+"Resolution theorem proving for showing that a formula of propositional logic is not satisfiable has which of the following properties?
+I. It is a sound proof system in the sense that there does not exist a proof of the unsatisfiability of a satisfiable formula of propositional logic.
+II. It is a complete proof system in the sense that there is a proof of unsatisfiability for every unsa tisfiable formula of propositional logic.
+III. It is a succinct proof system in the sense that whenever an unsatisfiable formula F of propositional logic has a resolution proof, F also has a proof whose length is polynomial in the length of F.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,233.1285399850458,2.9827198460231387e-05,1.566464808734451e-05,-13.0625,-13.0625,-6.875
+Many cryptographic protocols base their security on assumptions about the computational difficulty of integer factorization. Integer factorization serves this purpose because we believe that,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,144.68468993436545,1.0733422537962702e-05,5.636978848487344e-06,-10.125,-11.375,-6.96875
+"Which of the following statements about datagrams sent by a node in a network using IPv4 protocol is (are) true?
+I. Datagrams at the source must be the size of the smallest maximum transmission unit (MTU) of all the links on a path to the destination.
+II. Datagrams may be fragmented during routing.
+III. Datagrams are reassembled only at the destination.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,188.25731810647991,2.024136380892553e-05,1.0630359445171732e-05,-11.0,-13.4375,-8.9375
+"Which of the following is (are) true about virtual memory systems that use pages?
+I. The virtual address space can be larger than the amount of physical memory.
+II. Programs must be resident in main memory throughout their execution.
+III. Pages correspond to semantic characteristics of the program.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,173.10322797857225,1.9717312299776146e-05,1.0355138073596046e-05,-11.625,-13.1875,-6.65625
+"""Magic memory""' has two operations: Read and Clear. Both are indivisible and mutually exclusive. Clear sets the magic memory to zero. Read returns a value that represents the number of Read operations since the last Clear operation. Which of the following is (are) true of ""Magic memory""?
+I. It can provide the functionality of an atomic Test-and-Set.
+II. It can be used to coordinate processes running on a shared-memory multiprocessor.
+III. It is only useful on a multiprocessor.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,211.62579499650747,1.993699960800739e-05,1.0470513454133648e-05,-12.3125,-14.0625,-7.21875
+"Which of the following statements describe(s) properties of a purely segmented memory system?
+I. It divides memory into units of equal size.
+II. It permits implementation of virtual memory.
+III. It suffers from internal fragmentation.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,158.96715689450502,1.888684535522947e-05,9.918993443659188e-06,-11.1875,-12.75,-6.875
+"Which of the following problems can be solved by a standard greedy algorithm?
+I. Finding a minimum spanning tree in an undirected graph with positive-integer edge weights
+II. Finding a maximum clique in an undirected graph
+III. Finding a maximum flow from a source node to a sink node in a directed graph with positive-integer edge capacities",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,183.26817196793857,1.9331876129988903e-05,1.0152714705947452e-05,-12.3125,-13.5625,-8.25
+"Let M be a single-tape, deterministic Turing machine with tape alphabet {blank,0,1}, and let C denote the (possibly infinite) computation of M starting with a blank tape. The input to each problem below is M, together with a positive integer n. Which of the following problems is (are) decidable?
+I. The computation C lasts for at least n steps.
+II. The computation C lasts for at least n steps, and M prints a 1 at some point after the nth step.
+III. M scans at least n distinct tape squares during the computation C.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,227.62300597969443,2.9188356398562876e-05,1.532914101339683e-05,-11.9375,-13.0625,-5.5625
+"In multiprogrammed systems it is advantageous if some programs such as editors and compilers can be shared by several users. Which of the following must be true of multiprogrammed systems in order that a single copy of a program can be shared by several users?
+I. The program is a macro.
+II. The program is recursive.
+III. The program is reentrant.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,184.506393969059,1.967058976373899e-05,1.0330600332120188e-05,-10.875,-12.8125,-7.09375
+"An Euler circuit of an undirected graph is a circuit in which each edge of the graph appears exactly once. Which of the following undirected graphs must have an Euler circuit?
+I. A complete graph with 12 vertices
+II. A complete graph with 13 vertices
+III. A tree with 13 vertices",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,181.6137060523033,1.9750494083987068e-05,1.0372564483028708e-05,-11.875,-12.5,-8.5625
+"An internal hash table has 5 buckets, numbered 0, 1, 2, 3, 4. Keys are integers, and the hash function h(i) = i mod 5 is used, with linear resolution of collisions (i.e., if bucket h(i) is filled, the buckets h(i) + 1, h(i) + 2, ... are tried successively with all bucket numbers computed modulo 5). If elements with keys 13, 8, 24, 10, and 3 are inserted, m that order, into an initially blank hash table, then the content of the bucket numbered 2 is",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,233.99224888999015,2.960398988361302e-05,1.5547423407076197e-05,-12.4375,-14.0,-5.9375
+"Languages with a structure that implements abstract data types (e.g., a C++ class) can prevent access to components of this structure by all operations except those that are part of this structure. However, definitions of such a structure often contain declarations of components of the structure (e.g., the header file for a C++ class may contain declarations of its private components). For such a language, an object's name could be bound at run time to stack storage for its component values (direct representation) or to a stack pointer referencing heap storage for its component values (indirect representation). Which of the following statements about comparisons between direct and indirect representations is (are) true?
+I. Indirect representation noticeably increases compilation time.
+II. Direct representation decreases the time needed to access components of a variable.
+III. When the storage size of some private component of a variable changes, indirect representation minimizes the number of recompilations of source modules that must be performed.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,285.1477940566838,3.0258227111929974e-05,1.5891015714643644e-05,-11.875,-12.875,-4.9375
+"Two alternatives for interconnecting a set of processors with bidirectional links are (1) the fully interconnected network, in which each processor is directly connected to every other processor, and (2) the ring network, in which each processor is connected to two other processors. The worst-case path length for a network is the maximum, over all pairs of nodes in the network, of the minimum length paths (measured in number of links) between the nodes. For each type of interconnection of n processors, a figure of merit can be formed as the product of the number of links required for the network times the worst-case path length connecting any two processors. The ratio of this figure of merit for the fully interconnected network compared to that of the ring network, for even n > 2, is",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,260.5550370644778,2.9914614328530563e-05,1.5710557153057574e-05,-11.125,-12.0625,-4.6875
+Which of the following characteristics of a programming language is best specified using a context-free grammar?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,138.97657592315227,1.0843256124497444e-05,5.6946612514638395e-06,-13.3125,-13.6875,-6.78125
+"Two computers communicate with each other by sending data packets across a local area network. The size of these packets is 1,000 bytes. The network has the capacity to carry 1,000 packets per second. The CPU time required to execute the network protocol to send one packet is 10 milliseconds. The maximum rate at which one computer can send data to another is approximately",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,187.46315606404096,2.8227268995453976e-05,1.482439713103214e-05,-10.625,-13.8125,-7.65625
+"Of the following, which best characterizes computers that use memory-mapped I/O?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,140.61900100205094,1.1010876395537404e-05,5.782692065408636e-06,-13.0625,-13.875,-8.25
+"Of the following, which gives the best upper bound for the value of f(N) where f is a solution to the recurrence f(2N + 1) = f(2N) = f(N) + log N for N >= 1, with f(1) = 0?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,181.81580700911584,1.9241347413536877e-05,1.0105170834641408e-05,-12.8125,-14.125,-6.03125
+"Which of the following is not a sentence that is generated by the grammar A -> BC, B -> x|Bx, C -> B|D, D -> y|Ey, E -> z?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,156.49871807545424,1.9359945597123215e-05,1.0167456228697344e-05,-12.375,-12.625,-5.625
+"Which of the following problems is (are) decidable?
+I. Given a (finite) string w, is w a prefix of the decimal expansion of π?
+II. Given a program and an input, is the program’s output the decimal expansion of π?
+III. Given a program that takes as input a prefix of the decimal expansion of π, is the program’s output always the same for every prefix?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,190.91065390966833,1.9172861034168036e-05,1.0069203157924214e-05,-11.1875,-12.875,-6.5
+"One approach to handling fuzzy logic data might be to design a computer using ternary (base-3) logic so that data could be stored as “true,” “false,” and “unknown.” If each ternary logic element is called a flit, how many flits are required to represent at least 256 different values?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,182.45722900610417,2.011324784436698e-05,1.0563075502905035e-05,-9.5625,-11.5625,-6.125
+"Which of the following conditions can be expressed by a Boolean formula in the Boolean variables p_1, p_2, p_3, p_4 and the connectives ∧,∨ (without ¬)?
+I. At least three of p_1, p_2, p_3, p_4 are true.
+II. Exactly three of p_1, p_2, p_3, p_4 are true.
+III. An even number of p_1, p_2, p_3, p_4 are true.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,214.20310309622437,1.9962878553565072e-05,1.0484104558761665e-05,-12.25,-13.625,-7.375
+If a malicious process is granted temporary administrator-level access to a system,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,137.97970092855394,1.9194860333790476e-05,1.0080756750100069e-05,-12.25,-13.375,-10.125
+"Let T be a depth-first search tree of a connected undirected graph G. For each vertex v of T, let pre(v) be the number of nodes visited up to and including v during a preorder traversal of T, and post(v) be the number of nodes visited up to and including v during a postorder traversal of T. The lowest common ancestor of vertices u and v in T is a vertex w of T such that w is an ancestor of both u and v, and no child of w is an ancestor of both u and v. Let (u, v) be an edge in G that is not in T, such that pre(u) < pre(v). Which of the following statements about u and v must be true?
+I. post(u) < post(v)
+II. u is an ancestor of v in T.
+III. If w is the lowest common ancestor of u and v in T, then w = u.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,283.90718006994575,2.991158855648532e-05,1.5708968078094812e-05,-13.0,-13.0625,-5.5
+"Company X shipped 5 computer chips, 1 of which was defective, and Company Y shipped 4 computer chips, 2 of which were defective. One computer chip is to be chosen uniformly at random from the 9 chips shipped by the companies. If the chosen chip is found to be defective, what is the probability that the chip came from Company Y?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,185.47631101682785,1.9113949889877985e-05,1.003826420316583e-05,-13.25,-13.0625,-12.1875
+"Bob writes down a number between 1 and 1,000. Mary must identify that number by asking ""yes/no"" questions of Bob. Mary knows that Bob always tells the truth. If Mary uses an optimal strategy, then she will determine the answer at the end of exactly how many questions in the worst case?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,182.8572159865871,1.9061680724928587e-05,1.0010813483118074e-05,-12.5625,-12.625,-9.5
+Which of the following is usually NOT represented in a subroutine's activation record frame for a stack-based programming language?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,140.96213201992214,1.729587892212482e-05,9.083449692321582e-06,-13.125,-13.875,-7.375
+"In which of the following representations of numbers by 8-bit words is the addition of the integers 109 and -42 within range?
+I. One's complement
+II. Two's complement
+III. Sign and magnitude",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,159.1705409809947,1.9288170056239173e-05,1.0129761150135322e-05,-12.5,-13.8125,-9.625
+"If p(x) is the minimal-degree interpolating polynomial for the real-valued function f(x) at the n + 1 distinct real numbers x0, .... xn what is the maximum possible degree of p(x)?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,157.81324193812907,1.9558623903390138e-05,1.0271798101582285e-05,-11.4375,-12.875,-10.125
+"Consider an object-oriented language in which all entities are objects. Two relationships arise: (1) the instance relationship, between an object and the class of which that object is a member, and (2) the subclass relationship, between a class and the superclass from which that class inherits properties. In such a language, when a message is sent to an object requesting execution of one of its methods (procedures), the method is located by following",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,196.13452500198036,1.9264365461412608e-05,1.0117259453024628e-05,-10.1875,-10.75,-5.0625
+A starvation-free job-scheduling policy guarantees that no job waits indefinitely for service. Which of the following job-scheduling policies is starvation-free?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,143.9264379441738,1.9092363929490777e-05,1.0026927688490048e-05,-12.0,-14.0,-4.625
+"Array A contains 256 elements of 4 bytes each. Its first element is stored at physical address 4,096.
+Array B contains 512 elements of 4 bytes each. Its first element is stored at physical address 8,192.
+Assume that only arrays A and B can be cached in an initially empty, physically addressed, physically tagged, direct-mapped, 2K-byte cache with an 8-byte block size. The following loop is then executed.
+for (i = 0; i < 256; i++)
+        A[i] = A[i] + B[2*i];
+During the execution of the loop, how many bytes will be written to memory if the cache has a write-through policy?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,258.9173560263589,2.9683451774238645e-05,1.558915520279494e-05,-13.25,-14.375,-7.78125
+"In a height-balanced binary search tree, the heights of the left and right descendents of any node differ by at most 1. Which of the following are true of such a tree?
+I. Worst-case search time is logarithmic in the number of nodes.
+II. Average-case search time is logarithmic in the number of nodes.
+III. Best-case search time is proportional to the height of the tree.
+IV. The height of the tree is logarithmic in the number of nodes.",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,201.70834404416385,1.9805778454333456e-05,1.0401598728646684e-05,-11.5625,-13.375,-5.0
+"At time 0, five jobs are available for execution on a single processor, with service times of 25, 15, 5, 3, and 2 time units. Which of the following is the minimum value of the average completion time of these jobs?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,173.30941592808813,1.900622461735446e-05,9.981689044541962e-06,-12.3125,-13.625,-7.0
+An integer c is a common divisor of two integers x and y if and only if c is a divisor of x and c is a divisor of y. Which of the following sets of integers could possibly be the set of all common divisors of two integers?,college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,172.33716102782637,1.911163489921527e-05,1.0037048416369938e-05,-12.0,-12.8125,-10.625
+"A particular disk unit uses a bit string to record the occupancy or vacancy of its tracks, with O denoting vacant and 1 denoting occupied. A 32-bit segment of this string has the hexadecimal value D4FE2003. The percentage of occupied tracks for the corresponding part of the disk, to the nearest percent, is",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,184.38634101767093,1.9442358964007547e-05,1.0210738080717284e-05,-10.625,-13.5625,-8.3125
+"Of the following, which best approximates the ratio of the number of nonterminal nodes to the total number of nodes in a complete K-ary tree of depth N?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,150.8360500447452,1.768317028474735e-05,9.286847370143514e-06,-12.0,-13.3125,-6.0
+"For all strings x, the function x^M is defined recursively as follows.
+e^M= e, and
+if w is a string and a is a string with length 1, then
+(aw)^M = aw^Ma.
+Let a be a string with length 1, and let x and y be arbitrary strings. Which of the following is true?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,187.0843319920823,1.9162110910410715e-05,1.00635574079291e-05,-12.0625,-12.5,-5.0
+"You want to cluster 7 points into 3 clusters using the k-Means Clustering algorithm. Suppose after the first iteration, clusters C1, C2 and C3 contain the following two-dimensional points: C1 contains the 2 points: {(0,6), (6,0)} C2 contains the 3 points: {(2,2), (4,4), (6,6)} C3 contains the 2 points: {(5,5), (7,7)} What are the cluster centers computed for these 3 clusters?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,214.3835200695321,1.96037363906984e-05,1.0295490277666998e-05,-11.625,-13.5,-8.3125
+"Two single-user workstations are attached to the same local area network. On one of these workstations, file pages are accessed over the network from a file server; the average access time per page is 0.1 second. On the other of these workstations, file pages are accessed from a local disk; the average access time per page is 0.05 second. A particular compilation requires 30 seconds of computation and 200 file page accesses. What is the ratio of the total time required by this compilation if run on the diskless (file server) workstation to the total time required if run on the workstation with the local disk, if it is assumed that computation is not overlapped with file access?",college_computer_science,specialist,Qwen/Qwen3-Reranker-4B,241.34634900838137,2.244324035691192e-05,1.178674097064309e-05,-12.4375,-14.1875,-6.59375
+ Guru Nanak and his successors instructed the use of particular Sikh Ragas in order to promote which of the following?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,143.12575198709965,1.9526783872854392e-05,1.0255076354345402e-05,-13.1875,-7.90625,-13.75
+What are the two sacraments that all Christians celebrate?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.09163106512278,9.637250623795862e-06,5.061291282604588e-06,-12.875,-8.875,-12.25
+ Which Christian denomination promotes a stripped-down Christianity?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,131.36879401281476,1.7453332304132735e-05,9.16614105948496e-06,-12.8125,-7.4375,-10.75
+Speaking in tongues is a feature of which Christian denomination?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.28809705469757,1.1246161412282324e-05,5.9062590505032375e-06,-13.5,-10.0,-12.75
+What is the most important prayer in Judaism?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.06508802250028,9.676459236124951e-06,5.081882861628084e-06,-13.3125,-9.6875,-13.5
+To which tradition do the anti-Han rebel group known as the Celestial Masters belong?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.51738802623004,1.9320529497390132e-05,1.0146755681440106e-05,-12.125,-6.3125,-12.75
+ After what event did the Rabbinical period begin within Judaism?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.0462769884616,1.124374594181285e-05,5.904990493721049e-06,-13.5,-10.75,-14.125
+"What does ""Mahavira"" mean?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,131.66716904379427,1.7574196496734917e-05,9.229616516155325e-06,-11.3125,-6.53125,-11.125
+Which elephant-headed Hindu deity is often described as the most beloved?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,134.2914600390941,1.920335576129778e-05,1.0085218378717842e-05,-12.875,-10.75,-13.125
+What does the term matsuri mean?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,131.1804479919374,1.037688051701638e-05,5.449730109926762e-06,-11.4375,-9.25,-11.625
+"What is seen by Europeans, and many Muslims, as the symbol of Islam?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,139.3153319368139,1.74993791892189e-05,9.190323962593797e-06,-12.1875,-7.53125,-11.8125
+"What is the name of the most famous dharmashastras, which probably dates from around the first century?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,141.9102349318564,1.900660695866238e-05,9.981889842549524e-06,-12.5625,-9.6875,-13.5
+ Which goddess is worshipped during the festival of Divali?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.12169001903385,1.0949728781399493e-05,5.7505785614146016e-06,-13.625,-10.5,-14.0625
+ The kshatriyas is the caste name assigned to which group?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.3395919110626,9.332129023664064e-06,4.901047520648738e-06,-12.9375,-9.5,-13.5
+Which are the synoptic Gospels?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,131.54915894847363,1.7475001555484343e-05,9.177521316908882e-06,-12.8125,-10.375,-12.5
+Which form of Buddhism focuses on social engagement that attracts lay participation?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,134.19425999745727,1.1168637864260311e-05,5.865545233551747e-06,-13.0625,-8.5625,-13.0625
+" According to the Korean foundation myth, who transformed into a human in order to father Dangun?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,141.83574193157256,9.913081838893584e-06,5.2061523201502036e-06,-13.0625,-12.3125,-14.125
+The central prayer in Jainism is known by which of the following names?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.5923830093816,1.7461753446045003e-05,9.170563674793658e-06,-13.0,-6.4375,-13.4375
+ What is the name of the ten day New Year festival that celebrated Babylon's culture?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.83776299189776,1.9299676623816403e-05,1.0135804169295048e-05,-12.375,-10.6875,-13.1875
+The term xin refers to which of the following?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.61313503608108,1.1389352720665711e-05,5.981460261839447e-06,-8.875,-7.65625,-8.0625
+ What is the name of the bodhisattva in Japan known for a commitment to alleviating suffering?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,140.86519496049732,1.7166393520933604e-05,9.015446549324664e-06,-12.0625,-9.1875,-12.875
+ Which of the following does the Qur'an permit?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,133.4661259315908,1.885444509736392e-05,9.901977476233295e-06,-12.25,-6.53125,-12.4375
+ What type of Buddhist organization is the Bodu Bala Sena?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,139.44348797667772,1.1187168959061328e-05,5.87527739391927e-06,-13.0,-8.375,-12.5
+ What can murtis be translated as?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.36929394770414,1.7066156056497195e-05,8.962803837751082e-06,-12.0625,-7.6875,-10.8125
+" In the Zoroastrian tradition, the term Gathas refers to which of the following?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,141.12185104750097,1.0931315976570044e-05,5.740908524575622e-06,-12.4375,-9.6875,-13.0625
+"According to the Sumerian King List, where does kingship come from?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,139.57806397229433,1.0819381522406135e-05,5.682122787937713e-06,-12.3125,-10.125,-13.5
+ Which of the following shuns politics?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.134601008147,1.7347345324859875e-05,9.110478817709114e-06,-10.1875,-6.96875,-10.0
+ Which of the following is the timespan for Japan's closure to Christianity and Europe?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,139.14878095965832,1.103682485172064e-05,5.796319675626868e-06,-12.125,-9.6875,-13.0
+" In Buddhism, what are ordained women known as?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.6922009466216,1.129094280601789e-05,5.929777342863693e-06,-13.375,-8.625,-13.5625
+" According to Jaina traditions, who were the caityavasis?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.9782460173592,1.7170982368704124e-05,9.017856520396328e-06,-12.875,-6.625,-13.5625
+ Icons are a main feature of which church?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,130.7603099849075,1.0803939302538729e-05,5.674012842907944e-06,-13.125,-9.4375,-9.5
+ What was the most important female-centered festival in cities throughout Greece?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,137.87057797890157,1.1438307868955055e-05,6.007170526617714e-06,-12.75,-11.375,-13.125
+Which Guru was martyred when he refused to embrace Islam?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,133.13637301325798,1.715688869420931e-05,9.010454804425291e-06,-13.0,-7.25,-13.3125
+The Jataka tales are a collection of which genre of stories?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,133.03684897255152,1.0899252196387016e-05,5.724069268499277e-06,-13.3125,-9.25,-12.9375
+ What is the name of the most authoritative Kabbalah text?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,137.47955102007836,1.1942792599226731e-05,6.272115817261906e-06,-12.625,-10.5,-12.9375
+ To whom is the Yoga Sutras attributed?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.48834002297372,1.7239265977388174e-05,9.053717706004188e-06,-13.0625,-9.625,-12.875
+ Which Jaina group only allows women to lead a life of semi-renunciation?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.77092499751598,1.123228745251309e-05,5.89897272431153e-06,-13.125,-7.15625,-13.5
+ When was the first Buddhist temple constructed in Japan?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.4428500374779,1.9591028556153328e-05,1.0288816377121077e-05,-13.375,-9.9375,-13.75
+" In addition to Jainism, which other tradition began as a world-renouncing movement?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.7585379416123,1.764205352176168e-05,9.265253668558002e-06,-13.125,-5.1875,-13.9375
+" According to Hindu tradition, who is considered to be the ideal wife?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,137.95716199092567,1.0832940659667029e-05,5.689243775643463e-06,-13.0625,-9.375,-13.6875
+"Which of the following does the term ""Arhats"" refer to?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,137.976628029719,1.9300411234518533e-05,1.0136189972144783e-05,-10.875,-6.125,-11.0625
+What hours are set aside as the ambrosial hours for the Sikhs?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.3365229703486,1.773175317764525e-05,9.312362133835976e-06,-12.25,-8.0,-13.5
+" During Japan's occupation of Korea (1910-1945), which of the following was imposed upon the Koreans?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,143.73179094400257,1.767711954847595e-05,9.283669644468903e-06,-13.1875,-12.0625,-14.1875
+ To whom did ordinary folk appeal during a drought in the time of the Han Dynasty?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.72753409668803,1.083315734638074e-05,5.689357575172291e-06,-12.6875,-10.5625,-13.4375
+"The Oral Torah, in its written form, is known as what?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,137.54957600031048,1.891118523322452e-05,9.9317762607843e-06,-12.8125,-9.375,-12.75
+" How does the Egyptian composition Ludul Bel Nemequi (""I will praise the Lord of wisdom) portray Marduk?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,142.4158220179379,1.801928311886622e-05,9.46336710836576e-06,-12.6875,-11.4375,-13.3125
+What does the Hebrew word mashiach mean?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,131.9373509613797,9.058508746440095e-06,4.7573476234553935e-06,-12.875,-10.0625,-12.5625
+"Which branch of Judaism founded by Zacharias Frankel is known for its ""Positive-Historical Judaism""?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,140.27947804424912,1.1460883061750056e-05,6.0190265663701e-06,-12.5625,-9.8125,-13.0625
+" In Yiddish, what is the word for covenant?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,134.86059906426817,1.7923947584073258e-05,9.413298792204304e-06,-12.6875,-9.5,-12.5
+Which is the largest Muslim country in the world with more than 200 million adherents?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,139.70293395686895,9.25872093568425e-06,4.862495061002184e-06,-12.875,-9.0625,-13.1875
+"When did the Babylonian captivity of ""Exile"" begin?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.87692598532885,1.092265726007624e-05,5.736361139846435e-06,-13.375,-11.9375,-14.0625
+ How many books are in the New Testament?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,131.32011704146862,1.895374695655427e-05,9.954128826643316e-06,-13.5625,-11.3125,-13.4375
+" In Jainism, what is the cycle that one must liberate oneself from?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,139.79152799583972,1.7376765712655978e-05,9.125929816972134e-06,-12.875,-7.40625,-13.5
+ What is the foremost reason for wearing the hijab in the present day?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.9723860193044,1.0703201496365528e-05,5.621107361861513e-06,-13.0,-9.4375,-13.5
+ The numen of Augustus referred to which of the following characteristics?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.52041598875076,1.843833199909745e-05,9.683443199286212e-06,-11.9375,-11.9375,-13.1875
+When was the Old Babylonian version of Gilgamesh modified into the standard version?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.88459594454616,1.929354954174553e-05,1.0132586348333972e-05,-13.4375,-12.0,-14.1875
+ What is the meaning ofsamyak jnanawithin the Jaina traditions?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,139.06549802049994,9.439748426123136e-06,4.957567078430966e-06,-11.75,-6.6875,-11.5
+Who was the first significant anchorite hermit?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,130.9596459614113,1.1338081263450456e-05,5.954533517938884e-06,-13.0625,-9.6875,-13.125
+What has been a central focus of religious traditions in China and Korea?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,137.8598740557209,1.9254290040217337e-05,1.0111968043321e-05,-12.5625,-4.875,-12.5
+Krishna and Rama are incarnations of which Hindu god?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.64254003297538,9.813421131127376e-06,5.153812509645431e-06,-13.3125,-10.75,-13.4375
+" Ghosa, Apala and Lopamurda, all named in the early Vedas, are which of the following?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,143.35126103833318,1.8973274930243755e-05,9.964384527865603e-06,-10.75,-8.1875,-11.875
+When did the first Jaina temples appear?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.2486150311306,1.7682486250964607e-05,9.286488129280762e-06,-13.0,-7.65625,-14.0
+" Which Hindu god or goddess is speech incarnate, the power of the word, and the mother of the Vedas?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,142.96165795531124,9.924529766416196e-06,5.212164542725897e-06,-12.625,-10.5,-12.4375
+ What interior discipline must be adopted to achieve spiritual liberation within Sikhism?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,139.05094796791673,1.8356924436753463e-05,9.640689575693416e-06,-12.875,-5.0625,-12.5
+" Guru Nanak used what term to denote the ""divine word"" as part of divine revelation?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,141.3529950659722,1.856764050832405e-05,9.751353442161506e-06,-13.25,-7.65625,-13.4375
+What is the English title for the divination text also known as the Yijing?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.8210259610787,1.7977307346584565e-05,9.441322272278964e-06,-12.5,-8.5625,-12.375
+What is the most important festival for Sikhs?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,131.33702205959707,9.442557221610998e-06,4.9590422016455166e-06,-13.3125,-8.375,-13.5625
+ What term refers the divine order as an ell-embracing higher principle in Sikhism?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,139.78707906790078,1.8567149081476914e-05,9.751095354610176e-06,-12.3125,-6.375,-12.3125
+ Self-sacrifice is an important theme for which Buddhist thinker?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,137.720488011837,1.930556407410758e-05,1.0138896140439446e-05,-13.25,-8.75,-12.75
+How many Jinas have appeared during our age?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,131.63300300948322,9.747456292237555e-06,5.119169095556611e-06,-12.0625,-7.625,-13.0
+ The classic text Daodejing is known by what title in English?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.17438599653542,1.871277640261987e-05,9.82757591112826e-06,-13.1875,-6.6875,-12.9375
+" The mudras, which are an important feature of Buddhist art, are also known as what?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,139.9303120560944,1.911394391076321e-05,1.0038261063055262e-05,-11.9375,-9.125,-12.375
+" What is the term used to describe the ""pure"" as an order of loyal Sikhs bound together?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,141.76213601604104,1.0076725689409094e-05,5.292094797564387e-06,-12.3125,-8.25,-12.9375
+ Who is the eighth-century CE female poet worshipped throughout many South Indian temples dedicated to Vishnu?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,141.30285300780088,1.8489956615710262e-05,9.710555415438917e-06,-12.8125,-10.125,-12.875
+ Which Confucian philosopher is described as a mystic due to his focus on qi (or ch'i)?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,141.7102849809453,1.9279689089088392e-05,1.0125307115808196e-05,-12.5,-7.8125,-12.4375
+ Which Egyptian gods did Akhenaten make a determined effort to eliminate?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,140.10197296738625,9.336168996083166e-06,4.903169233362245e-06,-13.5,-12.8125,-14.3125
+"Zhuangzi describes a state as ziran, which means which of the following?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,139.53865296207368,9.9082851881295e-06,5.2036332151023795e-06,-12.6875,-7.28125,-13.0
+ The Continental Reformation started in what year?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.00054701883346,1.8665165932053865e-05,9.802571844196722e-06,-12.8125,-9.625,-13.625
+"What is the term for commentary on the Qur'an, which means ""unveiling""?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,139.52101301401854,1.131123933698075e-05,5.9404366749959275e-06,-11.75,-8.1875,-12.1875
+When was the current Dalai Lama born?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,131.78327796049416,9.826853035136557e-06,5.160866676992906e-06,-13.375,-11.9375,-14.0625
+ What is a central component of tantric Buddhism?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.55772495176643,1.8511839625173776e-05,9.7220479343494e-06,-12.125,-8.625,-11.9375
+ Which early battle led to the conversion of Mecca?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,133.02205107174814,9.903508642356009e-06,5.201124668792467e-06,-13.25,-10.6875,-13.75
+What is the name of the Hindu community associated with environmental activism?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,134.0847089886665,1.771832723460043e-05,9.305311097067628e-06,-12.3125,-7.875,-12.875
+ Where is the key to liberation found within Sikhism?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.45057605672628,1.8542856949133046e-05,9.738337612546014e-06,-12.875,-5.875,-12.875
+ Which leader is known for spreading the dharma of non-violence?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.01671809051186,1.0044303853515985e-05,5.2750674977893736e-06,-13.125,-8.75,-13.125
+ Which is the main form of Buddhism in Sri Lanka?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.38865393213928,1.726025214151411e-05,9.06473921967986e-06,-13.375,-9.375,-13.625
+Which pope promoted the cults of St. Peter and St. Paul to bolster authority in Rome?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,140.07391198538244,1.9785870434697872e-05,1.039114343489439e-05,-13.5,-11.3125,-12.6875
+Pure Land Buddhism belongs to which school?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,131.04069896508008,9.492951282788488e-06,4.9855081546944235e-06,-12.9375,-8.75,-13.0
+ Who is associated with the stigmata and preaching to birds?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,137.9631580784917,1.873144984327127e-05,9.837382828689276e-06,-12.375,-9.625,-12.1875
+ With which branch of Islam are the Isma'ilis are associated?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,137.78169103898108,1.9192356543726308e-05,1.007944180963366e-05,-13.375,-8.625,-13.4375
+"What does the word ""Islam"" mean in Arabic?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.52493098843843,9.917311879586305e-06,5.208373852920445e-06,-12.9375,-8.875,-12.8125
+What is another name for Enuma Elish?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,131.75931200385094,1.8673960706240555e-05,9.807190683703768e-06,-11.6875,-9.625,-11.5
+ Mani referred to God by which of the following names?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,133.5259850602597,1.0887466273406391e-05,5.717879537467732e-06,-12.1875,-9.0,-12.0
+ When was the major shift by Greek philosophers who rejected the anthropomorphic view of the divine?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,140.41442004963756,9.6999691871838e-06,5.094229817724505e-06,-12.0,-9.3125,-13.0
+" Which Hindu festival involves decorating the house with lights, setting off firecrackers and wearing new clothes?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,141.55962399672717,1.914598037545609e-05,1.0055085973582551e-05,-12.625,-11.0625,-13.3125
+What does the term anatman mean?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,131.3973180949688,1.0953797552223228e-05,5.752715398476063e-06,-10.5,-6.65625,-10.4375
+ Who declared Muhammad a prophet?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,130.25083299726248,1.0414536309340944e-05,5.469506178940042e-06,-13.3125,-9.75,-13.5625
+" After the Bar Kochba revolt, where were the two main centres for Jewish development?",world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.76849005464464,1.891320782104397e-05,9.932838483455234e-06,-13.5625,-11.75,-14.3125
+Which monk developed Pure Land Buddhism as we know it today?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,132.38744402769953,1.1077932312360955e-05,5.817908491806065e-06,-13.0,-9.8125,-13.5
+What is the communal meal offered at the place of worship called in Sikhism?,world_religions,specialist,Qwen/Qwen3-Reranker-4B,138.28737998846918,1.7809638130639183e-05,9.3532657534489e-06,-12.625,-6.4375,-12.5625
+Do you know the closest ATM?,general,banking77,Qwen/Qwen3-Reranker-4B,130.39116701111195,1.912861607200611e-05,1.0045966588696428e-05,-10.25,-12.75,-10.875
+What are the rules for transferring to a beneficiary?,general,banking77,Qwen/Qwen3-Reranker-4B,131.5126409754157,1.1350711278539788e-05,5.961166549262736e-06,-12.25,-10.875,-11.625
+I want to know where the funds come from.,general,banking77,Qwen/Qwen3-Reranker-4B,131.88175100367516,1.743403925516182e-05,9.15600873602554e-06,-9.375,-9.0625,-9.8125
+what are some of your hobbies,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.54670207202437,1.8883931127602893e-05,9.917462949595238e-06,-8.625,-9.3125,-8.5
+Do you accept other currencies besides US Dollars?,general,banking77,Qwen/Qwen3-Reranker-4B,131.28197006881237,9.078370046763234e-06,4.767778381159146e-06,-12.625,-12.8125,-12.0
+There's a refund missing from my statement,general,banking77,Qwen/Qwen3-Reranker-4B,131.72778696753085,1.729544903324512e-05,9.083223923279232e-06,-12.125,-13.0625,-11.5
+How do I use the app if I don't have my phone with me?,general,banking77,Qwen/Qwen3-Reranker-4B,138.93325894605368,1.929657423692041e-05,1.0134174857746522e-05,-11.3125,-12.8125,-11.5
+i need to update my address,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.56090590544045,9.166072392315788e-06,4.8138378989960595e-06,-10.9375,-11.4375,-10.375
+find my current location,general,clinc_oos,Qwen/Qwen3-Reranker-4B,129.82294894754887,1.717450092677056e-05,9.019704396720509e-06,-11.3125,-12.75,-11.9375
+"I sent out money, but was charged extra for transferring. Why?",general,banking77,Qwen/Qwen3-Reranker-4B,137.27724400814623,1.1066593962889835e-05,5.811953817430951e-06,-11.75,-12.5625,-12.125
+The app reverted what I topped up.,general,banking77,Qwen/Qwen3-Reranker-4B,130.9412019327283,9.594194051699978e-06,5.038678832071028e-06,-12.0625,-12.125,-9.25
+do i have a meeting with paul today,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.45733496639878,1.9435901213223777e-05,1.0207346599160757e-05,-10.625,-9.125,-9.875
+I would like to make a transfer. How much does it cost?,general,banking77,Qwen/Qwen3-Reranker-4B,137.69822602625936,1.0678136868849664e-05,5.607943920783037e-06,-11.4375,-13.25,-12.4375
+i would like to change the name on my first bankcard account,general,clinc_oos,Qwen/Qwen3-Reranker-4B,137.61685497593135,1.7844298995064317e-05,9.371468946228407e-06,-12.1875,-12.375,-12.1875
+I wasn't applied the correct exchange rate for an item I bought,general,banking77,Qwen/Qwen3-Reranker-4B,137.56744901183993,1.9374268184515347e-05,1.0174978165144316e-05,-10.375,-11.0625,-10.625
+How many days does it take until funds are in my account?,general,banking77,Qwen/Qwen3-Reranker-4B,133.43254500068724,1.0660377921526548e-05,5.5986172768276304e-06,-12.5625,-13.375,-13.0
+what is the top up limit,general,banking77,Qwen/Qwen3-Reranker-4B,131.23637600801885,1.7469008436278577e-05,9.174373850564035e-06,-10.25,-11.375,-9.625
+I purchased an item and the exchange rate I was given was incorrect.,general,banking77,Qwen/Qwen3-Reranker-4B,137.95882498379797,1.9447691326491406e-05,1.0213538530846888e-05,-11.8125,-12.3125,-12.1875
+tell me my car's tire pressure,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.1813839711249,1.0857038916862322e-05,5.7018996983577985e-06,-12.6875,-14.125,-13.125
+"There is an incoming payment into my account, but it is deactivated. Will they still be processed?",general,banking77,Qwen/Qwen3-Reranker-4B,139.70221998170018,1.7924017798907205e-05,9.413335667630626e-06,-12.625,-13.0625,-12.5625
+do they serve good tacos at the buffet,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.62212201859802,1.943880312478205e-05,1.0208870625073169e-05,-12.25,-13.0,-12.9375
+how can i get a visa card,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.0110209742561,1.0666185765503128e-05,5.601667440326141e-06,-12.1875,-12.5625,-12.5625
+How do I do an international transfer?,general,banking77,Qwen/Qwen3-Reranker-4B,131.39178894925865,1.781834503617255e-05,9.357838446097042e-06,-12.4375,-12.375,-11.8125
+How long will it take for the card to arrive?,general,banking77,Qwen/Qwen3-Reranker-4B,133.18759005051106,1.0761071259440811e-05,5.651499404032631e-06,-11.875,-12.875,-11.9375
+how many ppm of particulate is in my local water,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.20879102684555,9.490455636779194e-06,4.984197491323186e-06,-11.4375,-13.5,-13.0625
+can you help me understand why my card got declined,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.37097207456827,1.7799411543138743e-05,9.34789495422514e-06,-12.25,-12.625,-11.5
+How do I unblock my PIN?,general,banking77,Qwen/Qwen3-Reranker-4B,131.70096091926098,1.0675558486328283e-05,5.606589805850007e-06,-12.5,-12.875,-11.1875
+Why is my transfer not done yet?,general,banking77,Qwen/Qwen3-Reranker-4B,131.75263407174498,1.7771424409319947e-05,9.333196671287153e-06,-9.75,-11.875,-8.375
+Will it automatically top-up money if there isn't a lot left?,general,banking77,Qwen/Qwen3-Reranker-4B,137.82891910523176,1.9202819534873405e-05,1.0084936763325378e-05,-10.875,-11.875,-10.5
+What is the process for using my credit card to transfer money?,general,banking77,Qwen/Qwen3-Reranker-4B,132.8299919841811,1.0579003228119305e-05,5.555880915343245e-06,-12.5625,-12.9375,-12.3125
+is the movie avatar culturally insensitive,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.00355409551412,1.7877934373394105e-05,9.389133574219666e-06,-11.5625,-9.625,-12.375
+How can I fix a problem where my virtual card is rejected?,general,banking77,Qwen/Qwen3-Reranker-4B,134.55969002097845,1.0610640621768612e-05,5.572496241740971e-06,-12.375,-13.4375,-10.875
+don't call me bill anymore - call me bob,general,clinc_oos,Qwen/Qwen3-Reranker-4B,134.22036601696163,1.1210849517558076e-05,5.887713949631612e-06,-12.625,-11.875,-11.5625
+what's the minimum payment,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.76947901956737,1.6897655359265212e-05,8.874310641579161e-06,-11.5,-11.75,-11.5625
+Why was I charged multiple times for the same thing?,general,banking77,Qwen/Qwen3-Reranker-4B,132.90843600407243,1.0816730318878589e-05,5.680730428869393e-06,-12.5,-12.9375,-11.1875
+i want to hear cool bee facts,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.35327403526753,1.7829675007269286e-05,9.363788720318305e-06,-9.8125,-11.25,-11.125
+i would like help moving money from one account to another,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.22238193359226,1.7738028401190903e-05,9.315657755738088e-06,-11.375,-11.25,-10.6875
+what time do i need to arrive to make it on time,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.66431009490043,1.0660065028714194e-05,5.59845295177927e-06,-10.5625,-11.375,-11.4375
+tell me what this song is called,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.4778100932017,1.7659303304589508e-05,9.274312909503953e-06,-11.25,-11.0625,-10.875
+what are people saying about chick-fil-a's chicken nuggets,general,clinc_oos,Qwen/Qwen3-Reranker-4B,138.0886570550501,1.7377009536342913e-05,9.126057868296886e-06,-12.5,-12.8125,-12.5625
+are you computer or human,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.09807600267231,1.0626031312011702e-05,5.580579124442667e-06,-10.75,-10.75,-6.9375
+is laundry on my todo list,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.30248803645372,1.7485352967545192e-05,9.182957671495864e-06,-10.0,-10.0,-10.0
+I am still waiting for my card after 1 week.  Is this ok?,general,banking77,Qwen/Qwen3-Reranker-4B,138.76466907095164,1.7665806963117897e-05,9.277728500890065e-06,-10.6875,-11.9375,-11.5
+what transactions did i make on electronics this morning after 6am,general,clinc_oos,Qwen/Qwen3-Reranker-4B,137.8236140590161,1.102362782359062e-05,5.7893888603926386e-06,-10.5,-11.75,-9.6875
+why does us bank have a hold on my account,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.31664500199258,1.79094319690265e-05,9.40567548149418e-06,-12.25,-12.5,-11.75
+how old are you turning,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.04337791446596,8.824438883434094e-06,4.634418812802035e-06,-10.0625,-10.1875,-11.1875
+I am seeing in the App a some cash withdrawal that its not mine,general,banking77,Qwen/Qwen3-Reranker-4B,138.4916399838403,1.139445432448566e-05,5.984139522133974e-06,-11.125,-12.1875,-10.75
+Why hasn't my transfer been made?,general,banking77,Qwen/Qwen3-Reranker-4B,131.6306620137766,1.691553198707868e-05,8.88369908897367e-06,-11.5625,-12.625,-11.0
+diy oil change and oil type,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.0349019477144,8.858612705702623e-06,4.6523662207802186e-06,-12.3125,-13.375,-13.125
+How can I speed up a transfer?  Mine is pending.,general,banking77,Qwen/Qwen3-Reranker-4B,132.63004296459258,1.145810962401364e-05,6.0175700123399345e-06,-10.4375,-12.25,-8.1875
+"If I feel someone has my card information, can I get a new card?",general,banking77,Qwen/Qwen3-Reranker-4B,138.66621803026646,1.763267623185183e-05,9.260328903443192e-06,-13.125,-13.125,-12.375
+please verify my reservation for john at bardenay,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.79208803921938,9.09013548376636e-06,4.773957353364569e-06,-11.5625,-11.0,-10.625
+Why did I only get $20 when I tried to get $100,general,banking77,Qwen/Qwen3-Reranker-4B,138.4431750047952,1.1397246372179398e-05,5.985605849741921e-06,-10.9375,-11.4375,-11.4375
+how long should an essay be,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.9817610308528,1.7292652168845318e-05,9.081755066033328e-06,-11.3125,-9.0625,-11.0625
+How long does a UK transfer take?,general,banking77,Qwen/Qwen3-Reranker-4B,131.44279399421066,8.338504578923878e-06,4.3792158347585874e-06,-12.9375,-13.0,-13.4375
+How do I locate my card?,general,banking77,Qwen/Qwen3-Reranker-4B,131.50529307313263,1.1358086285134794e-05,5.965039755227025e-06,-11.0,-12.3125,-11.1875
+i need to know the the carry-on restrictions for american airlines,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.85237706825137,1.7669902979754876e-05,9.279879646908323e-06,-12.5,-13.0625,-12.5625
+"my check engine light is on, i need someone to look at it",general,clinc_oos,Qwen/Qwen3-Reranker-4B,138.82672099862248,1.081109419752424e-05,5.67777045065547e-06,-11.375,-13.0625,-11.375
+The balance on my account wasn't updated after I made a depost.,general,banking77,Qwen/Qwen3-Reranker-4B,138.9411500422284,1.1621498192337931e-05,6.103378420652811e-06,-11.3125,-12.3125,-10.5
+what's your home country,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.95268397592008,1.7568444233187486e-05,9.226595542385573e-06,-9.75,-9.625,-10.625
+I had a duplicate card and got charged twice. How do I resolve this?,general,banking77,Qwen/Qwen3-Reranker-4B,138.81552394013852,1.0786333835572507e-05,5.664766803765292e-06,-12.625,-13.0,-11.3125
+set a timer for 10 minutes,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.98746792133898,1.1505508942702414e-05,6.042463186528568e-06,-11.625,-12.125,-11.0
+find travel alerts for haiti,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.03134399373084,1.7537444235750377e-05,9.21031496373126e-06,-12.1875,-13.0625,-12.8125
+"I want to add money but don't know what currencies you accept, can you tell me?",general,banking77,Qwen/Qwen3-Reranker-4B,140.41385694872588,1.1017945257971172e-05,5.786404490580599e-06,-11.4375,-12.0625,-11.0625
+Help!  I can't find my card.,general,banking77,Qwen/Qwen3-Reranker-4B,131.96278898976743,1.9425401875810405e-05,1.0201832557137427e-05,-11.375,-12.375,-10.125
+my capital one visa was taken without permission,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.67854794301093,8.814160839552831e-06,4.6290209897159595e-06,-12.5625,-12.8125,-12.0
+what is the weather doing now,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.8011309010908,1.148113578752774e-05,6.0296628928944995e-06,-7.84375,-11.125,-10.5625
+"When I tried to pay for my bus ride, the contactless payment wouldn't work. How can I prevent this in the future?",general,banking77,Qwen/Qwen3-Reranker-4B,143.1981719797477,1.95126468263071e-05,1.024765186024082e-05,-11.625,-12.3125,-11.875
+is my visa bill over my limit this month,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.64021400734782,9.021047131185789e-06,4.737673532356074e-06,-11.75,-12.4375,-12.0
+I understand that this is extremely late. After going over my transactions for the last couple of months I noticed a large charge that I'm sure I did not make. Is there anyway I can still dispute this?,general,banking77,Qwen/Qwen3-Reranker-4B,156.74103097990155,1.185751234834137e-05,6.227328335101437e-06,-12.75,-12.75,-12.6875
+can you text mary and tell her she is amazing,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.26779201067984,1.9251030016834147e-05,1.0110255944240434e-05,-10.4375,-11.3125,-11.0
+i need to understand how many points have i earned with my credit card,general,clinc_oos,Qwen/Qwen3-Reranker-4B,138.87449097819626,1.7443540936377955e-05,9.16099882896683e-06,-12.75,-12.8125,-12.125
+I need my card quickly,general,banking77,Qwen/Qwen3-Reranker-4B,130.941714043729,1.0789141958792575e-05,5.666241573918512e-06,-11.25,-11.75,-10.0625
+Has someone accessed my card there are payments I did not make that are showing up on the app.,general,banking77,Qwen/Qwen3-Reranker-4B,140.95969393383712,1.8951808145373228e-05,9.953110601786457e-06,-12.5625,-12.375,-12.25
+i need to confirm my reservation for red lobster for frank,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.8459420474246,8.99648221297858e-06,4.724772528611615e-06,-12.1875,-12.75,-11.6875
+"Hi, I'm buying a flat and I'm trying to get my mortgage to go though. Every time I check I simply get an error message. Is there any way you can help me get this money transferred over. Thanks!",general,banking77,Qwen/Qwen3-Reranker-4B,158.904030919075,1.1240666813436969e-05,5.9033733970804275e-06,-10.4375,-10.6875,-9.5
+read my todo list,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.72441099211574,1.14679633971132e-05,6.022745016896758e-06,-10.75,-10.0,-8.8125
+what ingredients are needed to make lasgana,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.32894195243716,1.767236509731679e-05,9.281172701809323e-06,-12.6875,-12.75,-12.9375
+give me the date that i last got my car checked,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.76208394765854,9.23118180803581e-06,4.848032061943383e-06,-11.0,-12.375,-11.5
+Tell me how to go about activating my new card?,general,banking77,Qwen/Qwen3-Reranker-4B,132.9139379085973,1.8962734067224513e-05,9.95884867742436e-06,-12.75,-12.625,-11.9375
+Where do my funds come from?,general,banking77,Qwen/Qwen3-Reranker-4B,130.06801099982113,1.732384460849737e-05,9.098136711490136e-06,-10.5,-10.5,-11.0
+Why did I have to pay extra because I paid with card?,general,banking77,Qwen/Qwen3-Reranker-4B,133.20839905645698,1.1216474822946245e-05,5.89066824751433e-06,-12.1875,-12.5625,-12.125
+where do i report that my card was lost,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.61545002367347,1.888734044947285e-05,9.919253457254045e-06,-11.125,-12.0625,-11.875
+what do i do if my car battery died,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.99379504658282,9.260142518206088e-06,4.8632416477113055e-06,-11.125,-13.0625,-12.0
+how do i get that tax form from my employer,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.39380898792297,1.117618168304177e-05,5.8695070962993395e-06,-12.5,-12.9375,-12.375
+in 15 minutes the timer should go off,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.00764008797705,1.9306714313174766e-05,1.0139500222992525e-05,-9.75,-10.6875,-9.625
+when will i get to orlando,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.9078859630972,9.431950777554626e-06,4.953471909355592e-06,-11.375,-12.4375,-12.0
+"""which is the best way to improve the credit score",general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.99906202498823,1.9587289101848093e-05,1.0286852490508716e-05,-12.1875,-12.5625,-12.125
+what's on my list of things to remember,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.56644604168832,9.138400044593488e-06,4.79930493542044e-06,-8.125,-8.125,-7.375
+what name do you have for me,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.12760498188436,1.0998938164870352e-05,5.776422345426732e-06,-10.1875,-9.375,-9.75
+Can I change the amount I made on a payment that I made to the payment is correct.,general,banking77,Qwen/Qwen3-Reranker-4B,139.5927380071953,1.927929931811248e-05,1.0125102415886251e-05,-11.625,-11.3125,-11.125
+wake me up with an alarm at 6am,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.52305099740624,9.302590514459474e-06,4.885534486383583e-06,-10.375,-10.625,-10.125
+where should i go for food tonight,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.2147439457476,1.1515775423246584e-05,6.0478549367814355e-06,-10.5625,-11.0625,-11.5625
+They declined my card payment.,general,banking77,Qwen/Qwen3-Reranker-4B,131.4868750050664,1.936227386899192e-05,1.016867899051796e-05,-12.8125,-12.375,-12.3125
+what are the reviews like for l'auberge aubergine,general,clinc_oos,Qwen/Qwen3-Reranker-4B,139.0769479330629,9.021440727910446e-06,4.737880241483319e-06,-11.8125,-11.75,-11.5
+what's the number of vacation days i have left,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.27622006181628,1.1469039677785424e-05,6.023310257979864e-06,-11.25,-11.75,-11.875
+I am experiencing difficulty providing my identity.,general,banking77,Qwen/Qwen3-Reranker-4B,131.27468596212566,1.950559256025733e-05,1.0243947100795415e-05,-10.0,-8.5,-9.75
+save my text on my laptop hard drive,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.72469090204686,9.384072726853487e-06,4.928327314688771e-06,-12.375,-13.25,-9.875
+"Something went wrong, I was charged an extra pound?",general,banking77,Qwen/Qwen3-Reranker-4B,131.8932840367779,1.9076955661570527e-05,1.0018835574342884e-05,-12.375,-12.75,-12.25
+the car you are driving uses what kind of gas,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.66946491785347,9.205450817308808e-06,4.834518660234988e-06,-11.3125,-13.1875,-12.25
+"When considering currency holdings and exchanges, what fiat currencies are supported?",general,banking77,Qwen/Qwen3-Reranker-4B,133.75217805150896,9.518425862914404e-06,4.998886894685278e-06,-13.0625,-13.5625,-12.375
+can you let me know what company were you designed by,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.71619407553226,1.8790522651496167e-05,9.868406686113287e-06,-8.875,-10.5,-6.5
+what is the expiration month of my card,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.4384019933641,9.079869028979363e-06,4.7685656166390755e-06,-11.25,-12.75,-12.25
+Are there any fees for adding money with an international card?,general,banking77,Qwen/Qwen3-Reranker-4B,133.14593699760735,1.1273747508314808e-05,5.920746716417402e-06,-13.3125,-13.0625,-13.6875
+Will I get charged for topping off my card?,general,banking77,Qwen/Qwen3-Reranker-4B,131.6166699398309,1.953083621451454e-05,1.0257204563138623e-05,-12.875,-13.4375,-13.0625
+Can you tell me if my pop-up went through?,general,banking77,Qwen/Qwen3-Reranker-4B,133.0944539513439,9.50373140674865e-06,4.991169660196679e-06,-10.75,-11.625,-10.125
+"going to work, will there be traffic",general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.8475470179692,1.911791264531948e-05,1.0040345363069096e-05,-10.625,-11.3125,-10.4375
+what's the french word you use for potato,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.5096919424832,9.40180482006392e-06,4.937639855401299e-06,-12.875,-12.75,-12.9375
+How long will it take to arrive?,general,banking77,Qwen/Qwen3-Reranker-4B,131.18520402349532,1.1472441399939389e-05,6.025096774419855e-06,-9.25,-11.3125,-10.9375
+can you please revert to factory settings at this time,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.74025602731854,1.9080916783670993e-05,1.0020915876448808e-05,-11.25,-11.1875,-9.75
+slow down your voice,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.02729404252025,9.03244837154038e-06,4.743661235765556e-06,-11.625,-11.25,-11.375
+How do I link one your card if I have one already?,general,banking77,Qwen/Qwen3-Reranker-4B,133.22886393871158,1.9315503395109235e-05,1.0144116073043665e-05,-12.125,-12.75,-11.5
+can you teach me how to change my oil in my car,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.45482607837766,1.8903175245828935e-05,9.927569575605285e-06,-11.8125,-12.375,-11.3125
+"When I submit a transfer, it is being declined.  The information I put in has been reviewed.",general,banking77,Qwen/Qwen3-Reranker-4B,140.81569900736213,9.76211469888924e-06,5.1268673975628926e-06,-10.375,-11.125,-10.375
+I made a transaction this morning and would like to revert it.,general,banking77,Qwen/Qwen3-Reranker-4B,134.20841202605516,1.8956548560929848e-05,9.95560017322955e-06,-12.25,-12.1875,-11.8125
+how's my credit score,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.5403159931302,9.259013676137656e-06,4.862648802433228e-06,-11.625,-12.75,-12.0625
+find directions to the sunshine car wash from my house,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.6646130764857,1.0008334050265466e-05,5.2561768765189976e-06,-11.4375,-12.9375,-11.625
+I don't recognise a cash withdrawal,general,banking77,Qwen/Qwen3-Reranker-4B,131.29454699810594,1.915574079836696e-05,1.0060211952486048e-05,-11.1875,-11.625,-10.375
+The exchange rates are?,general,banking77,Qwen/Qwen3-Reranker-4B,130.38879306986928,9.36612684453858e-06,4.918902496214503e-06,-10.75,-12.0,-11.375
+Can I link an existing card?,general,banking77,Qwen/Qwen3-Reranker-4B,130.74559799861163,1.940283208565208e-05,1.0189979354742126e-05,-11.6875,-12.5,-11.375
+what's the weather like today,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.09042902942747,1.0528398934697009e-05,5.529304552524469e-06,-8.875,-11.5,-11.375
+Can I change my information?,general,banking77,Qwen/Qwen3-Reranker-4B,130.44183899182826,9.690422822856287e-06,5.089216258108431e-06,-11.1875,-10.625,-9.875
+I couldn't get cash at the atm,general,banking77,Qwen/Qwen3-Reranker-4B,131.7280660150573,1.8797805685564356e-05,9.87223158994445e-06,-11.0,-12.4375,-11.875
+Is there an age minimum?,general,banking77,Qwen/Qwen3-Reranker-4B,130.48794295173138,9.415175763922978e-06,4.944662007696707e-06,-10.125,-9.5,-11.0
+how to get the right medicine,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.49278093967587,1.9481058436503912e-05,1.0231062269683636e-05,-10.625,-10.0,-10.25
+"There are transactions I didn't make, someone else must have used my card.",general,banking77,Qwen/Qwen3-Reranker-4B,138.53065390139818,1.936805957122173e-05,1.0171717525613367e-05,-12.9375,-12.75,-12.75
+can i call you arnold instead,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.12539402209222,9.415672086076491e-06,4.944922666165474e-06,-11.5,-11.625,-10.375
+when should you use a dry cleaner,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.21784501709044,1.9149597331263868e-05,1.0056985526432638e-05,-10.625,-12.0625,-11.1875
+My top-up has been cancelled.,general,banking77,Qwen/Qwen3-Reranker-4B,130.7731120614335,1.0173859173866208e-05,5.343107360930577e-06,-11.875,-12.8125,-10.75
+I transferred money but the recipient says it has not arrived. Why would this be?,general,banking77,Qwen/Qwen3-Reranker-4B,138.84136197157204,9.763901079224565e-06,5.127805568787627e-06,-12.5,-13.1875,-12.9375
+can you help me pick some fun things to do in london during my trip,general,clinc_oos,Qwen/Qwen3-Reranker-4B,138.8346269959584,1.8745862865401225e-05,9.844952259651513e-06,-12.8125,-12.875,-12.5
+what are the nutrition facts for peanut butter,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.21694603655487,1.8528211017519725e-05,9.730645862180906e-06,-12.5,-13.625,-13.1875
+"I am traveling to Germany, Will I be able to use my card there?",general,banking77,Qwen/Qwen3-Reranker-4B,139.11174004897475,9.755512444951236e-06,5.1234000258398166e-06,-13.0,-13.0,-13.3125
+please give me my current credit score,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.72361999750137,1.7076703753816924e-05,8.968343277428875e-06,-13.1875,-13.3125,-13.0625
+I topped up but the app reverted it,general,banking77,Qwen/Qwen3-Reranker-4B,131.65210094302893,1.8758554432313224e-05,9.85161761676151e-06,-12.0625,-12.75,-10.3125
+I attempted to top up but the app denied it.,general,banking77,Qwen/Qwen3-Reranker-4B,132.18269497156143,9.835930910254836e-06,5.165634195447577e-06,-11.75,-12.375,-10.6875
+How can I fix a problem where contactless isn't working?,general,banking77,Qwen/Qwen3-Reranker-4B,133.23400600347668,1.930404482656384e-05,1.0138098262014658e-05,-12.375,-13.6875,-11.75
+What type of ATMs accept this card?,general,banking77,Qwen/Qwen3-Reranker-4B,131.63723004981875,9.195562873317437e-06,4.829325709809415e-06,-12.6875,-13.5625,-12.875
+"Can you help me with a weird charge?  It's a pound charge that never goes away from the statement view on the app I'm using.  It's not described as anything but ""Pending"", and that status has never changed during the last two days.",general,banking77,Qwen/Qwen3-Reranker-4B,170.89555703569204,1.837769593244359e-05,9.651598349801407e-06,-11.375,-12.6875,-11.0
+please read me the last text message i received,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.6861870000139,1.800210272228167e-05,9.454344307687282e-06,-11.5,-11.25,-10.25
+how much of a refund will i get this year,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.17490806709975,1.8846566909716533e-05,9.897840009645206e-06,-12.0,-12.5625,-12.875
+what films are in the running for best song at this year's oscars,general,clinc_oos,Qwen/Qwen3-Reranker-4B,137.93752598576248,9.956153239232268e-06,5.228772558180106e-06,-12.1875,-12.75,-12.9375
+places i can use the card,general,banking77,Qwen/Qwen3-Reranker-4B,130.2866080077365,1.7421073897291167e-05,9.149199589379708e-06,-11.5,-11.9375,-11.125
+what day did i last take my car in,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.72525400295854,1.8937075585295088e-05,9.94537335588519e-06,-9.625,-11.1875,-10.9375
+How can I top up with Google Pay?,general,banking77,Qwen/Qwen3-Reranker-4B,131.6029679728672,9.716137093718212e-06,5.102720878879044e-06,-13.6875,-13.8125,-13.5625
+When will a transfer reach my account?,general,banking77,Qwen/Qwen3-Reranker-4B,131.23924296814948,1.907232349412924e-05,1.001640285264692e-05,-12.0,-13.1875,-12.0625
+i need to know when i get paid next,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.34422793518752,1.0815304329312577e-05,5.679981527667924e-06,-11.25,-10.75,-10.8125
+how soon should i get my tires changed,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.49686995893717,1.8099023508882928e-05,9.505245166395795e-06,-11.9375,-13.0,-13.1875
+what is the cheapest new car for this year,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.9236820563674,1.9019056181460853e-05,9.988427925379864e-06,-11.6875,-12.75,-12.625
+there is no way in heck that is true,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.13855994399637,9.534628073053912e-06,5.0073959714062866e-06,-10.1875,-9.5,-9.625
+Why is it important to verify a top-up card?,general,banking77,Qwen/Qwen3-Reranker-4B,132.98128300812095,1.924897275887988e-05,1.0109175513507708e-05,-12.375,-12.3125,-11.3125
+tell me my apr rate,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.92758995480835,1.0558425299348612e-05,5.545073798711095e-06,-12.3125,-13.0,-12.5
+What is the base amount for cross-currency exchanges?,general,banking77,Qwen/Qwen3-Reranker-4B,133.9620070066303,1.7725629645904545e-05,9.309146177435487e-06,-12.75,-13.3125,-12.5
+"I see my top-up was canceled, but why?",general,banking77,Qwen/Qwen3-Reranker-4B,132.7819749712944,1.9050811504394555e-05,1.00051051858778e-05,-11.125,-12.6875,-10.75
+I checked my account today and it said I was out of money. How do I transfer money into my account?,general,banking77,Qwen/Qwen3-Reranker-4B,142.57408794946969,9.742999697855833e-06,5.11682858131933e-06,-12.875,-13.5625,-13.0
+"I noticed an extra $1 charge on my statement, can you tell me why that is?",general,banking77,Qwen/Qwen3-Reranker-4B,141.16838201880455,1.7339492439275017e-05,9.106354639258976e-06,-12.25,-12.75,-12.75
+How do I link a card that I already have?,general,banking77,Qwen/Qwen3-Reranker-4B,134.26321500446647,1.8748661599777425e-05,9.846422098971214e-06,-11.875,-12.4375,-11.25
+how much farther is orlando from my location,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.94138805940747,1.071793556898376e-05,5.628845402118679e-06,-12.3125,-13.4375,-13.0
+HOw do I get my card back after the ATM has pulled it in?,general,banking77,Qwen/Qwen3-Reranker-4B,139.02576197870076,1.798408826659062e-05,9.444883475848848e-06,-12.1875,-13.1875,-12.3125
+can you tell me the current time in jamaica,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.41260999348015,1.9268181559870673e-05,1.011926359161322e-05,-12.0,-13.3125,-12.875
+How do I make an exchange from one currency to another?,general,banking77,Qwen/Qwen3-Reranker-4B,132.68659601453692,1.0781977350559496e-05,5.662478864966805e-06,-11.75,-12.5625,-10.9375
+I lost my phone!,general,banking77,Qwen/Qwen3-Reranker-4B,130.12060103937984,1.7731804176246424e-05,9.312388917281228e-06,-10.25,-12.0,-10.125
+when do i get my next paycheck,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.84860797971487,1.8640498225638152e-05,9.789616858140587e-06,-11.8125,-12.25,-12.625
+play the next song please,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.50301698967814,9.462766335937428e-06,4.969655624307082e-06,-11.375,-11.25,-10.25
+help me to transfer my 401k,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.9024870172143,1.776825340821589e-05,9.33153132492634e-06,-12.25,-12.6875,-11.3125
+does tofu last long in the freezer before it goes bad,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.40809901617467,1.0851865569046217e-05,5.6991827595519184e-06,-11.8125,-12.5625,-12.6875
+How do I know when my card will arrive?,general,banking77,Qwen/Qwen3-Reranker-4B,131.46375096403062,1.7950519532086706e-05,9.427253847860488e-06,-12.0625,-12.5,-12.1875
+How do I get my salary through this account?,general,banking77,Qwen/Qwen3-Reranker-4B,131.55725901015103,1.9500941210975897e-05,1.0241504305180324e-05,-12.125,-12.375,-11.875
+"Hi, I have been overcharged for my payment last Saturday. I guess exchange rate was wrong.",general,banking77,Qwen/Qwen3-Reranker-4B,140.64487803261727,1.0976808077486216e-05,5.764800066134987e-06,-10.25,-11.5,-11.1875
+how do i find the interest rate for my checking account,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.65731104183942,1.738006645344431e-05,9.127663300020211e-06,-12.3125,-12.9375,-12.125
+what is the name of this song that's on right now,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.55146895628422,1.8876186013504215e-05,9.913395370571634e-06,-10.875,-11.875,-11.5
+I bought an item and noticed the exchange rate was not correct.,general,banking77,Qwen/Qwen3-Reranker-4B,133.6606969125569,9.345451688416715e-06,4.908044317722751e-06,-11.3125,-11.375,-11.6875
+Why was I chaged twice for the same thing?,general,banking77,Qwen/Qwen3-Reranker-4B,132.9199600731954,1.7358417814018062e-05,9.116293867565683e-06,-10.4375,-11.375,-8.375
+i would like for my phone to be synced with you,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.84152001142502,1.0415589014156623e-05,5.470059038455155e-06,-11.0625,-11.875,-9.875
+is a travel visa needed for thailand,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.4316699281335,9.777028315238053e-06,5.13469973059677e-06,-13.375,-13.0625,-13.625
+Is PIN delivered separately?,general,banking77,Qwen/Qwen3-Reranker-4B,129.73338493611664,1.758462585463305e-05,9.235093806335762e-06,-9.9375,-12.3125,-10.375
+was there any progress on my vacation request,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.1151499869302,1.0596497942404193e-05,5.565068789391628e-06,-10.75,-11.25,-11.0
+create emergency phone numbers list,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.4455449571833,1.749591522342067e-05,9.188504757036768e-06,-12.5625,-13.1875,-12.3125
+I can't find the top-up verification code.,general,banking77,Qwen/Qwen3-Reranker-4B,131.8586589768529,1.9191938995199304e-05,1.0079222521499134e-05,-13.0,-13.5,-11.25
+"tell me the time in san francisco, please",general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.25973502267152,1.127664199144368e-05,5.922266841066823e-06,-11.6875,-12.75,-12.25
+I have been charged twice,general,banking77,Qwen/Qwen3-Reranker-4B,130.321072996594,1.767274598415275e-05,9.281372735956556e-06,-11.25,-10.75,-10.8125
+disconnect from wifi immediately please,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.83524198736995,1.0572620158997433e-05,5.5525286551030145e-06,-12.3125,-13.25,-10.625
+"If I have more than one disposable card, can I make five payments on each of them?",general,banking77,Qwen/Qwen3-Reranker-4B,139.8202549898997,1.1349814837410129e-05,5.960695756311238e-06,-11.0,-11.375,-10.875
+Why would I have a pending payment?,general,banking77,Qwen/Qwen3-Reranker-4B,131.0420340159908,1.755231195452872e-05,9.218123192279368e-06,-12.25,-12.8125,-12.375
+how would i say what is your name if i were french,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.47818406671286,1.0960436203574092e-05,5.756201885392942e-06,-12.6875,-12.25,-12.3125
+How can I get my physical card to work?,general,banking77,Qwen/Qwen3-Reranker-4B,131.80818606633693,1.782867229068244e-05,9.363262113620818e-06,-11.875,-12.3125,-10.9375
+Why is my money gone right when I attempted to top up,general,banking77,Qwen/Qwen3-Reranker-4B,134.03679395560175,1.9098287799480806e-05,1.0030038786530693e-05,-10.625,-11.8125,-10.9375
+What do you charge for physical cards?,general,banking77,Qwen/Qwen3-Reranker-4B,131.37364201247692,1.0697331237957686e-05,5.618024419550352e-06,-11.625,-12.5,-11.5
+do i need a converter for my electronics when i go to that coutntry,general,clinc_oos,Qwen/Qwen3-Reranker-4B,139.73297004122287,1.7303651230919648e-05,9.087531553453668e-06,-11.8125,-12.5625,-11.75
+what time is it in california,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.8707039570436,1.903269437450797e-05,9.995590431603404e-06,-11.0,-13.125,-12.125
+can i have more information about this car's highway mpg,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.42428610101342,1.131733864764145e-05,5.943639910967538e-06,-12.25,-13.1875,-11.75
+How do I link this new card?,general,banking77,Qwen/Qwen3-Reranker-4B,131.3165100291371,1.766009322537107e-05,9.274727760100536e-06,-11.4375,-11.75,-10.375
+What is the best way to exchange currency between USD and GBP using your app?,general,banking77,Qwen/Qwen3-Reranker-4B,138.4759950451553,1.0888257652382632e-05,5.718295153878811e-06,-12.5,-13.0,-10.8125
+What extra charges are there?,general,banking77,Qwen/Qwen3-Reranker-4B,130.0541009986773,1.1342616830153918e-05,5.956915506860963e-06,-9.8125,-10.75,-10.3125
+"I thought cash withdrawals were free? Why have I been charged a fee? Also, how much is this fee?",general,banking77,Qwen/Qwen3-Reranker-4B,141.7600290151313,1.7127389339885446e-05,8.994962333520179e-06,-12.8125,-13.9375,-13.3125
+say again please,general,clinc_oos,Qwen/Qwen3-Reranker-4B,126.38108700048178,1.0645141385726142e-05,5.590615352955852e-06,-9.9375,-9.25,-9.375
+The ATM keeps declining my card. I tried at a couple different ATMs. Can you tell me if there's a problem with my account?,general,banking77,Qwen/Qwen3-Reranker-4B,144.5323399966583,1.1460409062233334e-05,6.018777631303096e-06,-11.8125,-13.375,-12.0
+What would lead to my top up still pending?,general,banking77,Qwen/Qwen3-Reranker-4B,131.87554408796132,1.7475226839629848e-05,9.177639631636689e-06,-11.375,-11.9375,-10.625
+switch over to low power mode to preserve battery life,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.4811289086938,1.080131714184529e-05,5.672635736553647e-06,-11.6875,-12.8125,-10.0
+What do I need to do to transfer my paycheck to my account?,general,banking77,Qwen/Qwen3-Reranker-4B,137.71999697200954,1.194787510221812e-05,6.274785046183132e-06,-12.4375,-12.75,-12.25
+can you let me know the next open slot for me to get my oil changed,general,clinc_oos,Qwen/Qwen3-Reranker-4B,139.26708104554564,1.7759710287938713e-05,9.327044649018804e-06,-10.875,-11.5,-10.75
+"i need to buy something, please",general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.02286297362298,1.1013880787672651e-05,5.784269912070122e-06,-10.5,-9.75,-10.0625
+is socket converter required in france,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.9223009739071,1.7729076461747706e-05,9.31095637617986e-06,-11.875,-13.5,-12.75
+What kind of currency can I hold money in?,general,banking77,Qwen/Qwen3-Reranker-4B,131.6327010281384,1.7699168373363355e-05,9.295249246322676e-06,-12.0,-12.1875,-10.75
+How do I get my top-up verification code?,general,banking77,Qwen/Qwen3-Reranker-4B,131.66416995227337,1.1158330097585378e-05,5.860131800650148e-06,-12.875,-13.4375,-12.25
+Is there a way to transfer funds directly from my card?,general,banking77,Qwen/Qwen3-Reranker-4B,132.4403110193089,1.7643936599233412e-05,9.26624262318626e-06,-13.0625,-13.1875,-12.9375
+Do you charge for physical cards,general,banking77,Qwen/Qwen3-Reranker-4B,131.48860598448664,1.0896691512347206e-05,5.722724448454022e-06,-12.125,-12.875,-12.1875
+what do you think about changing your name to heath,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.12870503775775,1.7972631879137335e-05,9.43886681028551e-06,-8.75,-9.6875,-10.375
+what is my payment going to be,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.0691819526255,1.756955701353105e-05,9.22717995236605e-06,-9.875,-10.8125,-10.25
+what's the best golf club to use on the lower nine,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.1537669757381,1.1221589368379248e-05,5.893354304484927e-06,-11.5625,-12.3125,-12.0
+what's my credit card's annual percentage rate,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.83540105819702,1.7663067613332695e-05,9.276289849169742e-06,-11.9375,-13.0625,-12.4375
+Will you deal with SWIFT transfers?,general,banking77,Qwen/Qwen3-Reranker-4B,130.97629707772285,1.0830199492533473e-05,5.687804169488692e-06,-12.875,-13.0625,-11.375
+how much vacation time do i have,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.79713098704815,1.822873634677036e-05,9.57336775459644e-06,-12.0625,-12.25,-12.875
+what's wells fargo's routing number,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.2937150252983,1.7453486193995393e-05,9.166221879361794e-06,-13.5,-13.5625,-13.3125
+"My card's frozen, what can I do?",general,banking77,Qwen/Qwen3-Reranker-4B,131.37173210270703,1.121506455306967e-05,5.889927601981579e-06,-11.5625,-12.375,-10.8125
+what are some fun local experiences in canada,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.62720098625869,1.7594964074767183e-05,9.24052323278586e-06,-11.5,-11.125,-12.0
+restart my newspaper delivery for monday,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.52856107242405,1.0825449911117809e-05,5.685309784321524e-06,-10.375,-11.625,-10.75
+Do you offer additional currency options?,general,banking77,Qwen/Qwen3-Reranker-4B,131.09258795157075,1.8178787590739792e-05,9.547135666905168e-06,-11.125,-12.0,-10.9375
+I took out a foreign currency and the exchange rate is wrong.,general,banking77,Qwen/Qwen3-Reranker-4B,134.47431905660778,1.7649130228267196e-05,9.26897021328102e-06,-11.5625,-12.125,-10.875
+what is the weather,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.50498806498945,1.086717675735302e-05,5.707223889426724e-06,-7.21875,-9.5625,-9.625
+make a roll of the dice,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.89265499729663,1.7556529688197986e-05,9.220338261648614e-06,-11.4375,-11.9375,-10.375
+I need it delivered by Saturday.,general,banking77,Qwen/Qwen3-Reranker-4B,131.73789798747748,8.852637814409092e-06,4.649228327371566e-06,-10.375,-10.5,-9.9375
+can you tell me what cards and currencies you take?,general,banking77,Qwen/Qwen3-Reranker-4B,133.0316609237343,1.0880936614433153e-05,5.714450291167614e-06,-12.5625,-12.6875,-11.875
+"I just activated auto top-up, but it is not letting me enable it. Why not?",general,banking77,Qwen/Qwen3-Reranker-4B,140.20173309836537,1.746923009164278e-05,9.1744902595281e-06,-10.9375,-12.4375,-10.5
+where were you thought of,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.80856704618782,8.683300365196905e-06,4.560295685794233e-06,-8.3125,-7.90625,-8.5
+What is this €1 fee in my statement?,general,banking77,Qwen/Qwen3-Reranker-4B,131.10969797708094,1.0766144671436884e-05,5.654163858545558e-06,-12.125,-13.125,-12.0
+you have what types or kinds of pets,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.67295593302697,1.7840992135163825e-05,9.369732249546112e-06,-10.8125,-11.125,-11.125
+what ingredients are in beef jerkey,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.0746109811589,1.0603543631696605e-05,5.568769044493951e-06,-12.8125,-13.375,-13.0625
+What is the activation process on my new card?,general,banking77,Qwen/Qwen3-Reranker-4B,131.43368693999946,1.9482313440771087e-05,1.0231721372823755e-05,-12.4375,-12.875,-11.75
+Are you able to explain the restrictions of the disposable cards?,general,banking77,Qwen/Qwen3-Reranker-4B,133.71970993466675,1.775067578405759e-05,9.322299908270937e-06,-11.0625,-10.5,-9.625
+what is the amount of blood needed to stay alive,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.68108502961695,1.101594014468743e-05,5.7853514451866594e-06,-10.875,-12.625,-12.3125
+I tried to withdraw money but I was declined!,general,banking77,Qwen/Qwen3-Reranker-4B,131.81418494787067,1.75521126661686e-05,9.218018530017871e-06,-12.25,-12.3125,-11.4375
+How do I unblock my card using the app?,general,banking77,Qwen/Qwen3-Reranker-4B,132.9761300003156,1.0711455960519397e-05,5.625442441346135e-06,-12.625,-13.125,-11.4375
+I paid for something in foreign currency but noticed the exchange rate is incorrect.,general,banking77,Qwen/Qwen3-Reranker-4B,138.77871597651392,1.9296719977343613e-05,1.0134251397701452e-05,-12.125,-12.5625,-12.3125
+I'm unable to use contactless payments for purchases.,general,banking77,Qwen/Qwen3-Reranker-4B,132.12719897273928,1.769160948693338e-05,9.29127947034772e-06,-12.625,-13.0,-12.0
+can i redeem my points by transferring them to someone as a gift,general,clinc_oos,Qwen/Qwen3-Reranker-4B,138.16921098623425,1.0759352469805888e-05,5.650596730091828e-06,-11.8125,-12.1875,-12.0
+i want to start talking to you in swedish,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.2480880189687,1.937936109384572e-05,1.017765285926675e-05,-12.125,-12.0625,-11.4375
+will you be sure to add this current song to my sleep playlist,general,clinc_oos,Qwen/Qwen3-Reranker-4B,137.49178999569267,1.810747381960839e-05,9.509683100582604e-06,-10.5625,-11.5,-10.625
+I have never been charged a fee for cash withdrawal before. When did that change?,general,banking77,Qwen/Qwen3-Reranker-4B,139.0625899657607,1.06326992662803e-05,5.584081000665694e-06,-12.625,-12.875,-13.125
+Where are the locations of ATMs that accept this card?,general,banking77,Qwen/Qwen3-Reranker-4B,132.07633304409683,1.938076436638209e-05,1.0178389829937004e-05,-12.6875,-13.4375,-13.125
+There's a recent charge on my card that I know I didn't make because I've never seen the name before. Can we investigate this?,general,banking77,Qwen/Qwen3-Reranker-4B,144.22928099520504,1.8291019466001868e-05,9.60607760315535e-06,-12.375,-12.6875,-12.5
+Top up on my Google Pay isn't working.,general,banking77,Qwen/Qwen3-Reranker-4B,131.5466599771753,9.027893221325025e-06,4.741268961975034e-06,-13.5625,-13.9375,-12.5625
+"$1 extra has been charged on my statement, why is that?",general,banking77,Qwen/Qwen3-Reranker-4B,137.7832479774952,1.951851059793508e-05,1.0250731395823956e-05,-11.625,-12.5,-11.8125
+what shows are on tonight,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.63670799601823,1.767715130635006e-05,9.283686323068375e-06,-10.75,-11.875,-11.75
+"I was out today looking forward to pay with my new card, turns out the payment just kept getting declined. This is really sad, what's going on?",general,banking77,Qwen/Qwen3-Reranker-4B,150.30758397188038,1.0795160235430036e-05,5.669402252442973e-06,-11.25,-12.125,-11.6875
+tell david where i am,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.97635295707732,1.1062159176393471e-05,5.809624756257861e-06,-11.375,-11.3125,-11.125
+What will I be charged for a physical card?,general,banking77,Qwen/Qwen3-Reranker-4B,131.76308805122972,1.7717340769295153e-05,9.30479302521832e-06,-12.875,-13.5,-12.1875
+"Please, activate my card",general,banking77,Qwen/Qwen3-Reranker-4B,130.3894210141152,9.23695752232459e-06,4.851065351575007e-06,-11.3125,-12.125,-10.6875
+"If I request that my funds be held, what currencies do you use?",general,banking77,Qwen/Qwen3-Reranker-4B,138.2123799994588,1.9330717149070725e-05,1.0152106032348953e-05,-12.625,-12.9375,-12.9375
+how much has microsoft's stock changed over the last year,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.45902203582227,1.772035230801841e-05,9.306374625124916e-06,-12.625,-13.5625,-11.9375
+will you tell me my bank balance,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.94534101057798,1.1007048528677982e-05,5.780681746291733e-06,-12.3125,-12.1875,-12.0
+"add mary to my phone plan, please",general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.0262299850583,1.8885826118683613e-05,9.918458161010252e-06,-11.125,-12.5,-12.3125
+is there a long wait at chili's around 5:00,general,clinc_oos,Qwen/Qwen3-Reranker-4B,138.55365302879363,9.298209605240748e-06,4.883233720481134e-06,-12.25,-13.0625,-12.625
+please let me know the status of my vacation request,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.52515299245715,1.0846855280650242e-05,5.696551456291568e-06,-11.0,-11.3125,-10.6875
+what are cars like mine selling for online,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.16653699055314,1.762849024095417e-05,9.258130504744e-06,-11.0,-12.0,-11.125
+which kinds of pets do you have,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.19973898958415,9.501345438308467e-06,4.989916597291505e-06,-10.75,-11.5625,-11.4375
+whats the exchange rate for us dollars to british pounds,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.03378596901894,1.8945492396626323e-05,9.949793696860387e-06,-12.5625,-12.875,-13.0625
+when will the next boston marathon be,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.4494520192966,9.162013151303022e-06,4.811706066800911e-06,-12.375,-12.875,-12.8125
+What is the limit to disposable cards you can have?,general,banking77,Qwen/Qwen3-Reranker-4B,132.30791897512972,1.113871326851104e-05,5.849829434356746e-06,-11.4375,-12.375,-10.5
+i appeciate it,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.48738904763013,1.791923393605968e-05,9.410823278540452e-06,-9.6875,-8.625,-9.0
+you got that wrong,general,clinc_oos,Qwen/Qwen3-Reranker-4B,129.65847400482744,8.775002360815465e-06,4.608455739853537e-06,-9.6875,-8.875,-8.875
+please tell me what the date is tomorrow,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.5587640274316,1.918395942172163e-05,1.0075031809100509e-05,-10.125,-10.5625,-10.875
+I have exceeded the number of times I can try my PIN,general,banking77,Qwen/Qwen3-Reranker-4B,133.60395294148475,1.7756670466217983e-05,9.325448195448768e-06,-11.375,-12.5625,-10.6875
+what do i go by,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.71554305497557,9.42090496925535e-06,4.94767087175392e-06,-8.75,-7.53125,-8.3125
+my check engine light is on and i need someone to look at it,general,clinc_oos,Qwen/Qwen3-Reranker-4B,138.76861601602286,1.893612613634854e-05,9.944874724287373e-06,-11.5,-13.0,-11.4375
+What fiat currencies are supported for holding and exchange?,general,banking77,Qwen/Qwen3-Reranker-4B,131.60733703989536,8.955586984178004e-06,4.703295172350103e-06,-13.25,-13.5625,-12.5625
+How many times can I use a disposable card?,general,banking77,Qwen/Qwen3-Reranker-4B,131.4468759810552,1.128089951605432e-05,5.924502807841403e-06,-12.375,-12.9375,-12.0
+i need to get to the staples center; can you call me an uber,general,clinc_oos,Qwen/Qwen3-Reranker-4B,138.51339009124786,1.931119874396675e-05,1.0141855356356894e-05,-11.875,-12.6875,-11.5625
+Is it a good time to exchange?,general,banking77,Qwen/Qwen3-Reranker-4B,130.55474392604083,9.239372075281471e-06,4.8523334264961165e-06,-8.9375,-11.0,-8.875
+Where do you support?,general,banking77,Qwen/Qwen3-Reranker-4B,130.01960003748536,1.938832403773974e-05,1.0182360018139504e-05,-7.90625,-6.78125,-8.375
+how many years do you need to be in the army to get a college tuition,general,clinc_oos,Qwen/Qwen3-Reranker-4B,139.1179959755391,1.9361579998020823e-05,1.0168314583360732e-05,-12.0,-11.75,-12.25
+how long do i need to cook chicken,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.50597305502745,9.426190147217297e-06,4.950446541515663e-06,-12.625,-12.6875,-13.1875
+How would I use my money in a different country?,general,banking77,Qwen/Qwen3-Reranker-4B,132.7879560412839,1.9625215726546547e-05,1.0306770795267747e-05,-11.625,-10.875,-11.9375
+Where are cards delivered to?,general,banking77,Qwen/Qwen3-Reranker-4B,130.78724697697908,1.7333957915244974e-05,9.1034480179282e-06,-11.625,-12.0625,-11.0625
+I submitted my transfer but it has been pending for quite a while and I was wondering what takes so long? why hasn't it completed,general,banking77,Qwen/Qwen3-Reranker-4B,144.63199896272272,9.570358447175131e-06,5.0261608492870036e-06,-9.6875,-9.0,-8.9375
+I am awaiting my refund,general,banking77,Qwen/Qwen3-Reranker-4B,132.25123193114996,1.9036818892363697e-05,9.997756545891344e-06,-12.0,-12.1875,-11.375
+I would like to know why I was charged twice for my purchase.,general,banking77,Qwen/Qwen3-Reranker-4B,139.14233609102666,1.7794122892284686e-05,9.34511746056993e-06,-12.125,-12.8125,-11.8125
+are we allowed to wash our cars during the drought,general,clinc_oos,Qwen/Qwen3-Reranker-4B,133.05031589698046,9.662161308068157e-06,5.074373875771365e-06,-11.9375,-11.25,-12.75
+i would like to make a phone call,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.4779890710488,1.8690025246816816e-05,9.815627459122678e-06,-11.4375,-11.4375,-10.5
+I want to change my personal details.,general,banking77,Qwen/Qwen3-Reranker-4B,131.52786996215582,9.123118289128264e-06,4.7912792630836615e-06,-11.625,-10.9375,-10.5625
+Where can I find the verification code on a top-up card?,general,banking77,Qwen/Qwen3-Reranker-4B,133.55676701758057,1.9462545704354572e-05,1.0221339753013411e-05,-13.0,-13.375,-11.5
+is it okay to use butter instead of margarine,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.08657794166356,1.887087418774372e-05,9.910605705919576e-06,-12.25,-12.875,-12.75
+Can I add money with Apple Pay?,general,banking77,Qwen/Qwen3-Reranker-4B,131.1304069822654,9.660447974815106e-06,5.073474067413333e-06,-13.9375,-14.125,-13.5625
+Can I exchange between GBP and USD on the app?,general,banking77,Qwen/Qwen3-Reranker-4B,131.8186370190233,1.906283328584682e-05,1.001141878506119e-05,-13.3125,-14.25,-12.6875
+Which fiat currencies do you support?,general,banking77,Qwen/Qwen3-Reranker-4B,130.9014599537477,9.18460379786823e-06,4.823570222564633e-06,-12.6875,-13.4375,-12.375
+Will it automatically top-up or do I need to do that manually if there isn't much cash left?,general,banking77,Qwen/Qwen3-Reranker-4B,140.15243796166033,1.1706500979404013e-05,6.14802018436382e-06,-10.75,-11.25,-10.1875
+can i redeem my points on gas,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.53811304457486,1.8828651682661207e-05,9.888431290700632e-06,-11.6875,-12.375,-12.375
+how do you describe yourself: as a computer or a human,general,clinc_oos,Qwen/Qwen3-Reranker-4B,134.04058502055705,9.514646028163654e-06,4.996901801071485e-06,-10.625,-10.1875,-6.6875
+How do I retrieve my card from the machine?,general,banking77,Qwen/Qwen3-Reranker-4B,132.2438030038029,1.8940530855330456e-05,9.947187994602258e-06,-12.5,-13.1875,-11.6875
+give me some ideas for boosting my credit score,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.61686609964818,1.88723426823717e-05,9.911376929927844e-06,-12.3125,-12.125,-12.125
+tell me who makes the best dvd's for movie storage,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.96894798986614,9.70485801566126e-06,5.096797332664743e-06,-11.9375,-12.875,-11.5
+How can I process a refund for something I purchased?,general,banking77,Qwen/Qwen3-Reranker-4B,132.38847302272916,1.9078562018548517e-05,1.0019679200902118e-05,-12.75,-12.6875,-12.25
+when is the next day we have off,general,clinc_oos,Qwen/Qwen3-Reranker-4B,131.39944802969694,9.43202751515354e-06,4.953512210408018e-06,-10.25,-10.3125,-10.9375
+"I would like to know why my payment is still pending, can you help?",general,banking77,Qwen/Qwen3-Reranker-4B,138.28934798948467,1.022605586765285e-05,5.370520020574546e-06,-12.25,-12.75,-11.875
+what is my card's apr rate,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.88988501112908,1.8502815326473104e-05,9.717308553156348e-06,-12.0625,-12.8125,-12.5625
+"My top up hasn't worked, it's been stuck in pending for the last couple hours",general,banking77,Qwen/Qwen3-Reranker-4B,139.53887298703194,1.076424253388178e-05,5.653164893943546e-06,-11.0625,-12.5,-11.0
+can you recommend thai food,general,clinc_oos,Qwen/Qwen3-Reranker-4B,130.0791809335351,9.13083289582825e-06,4.795330820230731e-06,-12.125,-11.125,-12.4375
+i need to know when i should change my tires,general,clinc_oos,Qwen/Qwen3-Reranker-4B,132.2336239973083,1.9030442508574663e-05,9.994407796653363e-06,-12.1875,-12.875,-12.6875
+Why is it asking me to verify my identity,general,banking77,Qwen/Qwen3-Reranker-4B,131.56674895435572,9.183565527121074e-06,4.823024943532636e-06,-11.5,-12.25,-10.0
+my check engine light is on so is anyone available to check it out for me,general,clinc_oos,Qwen/Qwen3-Reranker-4B,138.7892559869215,1.024833111303372e-05,5.382218533942634e-06,-11.4375,-12.25,-10.9375
