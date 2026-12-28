@@ -1,0 +1,7 @@
+model,queries,unmatched,percent
+llama3.1:8b,8500,71,0.84
+phi4:14b,8500,152,1.79
+qwen2.5:14b,8500,72,0.85
+qwen2.5:32b,8500,0,0.0
+qwen2.5:7b,8500,336,3.95
+qwen3:32b,8500,0,0.0
